@@ -15471,5 +15471,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 3
+  },
+  {
+    "title": "Close Crop Framing",
+    "category": "Composition",
+    "published": true,
+    "seoTitle": "Close Crop Framing: Enhance Image Impact with Tight Composition",
+    "metaDescription": "Discover how Close Crop Framing sharpens focus and adds intimacy to your images. Learn prompt formulas, best uses, industry applications, and pro tips.",
+    "heroImage": {
+      "src": "/images/keywords/close-crop-framing.png",
+      "alt": "Portrait of a person with close crop framing showing facial details and soft blurred background",
+      "title": "Close Crop Framing Portrait Example",
+      "background": "linear-gradient(135deg, #fbfaf7 0%, #e5e0d8 48%, #89968f 100%)"
+    },
+    "overview": "Close Crop Framing centers composition on a subject by zooming in tightly, often cropping out peripheral elements to create a powerful, focused image. This technique enhances emotional engagement by directing attention to specific details such as facial features, textures, or objects, making it ideal for portraits, product photography, and editorial visuals. In AI-generated imagery, including 'close crop framing' in prompts directs the model to produce images with narrowed perspective and reduced background clutter, elevating clarity and intensity. The result is a visually striking, clean composition suitable for premium stock imagery where every pixel contributes to the narrative.",
+    "bestUseCases": [
+      "Portraits showcasing facial expressions and emotions",
+      "Product photography emphasizing details and textures",
+      "Editorial images demanding strong focal presence"
+    ],
+    "relatedKeywords": [
+      "shallow depth of field",
+      "macro photography",
+      "tight composition"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "close-crop-framing",
+    "categorySlug": "composition",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Weathered Wood Grain Texture",
+    "category": "Texture & Material",
+    "published": true,
+    "seoTitle": "Weathered Wood Grain Texture: Realistic Natural Surface Detail",
+    "metaDescription": "Explore Weathered Wood Grain Texture for AI image prompts to generate authentic aged wood surfaces with natural grain patterns and rustic character.",
+    "heroImage": {
+      "src": "/images/keywords/weathered-wood-grain-texture.png",
+      "alt": "Close-up texture of weathered wood grain showing detailed cracks and faded natural colors",
+      "title": "Weathered Wood Grain Texture Close-up",
+      "background": "linear-gradient(135deg, #f1eee8 0%, #b8b0a3 48%, #6f6b63 100%)"
+    },
+    "overview": "The Weathered Wood Grain Texture keyword captures the intricate details of aged wooden surfaces. These textures show the natural grain of wood prominently, combined with imperfections formed over time—such as cracks, chips, and sun-bleached areas. When added to an AI image prompt, it guides the model to generate wood textures that possess rustic charm and visual depth. Such imagery is invaluable for creators aiming to evoke nostalgia, natural environments, or handcrafted aesthetics. This texture's gritty and detailed nature enhances visual storytelling by adding mood and authenticity to backgrounds, objects, or architectural elements.",
+    "bestUseCases": [
+      "Background textures for rustic or vintage-themed designs",
+      "Material surfaces for aged furniture or architectural elements",
+      "Natural props in outdoor or historical visual scenes"
+    ],
+    "relatedKeywords": [
+      "Aged Wood Surface",
+      "Rustic Wood Texture",
+      "Natural Wood Grain"
+    ],
+    "difficulty": "Beginner",
+    "slug": "weathered-wood-grain-texture",
+    "categorySlug": "texture-and-material",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Dynamic Bounce Lighting",
+    "category": "Lighting",
+    "published": true,
+    "seoTitle": "Dynamic Bounce Lighting: Enhance AI Image Realism",
+    "metaDescription": "Explore Dynamic Bounce Lighting in AI image prompts to achieve natural light interplay. Learn prompt formulas, use cases, and pro tips for stunning visual depth.",
+    "heroImage": {
+      "src": "/images/keywords/dynamic-bounce-lighting.png",
+      "alt": "Realistic interior room illuminated with dynamic bounce lighting showing soft reflected shadows and warm natural light",
+      "title": "Interior Scene with Dynamic Bounce Lighting",
+      "background": "linear-gradient(135deg, #1f2523 0%, #8d6a45 48%, #f3dfb8 100%)"
+    },
+    "overview": "Dynamic Bounce Lighting enriches AI-generated images by introducing realistic light reflections and bounced illumination. This keyword guides AI models to simulate how light interacts with various surfaces, enhancing texture visibility and spatial relationships within the composition. By emphasizing indirect lighting effects, it creates more immersive and visually complex scenes, making images appear as if illuminated by natural or expertly staged studio lighting setups. It is particularly effective in bringing life to interiors, portraits, and product visuals where subtle light detail can greatly influence mood and authenticity.",
+    "bestUseCases": [
+      "Architectural interiors showcasing natural window light bounce",
+      "Portrait photography emphasizing soft ambient facial highlights",
+      "Product shots requiring balanced, natural reflections and minimized harsh shadows"
+    ],
+    "relatedKeywords": [
+      "Soft Ambient Lighting",
+      "Natural Light Simulation",
+      "Reflective Surface Illumination"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "dynamic-bounce-lighting",
+    "categorySlug": "lighting",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];

@@ -4115,6 +4115,30 @@
       "generationPrompt": "16:9 image of smooth pastel gradient colors blending softly with subtle depth, refined lighting, realistic matte texture, minimalistic composition, no text, no logos, no watermark",
       "category": "Color",
       "keywordSlug": "pastel-gradient-colors"
+    },
+    {
+      "filename": "close-crop-framing.png",
+      "altText": "Portrait of a person with close crop framing showing facial details and soft blurred background",
+      "imageTitle": "Close Crop Framing Portrait Example",
+      "generationPrompt": "A close crop framing portrait of a young adult with soft natural lighting, sharp facial details, shallow depth of field, blurred neutral background, realistic skin texture, 16:9",
+      "category": "Composition",
+      "keywordSlug": "close-crop-framing"
+    },
+    {
+      "filename": "weathered-wood-grain-texture.png",
+      "altText": "Close-up texture of weathered wood grain showing detailed cracks and faded natural colors",
+      "imageTitle": "Weathered Wood Grain Texture Close-up",
+      "generationPrompt": "16:9 close-up of weathered wood grain texture with natural cracks, faded sun-bleached colors, soft natural lighting, high detail, realistic material, no text, no logos",
+      "category": "Texture & Material",
+      "keywordSlug": "weathered-wood-grain-texture"
+    },
+    {
+      "filename": "dynamic-bounce-lighting.png",
+      "altText": "Realistic interior room illuminated with dynamic bounce lighting showing soft reflected shadows and warm natural light",
+      "imageTitle": "Interior Scene with Dynamic Bounce Lighting",
+      "generationPrompt": "16:9 photorealistic modern interior room with dynamic bounce lighting, soft reflected shadows, warm natural light, realistic materials, subtle depth, clean editorial composition, no text, no logos",
+      "category": "Lighting",
+      "keywordSlug": "dynamic-bounce-lighting"
     }
   ]
 }
