@@ -4139,6 +4139,30 @@
       "generationPrompt": "16:9 photorealistic modern interior room with dynamic bounce lighting, soft reflected shadows, warm natural light, realistic materials, subtle depth, clean editorial composition, no text, no logos",
       "category": "Lighting",
       "keywordSlug": "dynamic-bounce-lighting"
+    },
+    {
+      "filename": "analog-color-grading.png",
+      "altText": "Close-up portrait photo with warm analog color grading, featuring soft muted tones and subtle film grain texture",
+      "imageTitle": "Analog Color Graded Portrait with Warm Film Tones",
+      "generationPrompt": "16:9 portrait of a person, analog color grading, warm muted tones, subtle film grain texture, soft natural lighting, shallow depth of field, realistic skin texture, no text, no logos",
+      "category": "Color",
+      "keywordSlug": "analog-color-grading"
+    },
+    {
+      "filename": "foreground-background-blur.png",
+      "altText": "Portrait photo with sharp subject and blurred background showing foreground background blur effect",
+      "imageTitle": "Example of Foreground Background Blur Effect",
+      "generationPrompt": "16:9 portrait of a person with a sharp focused face, softly blurred foreground and bokeh background, realistic lighting, clean composition, no text, no logos",
+      "category": "Composition",
+      "keywordSlug": "foreground-background-blur"
+    },
+    {
+      "filename": "rough-concrete-wall-texture.png",
+      "altText": "Close-up of rough concrete wall texture with detailed coarse surface and subtle shadows",
+      "imageTitle": "Rough Concrete Wall Texture Close-Up",
+      "generationPrompt": "16:9 photorealistic image of a rough concrete wall texture, daylight lighting, clear focus on coarse surface details, no text, no logos",
+      "category": "Texture & Material",
+      "keywordSlug": "rough-concrete-wall-texture"
     }
   ]
 }

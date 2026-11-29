@@ -15561,5 +15561,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Analog Color Grading",
+    "category": "Color",
+    "published": true,
+    "seoTitle": "Analog Color Grading: Enhancing AI Images with Classic Film Looks",
+    "metaDescription": "Discover how analog color grading transforms AI-generated images with vintage film styles, warm tones, and organic textures for premium visual appeal.",
+    "heroImage": {
+      "src": "/images/keywords/analog-color-grading.png",
+      "alt": "Close-up portrait photo with warm analog color grading, featuring soft muted tones and subtle film grain texture",
+      "title": "Analog Color Graded Portrait with Warm Film Tones",
+      "background": "linear-gradient(135deg, #d8a365 0%, #9aa982 48%, #6e879f 100%)"
+    },
+    "overview": "Analog color grading is a technique used to give AI-generated images the aesthetic qualities of classic film photography and analog video. By applying specific color tones, contrast adjustments, and textures, it evokes nostalgia and warmth, mimicking visual styles from vintage cameras and film stocks. This effect softens digital sharpness and creates a timeless, cinematic atmosphere in compositions, making images appear more tactile and emotionally engaging. It’s widely used for editorial, portrait, and landscape visuals where an authentic, lived-in look is desired.",
+    "bestUseCases": [
+      "Portrait photography emphasizing vintage, warm skin tones",
+      "Lifestyle imagery with nostalgic, timeless aesthetics",
+      "Editorial or cinematic scenes seeking filmic mood and color depth"
+    ],
+    "relatedKeywords": [
+      "film grain",
+      "vintage photography",
+      "cinematic color grading"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "analog-color-grading",
+    "categorySlug": "color",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 3
+  },
+  {
+    "title": "Foreground Background Blur",
+    "category": "Composition",
+    "published": true,
+    "seoTitle": "Mastering Foreground Background Blur for Stunning AI Images",
+    "metaDescription": "Learn how to use foreground background blur to enhance depth and focus in AI-generated images. Perfect for photographers and digital artists.",
+    "heroImage": {
+      "src": "/images/keywords/foreground-background-blur.png",
+      "alt": "Portrait photo with sharp subject and blurred background showing foreground background blur effect",
+      "title": "Example of Foreground Background Blur Effect",
+      "background": "linear-gradient(135deg, #fbfaf7 0%, #e5e0d8 48%, #89968f 100%)"
+    },
+    "overview": "Foreground Background Blur is a popular compositional technique used in photography and AI image generation to emphasize a subject by rendering other elements softly out of focus. It mimics shallow depth of field effects, causing either the foreground or background to blur while the main object stays sharp and clear. This effect increases visual hierarchy by separating layers within the scene, drawing the viewer’s eye exactly where intended. Incorporating this keyword into AI prompts enables creative control over layering, focus, and atmosphere, making images more dynamic and appealing for various applications ranging from editorial photography to digital art.",
+    "bestUseCases": [
+      "Portraits emphasizing the subject by blurring surroundings",
+      "Product photography to highlight details against a soft backdrop",
+      "Nature scenes with a sharp focus on a flower or insect and blurred foreground or background"
+    ],
+    "relatedKeywords": [
+      "Depth of Field",
+      "Bokeh Effect",
+      "Selective Focus"
+    ],
+    "difficulty": "Beginner",
+    "slug": "foreground-background-blur",
+    "categorySlug": "composition",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Rough Concrete Wall Texture",
+    "category": "Texture & Material",
+    "published": true,
+    "seoTitle": "Rough Concrete Wall Texture: Essential Guide for AI Image Prompts",
+    "metaDescription": "Explore how to use 'Rough Concrete Wall Texture' in AI prompts for realistic, premium images. Learn prompt formulas, creative variations, and industry applications.",
+    "heroImage": {
+      "src": "/images/keywords/rough-concrete-wall-texture.png",
+      "alt": "Close-up of rough concrete wall texture with detailed coarse surface and subtle shadows",
+      "title": "Rough Concrete Wall Texture Close-Up",
+      "background": "linear-gradient(135deg, #f1eee8 0%, #b8b0a3 48%, #6f6b63 100%)"
+    },
+    "overview": "Using 'Rough Concrete Wall Texture' in AI prompts allows creators to convey a tactile, industrial aesthetic with high realism. This texture adds depth and authenticity by mimicking the imperfections and granular details of real concrete walls. Ideal for architectural visualization, game environments, and design mockups, it supports mood setting through gritty or raw visual contexts. Combining this texture with refined lighting and subtle shadow enhances dimensionality without cluttering the scene.",
+    "bestUseCases": [
+      "Architectural renders showcasing industrial interiors or exteriors",
+      "Background textures for urban-themed digital art and video game environments",
+      "Product mockups requiring realistic wall backdrops with raw, unfinished materials"
+    ],
+    "relatedKeywords": [
+      "Weathered Concrete Surface",
+      "Cracked Concrete Texture",
+      "Industrial Wall Material"
+    ],
+    "difficulty": "Beginner",
+    "slug": "rough-concrete-wall-texture",
+    "categorySlug": "texture-and-material",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];
