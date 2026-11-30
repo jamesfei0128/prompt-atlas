@@ -15651,5 +15651,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Focused Key Lighting",
+    "category": "Lighting",
+    "published": true,
+    "seoTitle": "Focused Key Lighting: Enhance Subject Emphasis in AI Images",
+    "metaDescription": "Discover how focused key lighting shapes AI-generated images by emphasizing subjects with controlled illumination and shadows for premium visual impact.",
+    "heroImage": {
+      "src": "/images/keywords/focused-key-lighting.png",
+      "alt": "Portrait of a person illuminated by focused key lighting with clear shadows and highlights",
+      "title": "Focused Key Lighting Example on Portrait",
+      "background": "linear-gradient(135deg, #1f2523 0%, #8d6a45 48%, #f3dfb8 100%)"
+    },
+    "overview": "Focused key lighting is a crucial concept in AI-driven image creation, offering artists and designers the power to simulate professional studio lighting setups. By emphasizing a single directional light source, images gain depth, mood, and clarity, guiding the viewer's eye to the subject’s important features. This type of lighting mimics classic photographic techniques, making generated visuals more dynamic and appealing. It’s particularly effective in portraiture, product photography, and editorial images. Controlled lighting creates subtle gradients and shadow interplay that boost realism and artistic impact, essential for high-quality digital art and commercial compositions.",
+    "bestUseCases": [
+      "Portrait photography simulations requiring subject prominence and mood",
+      "Product images highlighting textures and shape with professional lighting",
+      "Editorial and cinematic scenes needing dramatic, controlled illumination"
+    ],
+    "relatedKeywords": [
+      "Studio Lighting",
+      "Directional Lighting",
+      "Chiaroscuro"
+    ],
+    "difficulty": "Beginner",
+    "slug": "focused-key-lighting",
+    "categorySlug": "lighting",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Triadic Color Palette",
+    "category": "Color",
+    "published": true,
+    "seoTitle": "Triadic Color Palette: A Vibrant AI Image Prompt Keyword",
+    "metaDescription": "Discover the Triadic Color Palette keyword to create vibrant AI images using three equally spaced colors. Perfect for balanced, dynamic visuals.",
+    "heroImage": {
+      "src": "/images/keywords/triadic-color-palette.png",
+      "alt": "Vibrant digital illustration demonstrating triadic color palette with three evenly spaced colors creating balanced contrast and harmony",
+      "title": "Triadic Color Palette Example Illustration",
+      "background": "linear-gradient(135deg, #d8a365 0%, #9aa982 48%, #6e879f 100%)"
+    },
+    "overview": "The Triadic Color Palette is a classical art and design principle that employs three colors evenly spaced around the color wheel, such as red, yellow, and blue. This color scheme produces images that are bright, well-balanced, and visually engaging. When incorporated into AI image prompts, it instructs models to harmonize colors in a way that maintains visual interest and contrast without clashing. This results in images with dynamic energy, suitable for scenes demanding vividness and harmony simultaneously. Designers and artists use triadic palettes to evoke lively moods and to create compelling compositions that attract attention. Leveraging this palette in AI prompts adds precision to color harmony, improving the consistency and quality of generated artworks.",
+    "bestUseCases": [
+      "Branding and logo design requiring balanced color harmony",
+      "Editorial illustrations that need vibrant yet cohesive palettes",
+      "Digital art and concept art with dynamic and energetic color schemes"
+    ],
+    "relatedKeywords": [
+      "Complementary Color Palette",
+      "Analogous Colors",
+      "Color Harmony"
+    ],
+    "difficulty": "Beginner",
+    "slug": "triadic-color-palette",
+    "categorySlug": "color",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Smooth Leather Material",
+    "category": "Texture & Material",
+    "published": true,
+    "seoTitle": "Smooth Leather Material: Premium Texture for Realistic AI Imagery",
+    "metaDescription": "Explore how 'Smooth Leather Material' enhances AI image prompts with realistic texture, lighting, and luxury appeal perfect for fashion, interiors, and product visuals.",
+    "heroImage": {
+      "src": "/images/keywords/smooth-leather-material.png",
+      "alt": "Close-up realistic smooth leather texture with subtle highlights and deep color tones",
+      "title": "Smooth Leather Material Texture in Premium Lighting",
+      "background": "linear-gradient(135deg, #f1eee8 0%, #b8b0a3 48%, #6f6b63 100%)"
+    },
+    "overview": "Incorporating 'Smooth Leather Material' into AI prompts transforms image outputs to showcase polished, sleek leather textures commonly found in premium products like handbags, furniture, or accessories. This keyword directs the AI to focus on creating clean, consistent leather surfaces with delicate light reflections and a soft gloss that hints at tactile smoothness. The result conveys luxury, refinement, and quality craftsmanship ideal for product visualization or high-end editorial visuals. By specifying this material, creators can elevate the perceived value and realism of digital artworks or commercial renders within their projects.",
+    "bestUseCases": [
+      "Luxury fashion product visuals like handbags or jackets",
+      "Modern furniture and interior design renders featuring leather upholstery",
+      "High-end automotive interiors showcasing leather seats"
+    ],
+    "relatedKeywords": [
+      "Soft Leather Texture",
+      "Glossy Leather Finish",
+      "Polished Leather Surface"
+    ],
+    "difficulty": "Beginner",
+    "slug": "smooth-leather-material",
+    "categorySlug": "texture-and-material",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];

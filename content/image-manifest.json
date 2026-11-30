@@ -4163,6 +4163,30 @@
       "generationPrompt": "16:9 photorealistic image of a rough concrete wall texture, daylight lighting, clear focus on coarse surface details, no text, no logos",
       "category": "Texture & Material",
       "keywordSlug": "rough-concrete-wall-texture"
+    },
+    {
+      "filename": "focused-key-lighting.png",
+      "altText": "Portrait of a person illuminated by focused key lighting with clear shadows and highlights",
+      "imageTitle": "Focused Key Lighting Example on Portrait",
+      "generationPrompt": "16:9 photo-realistic portrait of a person illuminated with focused key lighting, soft shadows, high contrast, studio setup, premium stock quality, no text, no logos",
+      "category": "Lighting",
+      "keywordSlug": "focused-key-lighting"
+    },
+    {
+      "filename": "triadic-color-palette.png",
+      "altText": "Vibrant digital illustration demonstrating triadic color palette with three evenly spaced colors creating balanced contrast and harmony",
+      "imageTitle": "Triadic Color Palette Example Illustration",
+      "generationPrompt": "16:9 digital art showcasing a vibrant triadic color palette with three distinct colors evenly spaced on the color wheel, clean editorial composition, refined lighting, realistic materials, no text, no logos, no watermark",
+      "category": "Color",
+      "keywordSlug": "triadic-color-palette"
+    },
+    {
+      "filename": "smooth-leather-material.png",
+      "altText": "Close-up realistic smooth leather texture with subtle highlights and deep color tones",
+      "imageTitle": "Smooth Leather Material Texture in Premium Lighting",
+      "generationPrompt": "16:9 close-up of smooth leather material with subtle highlights and rich dark brown color, soft diffuse studio lighting, realistic texture, clean background, no text, no logos",
+      "category": "Texture & Material",
+      "keywordSlug": "smooth-leather-material"
     }
   ]
 }
