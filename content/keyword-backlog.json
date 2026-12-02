@@ -4126,27 +4126,27 @@
     "keyword": "Wide Angle Composition",
     "slug": "wide-angle-composition",
     "category": "Composition",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-10-06T16:22:30.582Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-02T07:23:53.554Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Embossed Paper Texture",
     "slug": "embossed-paper-texture",
     "category": "Texture & Material",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-10-06T16:22:30.582Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-02T07:24:34.454Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Warm Tungsten Lighting",
     "slug": "warm-tungsten-lighting",
     "category": "Lighting",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-10-06T16:22:30.582Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-02T07:25:06.993Z",
     "source": "openai-discovery"
   },
   {
@@ -5001,6 +5001,357 @@
     "category": "Texture & Material",
     "status": "pending",
     "createdAt": "2026-11-21T17:00:52.684Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Soft Shadow Techniques",
+    "slug": "soft-shadow-techniques",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Minimalist Symmetrical Layout",
+    "slug": "minimalist-symmetrical-layout",
+    "category": "Composition",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Rule Of Thirds Framing",
+    "slug": "rule-of-thirds-framing",
+    "category": "Composition",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Vintage Film Grain Texture",
+    "slug": "vintage-film-grain-texture",
+    "category": "Texture & Material",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Matte Paint Finish Texture",
+    "slug": "matte-paint-finish-texture",
+    "category": "Texture & Material",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Saturated Color Palette",
+    "slug": "saturated-color-palette",
+    "category": "Color",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "High Contrast Lighting Style",
+    "slug": "high-contrast-lighting-style",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Backlit Portrait Photography",
+    "slug": "backlit-portrait-photography",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Crisp Focus Composition",
+    "slug": "crisp-focus-composition",
+    "category": "Composition",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Layered Fog Atmosphere",
+    "slug": "layered-fog-atmosphere",
+    "category": "Atmosphere",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Serene Morning Light",
+    "slug": "serene-morning-light",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Urban Industrial Texture",
+    "slug": "urban-industrial-texture",
+    "category": "Texture & Material",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Harmonious Color Blending",
+    "slug": "harmonious-color-blending",
+    "category": "Color",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Soft Pastel Color Scheme",
+    "slug": "soft-pastel-color-scheme",
+    "category": "Color",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Balanced Negative Space",
+    "slug": "balanced-negative-space",
+    "category": "Composition",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Patterned Fabric Texture",
+    "slug": "patterned-fabric-texture",
+    "category": "Texture & Material",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Natural Outdoor Lighting",
+    "slug": "natural-outdoor-lighting",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Translucent Material Texture",
+    "slug": "translucent-material-texture",
+    "category": "Texture & Material",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Dynamic Visual Flow",
+    "slug": "dynamic-visual-flow",
+    "category": "Composition",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Subtle Gradient Background",
+    "slug": "subtle-gradient-background",
+    "category": "Color",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Diffuse Reflective Lighting",
+    "slug": "diffuse-reflective-lighting",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Overcast Day Atmosphere",
+    "slug": "overcast-day-atmosphere",
+    "category": "Atmosphere",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Stock Photo Composition",
+    "slug": "stock-photo-composition",
+    "category": "Composition",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Branded Social Media Layout",
+    "slug": "branded-social-media-layout",
+    "category": "Commercial Use",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Product Placement Strategy",
+    "slug": "product-placement-strategy",
+    "category": "Commercial Use",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "High-Key Photography Lighting",
+    "slug": "high-key-photography-lighting",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.479Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Vintage Sepia Tone Effect",
+    "slug": "vintage-sepia-tone-effect",
+    "category": "Color",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.480Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Architectural Framing Technique",
+    "slug": "architectural-framing-technique",
+    "category": "Composition",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.480Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Smooth Fabric Texture",
+    "slug": "smooth-fabric-texture",
+    "category": "Texture & Material",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.480Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Crisp Shadow Detailing",
+    "slug": "crisp-shadow-detailing",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.480Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Corporate Visual Identity",
+    "slug": "corporate-visual-identity",
+    "category": "Commercial Use",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.480Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Environmental Light Wrapping",
+    "slug": "environmental-light-wrapping",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.480Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Interactive UI Layout Design",
+    "slug": "interactive-ui-layout-design",
+    "category": "Commercial Use",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.480Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Stock Illustration Style",
+    "slug": "stock-illustration-style",
+    "category": "Style",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.480Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Glossy Surface Reflection",
+    "slug": "glossy-surface-reflection",
+    "category": "Texture & Material",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.480Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Nighttime Cityscape Atmosphere",
+    "slug": "nighttime-cityscape-atmosphere",
+    "category": "Atmosphere",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.480Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Editorial Product Photography",
+    "slug": "editorial-product-photography",
+    "category": "Commercial Use",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.480Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Flat Lay Composition Style",
+    "slug": "flat-lay-composition-style",
+    "category": "Composition",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.480Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Semi-Transparent Material Effect",
+    "slug": "semi-transparent-material-effect",
+    "category": "Texture & Material",
+    "status": "pending",
+    "createdAt": "2026-12-02T07:23:14.480Z",
     "publishedAt": null,
     "source": "openai-discovery"
   }

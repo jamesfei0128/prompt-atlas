@@ -15741,5 +15741,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Wide Angle Composition",
+    "category": "Composition",
+    "published": true,
+    "seoTitle": "Wide Angle Composition in AI Image Prompts",
+    "metaDescription": "Discover how Wide Angle Composition enhances AI-generated images with dynamic perspectives and expansive views for editorial and commercial use.",
+    "heroImage": {
+      "src": "/images/keywords/wide-angle-composition.png",
+      "alt": "Wide angle composition image showing a dynamic urban street scene with pronounced depth and a broad field of view",
+      "title": "Wide Angle Composition Urban Street Scene",
+      "background": "linear-gradient(135deg, #fbfaf7 0%, #e5e0d8 48%, #89968f 100%)"
+    },
+    "overview": "Wide Angle Composition plays a vital role in AI image creation by influencing how scenes are framed to include more visual information and spatial context. This compositional approach expands the field of view beyond what typical lenses capture, often producing images with dramatic foreground emphasis and receding backgrounds. For AI-generated visuals, specifying wide-angle helps achieve more immersive and context-rich scenes, ideal for storytelling and environmental shots. It shifts the viewer’s focus dynamically across a larger canvas, adding energy and scale to the composition. Whether for editorial photography, architectural imagery, or cinematic storytelling, wide-angle compositions contribute depth and visual movement, elevating the impact of the generated image.",
+    "bestUseCases": [
+      "Environmental portrait photography showing subject in context",
+      "Architectural and interior design renderings highlighting space",
+      "Dramatic landscapes with expansive sky or cityscapes"
+    ],
+    "relatedKeywords": [
+      "Perspective Distortion",
+      "Foreground Emphasis",
+      "Environmental Portrait"
+    ],
+    "difficulty": "Beginner",
+    "slug": "wide-angle-composition",
+    "categorySlug": "composition",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Embossed Paper Texture",
+    "category": "Texture & Material",
+    "published": true,
+    "seoTitle": "Embossed Paper Texture: AI Image Prompt Guide",
+    "metaDescription": "Discover how to create realistic embossed paper textures with AI. Learn prompt formulas, best use cases, common mistakes, and professional workflows.",
+    "heroImage": {
+      "src": "/images/keywords/embossed-paper-texture.png",
+      "alt": "Close-up view of detailed embossed paper texture with soft lighting",
+      "title": "Embossed Paper Texture Detail",
+      "background": "linear-gradient(135deg, #f1eee8 0%, #b8b0a3 48%, #6f6b63 100%)"
+    },
+    "overview": "Embossed paper texture is a popular visual style used to simulate the tactile quality of raised designs on paper surfaces. This effect adds depth and sophistication, commonly found on luxury stationery, invitations, certificates, and packaging. When incorporated into AI image generation prompts, 'embossed paper texture' guides models to depict intricate raised patterns with realistic shadows and highlights, replicating the feel of physically embossed materials. The result is a premium, visually rich image that elevates design realism. This texture pairs well with minimalist and elegant themes, enhancing the visual appeal without overwhelming the composition. Using this keyword appropriately helps designers create refined paper mockups, branding visuals, or editorial layouts with AI assistance.",
+    "bestUseCases": [
+      "Luxury stationery design previews including wedding invitations and formal cards",
+      "Brand identity materials showcasing logo embossing on paper",
+      "Packaging mockups for premium products emphasizing textural details"
+    ],
+    "relatedKeywords": [
+      "Paper Texture",
+      "Letterpress Printing",
+      "Embossed Surface"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "embossed-paper-texture",
+    "categorySlug": "texture-and-material",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Warm Tungsten Lighting",
+    "category": "Lighting",
+    "published": true,
+    "seoTitle": "Warm Tungsten Lighting: Enhance Your AI Image Prompts",
+    "metaDescription": "Discover how Warm Tungsten Lighting transforms AI image prompts with golden tones, cozy ambiance, and realistic shadows for premium visuals.",
+    "heroImage": {
+      "src": "/images/keywords/warm-tungsten-lighting.png",
+      "alt": "Elegant interior scene lit with warm tungsten lighting showing soft golden hues and cozy ambiance",
+      "title": "Warm Tungsten Lighting Interior Scene",
+      "background": "linear-gradient(135deg, #1f2523 0%, #8d6a45 48%, #f3dfb8 100%)"
+    },
+    "overview": "Warm Tungsten Lighting is a popular choice for creating images that evoke comfort, intimacy, and timelessness. Unlike cool or neutral light sources, it imbues scenes with a warm glow that compliments organic materials such as wood, fabric, and skin. When used in AI prompts, it guides the model toward generating visuals with nuanced highlights and rich midtones rather than stark contrasts. This style is especially effective for portraits, interiors, and lifestyle shots, giving them a premium, editorial polish that feels both modern and classic. The subtle depth and realistic materials conveyed under warm tungsten light make the images perfect for use in product photography, advertising, and digital storytelling.",
+    "bestUseCases": [
+      "Portrait photography with warm, flattering skin tones",
+      "Interior scenes emphasizing cozy, inviting atmospheres",
+      "Product shots of natural materials like wood and textiles"
+    ],
+    "relatedKeywords": [
+      "Golden Hour Lighting",
+      "Soft Warm Lighting",
+      "Indoor Ambient Lighting"
+    ],
+    "difficulty": "Beginner",
+    "slug": "warm-tungsten-lighting",
+    "categorySlug": "lighting",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];
