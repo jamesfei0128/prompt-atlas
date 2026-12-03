@@ -4153,27 +4153,27 @@
     "keyword": "Golden Hour Glow",
     "slug": "golden-hour-glow",
     "category": "Lighting",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-10-17T13:21:40.686Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-03T12:09:20.239Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Morning Dew Atmosphere",
     "slug": "morning-dew-atmosphere",
     "category": "Atmosphere",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-10-17T13:21:40.686Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-03T12:10:10.250Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Cinematic Fog Layers",
     "slug": "cinematic-fog-layers",
     "category": "Atmosphere",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-10-17T13:21:40.686Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-03T12:10:55.356Z",
     "source": "openai-discovery"
   },
   {

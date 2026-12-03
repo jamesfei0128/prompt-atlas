@@ -4211,6 +4211,30 @@
       "generationPrompt": "A clean modern interior bathed in warm tungsten lighting, showcasing golden-yellow soft illuminations, realistic shadows, premium stock image style, subtle depth, natural materials, 16:9",
       "category": "Lighting",
       "keywordSlug": "warm-tungsten-lighting"
+    },
+    {
+      "filename": "golden-hour-glow.png",
+      "altText": "Portrait of a woman bathed in warm golden hour glow with soft natural lighting and long shadows",
+      "imageTitle": "Golden Hour Glow Portrait Lighting",
+      "generationPrompt": "16:9 portrait of a woman outdoors during sunset, warm golden hour glow lighting, soft natural shadows, photorealistic, realistic skin tones, no text, no logos",
+      "category": "Lighting",
+      "keywordSlug": "golden-hour-glow"
+    },
+    {
+      "filename": "morning-dew-atmosphere.png",
+      "altText": "Close-up of grass with morning dew drops sparkling in soft early sunlight",
+      "imageTitle": "Morning Dew Atmosphere: Soft Early Morning Dew on Grass",
+      "generationPrompt": "16:9 photo-realistic image of a natural grass field with fresh morning dew drops in soft diffused sunlight, macro perspective, pastel natural colors, serene and calm atmosphere, no text, no logos",
+      "category": "Atmosphere",
+      "keywordSlug": "morning-dew-atmosphere"
+    },
+    {
+      "filename": "cinematic-fog-layers.png",
+      "altText": "Dramatic landscape with cinematic multiple fog layers softly enveloping trees and hills under warm golden light",
+      "imageTitle": "Cinematic Fog Layers Atmosphere in Landscape",
+      "generationPrompt": "16:9 cinematic landscape with multiple translucent fog layers softly enveloping hills and trees, warm golden sunlight filtering through mist, atmospheric depth, volumetric lighting, realistic materials, clean editorial composition, no text, no logos",
+      "category": "Atmosphere",
+      "keywordSlug": "cinematic-fog-layers"
     }
   ]
 }

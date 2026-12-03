@@ -15831,5 +15831,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Golden Hour Glow",
+    "category": "Lighting",
+    "published": true,
+    "seoTitle": "Golden Hour Glow: Enhance Your AI Images with Warm Lighting",
+    "metaDescription": "Discover the Golden Hour Glow effect in AI image prompts to create warm, soft lighting that enhances realism and mood in your visuals effectively.",
+    "heroImage": {
+      "src": "/images/keywords/golden-hour-glow.png",
+      "alt": "Portrait of a woman bathed in warm golden hour glow with soft natural lighting and long shadows",
+      "title": "Golden Hour Glow Portrait Lighting",
+      "background": "linear-gradient(135deg, #1f2523 0%, #8d6a45 48%, #f3dfb8 100%)"
+    },
+    "overview": "The Golden Hour Glow keyword in AI image generation captures the enchanting lighting found during sunrise or sunset, known as the golden hour. This lighting casts a warm, diffused glow that enriches colors, softens shadows, and adds emotional appeal to images. Incorporating Golden Hour Glow in prompts results in visuals that feel natural and intimate, enhancing portraits, landscapes, and still life compositions. This effect is prized in photography for its flattering qualities and is increasingly utilized in digital art to evoke warmth and nostalgia. When used effectively in AI prompts, it elevates image realism and beauty with refined lighting nuances.",
+    "bestUseCases": [
+      "Portrait photography and character renderings with warm, soft lighting",
+      "Outdoor landscapes and cityscapes capturing sunset or sunrise ambiance",
+      "Product and still-life imagery requiring natural, appealing warm highlights"
+    ],
+    "relatedKeywords": [
+      "Warm Natural Light",
+      "Sunset Lighting",
+      "Soft Diffused Light"
+    ],
+    "difficulty": "Beginner",
+    "slug": "golden-hour-glow",
+    "categorySlug": "lighting",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Morning Dew Atmosphere",
+    "category": "Atmosphere",
+    "published": true,
+    "seoTitle": "Morning Dew Atmosphere: Enhancing Serenity in AI Image Prompts",
+    "metaDescription": "Discover how the 'Morning Dew Atmosphere' keyword enhances AI-generated images with fresh, serene early-morning vibes and refined lighting effects.",
+    "heroImage": {
+      "src": "/images/keywords/morning-dew-atmosphere.png",
+      "alt": "Close-up of grass with morning dew drops sparkling in soft early sunlight",
+      "title": "Morning Dew Atmosphere: Soft Early Morning Dew on Grass",
+      "background": "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"
+    },
+    "overview": "The 'Morning Dew Atmosphere' keyword is crafted to infuse AI-generated images with the tranquil essence of early mornings. It helps evoke scenes suffused with freshness and calmness, inspired by natural dew that forms at dawn. Incorporating this atmosphere emphasizes soft lighting and delicate moisture on natural elements, enriching images with subtle reflections, enhanced textures, and a gentle glow. This keyword is especially effective for nature photography, landscape artworks, or lifestyle visuals aiming to convey purity and renewal. Utilizing 'Morning Dew Atmosphere' adds realistic environmental context, heightening emotional impact and visual appeal through serene and inviting compositions.",
+    "bestUseCases": [
+      "Nature and landscape photography recreations highlighting early morning freshness",
+      "Wellness, spa, and organic product advertising visuals requiring purity and calmness",
+      "Editorial layouts focusing on seasonal or time-of-day themes involving dawn or early morning"
+    ],
+    "relatedKeywords": [
+      "Early Morning Light",
+      "Dew Drops Macro",
+      "Serene Landscape"
+    ],
+    "difficulty": "Beginner",
+    "slug": "morning-dew-atmosphere",
+    "categorySlug": "atmosphere",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Cinematic Fog Layers",
+    "category": "Atmosphere",
+    "published": true,
+    "seoTitle": "Cinematic Fog Layers: Enhance Atmospheric Depth in AI Images",
+    "metaDescription": "Discover how cinematic fog layers add depth and mood to AI-generated images, with tips, prompt formulas, and best use cases for stunning atmospheric visuals.",
+    "heroImage": {
+      "src": "/images/keywords/cinematic-fog-layers.png",
+      "alt": "Dramatic landscape with cinematic multiple fog layers softly enveloping trees and hills under warm golden light",
+      "title": "Cinematic Fog Layers Atmosphere in Landscape",
+      "background": "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"
+    },
+    "overview": "Adding cinematic fog layers in AI-generated images enhances the visual depth and emotional impact by simulating atmospheric conditions. These misty layers create a natural gradation of clarity and concealment, guiding viewer focus and evoking a sense of mystery or serenity. Cinematic fog often interacts with lighting to produce volumetric effects, enriching compositions with realism and subtle drama. Artists and designers leverage this effect to elevate landscapes, urban scenes, or fantasy visuals, making them feel immersive and evocative. With proper prompt construction, cinematic fog layers can transform flat images into multi-dimensional experiences.",
+    "bestUseCases": [
+      "Moody landscape photography or digital art",
+      "Fantasy or sci-fi environments with atmospheric drama",
+      "Urban night scenes with diffused street lighting"
+    ],
+    "relatedKeywords": [
+      "Volumetric Lighting",
+      "Misty Atmosphere",
+      "Moody Landscape"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "cinematic-fog-layers",
+    "categorySlug": "atmosphere",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 3
   }
 ] satisfies KeywordMetadata[];
