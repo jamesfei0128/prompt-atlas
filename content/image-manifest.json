@@ -4235,6 +4235,30 @@
       "generationPrompt": "16:9 cinematic landscape with multiple translucent fog layers softly enveloping hills and trees, warm golden sunlight filtering through mist, atmospheric depth, volumetric lighting, realistic materials, clean editorial composition, no text, no logos",
       "category": "Atmosphere",
       "keywordSlug": "cinematic-fog-layers"
+    },
+    {
+      "filename": "rain-soaked-street-mood.png",
+      "altText": "Photorealistic wet urban street reflecting lights under overcast sky",
+      "imageTitle": "Rain-Soaked Street Mood Urban Scene",
+      "generationPrompt": "16:9 photorealistic image of a rain-soaked urban street at dusk, wet asphalt reflecting vibrant neon signs and street lamps, moody overcast sky, cinematic lighting, subtle depth of field, no text, no logos",
+      "category": "Atmosphere",
+      "keywordSlug": "rain-soaked-street-mood"
+    },
+    {
+      "filename": "leading-lines-perspective.png",
+      "altText": "Scenic pathway with trees forming strong leading lines drawing towards a sunset horizon",
+      "imageTitle": "Leading Lines Perspective on a Scenic Pathway",
+      "generationPrompt": "16:9 composition of a peaceful forest pathway with strong leading lines perspective formed by tall trees converging toward the warm sunset horizon, soft natural light, high detail, realistic materials, no text, no logos",
+      "category": "Composition",
+      "keywordSlug": "leading-lines-perspective"
+    },
+    {
+      "filename": "symmetrical-framing-technique.png",
+      "altText": "Close-up of a modern architectural building featuring symmetrical framing with a strong vertical axis and balanced lighting",
+      "imageTitle": "Modern Architecture Symmetrical Framing",
+      "generationPrompt": "A modern architectural building photographed with symmetrical framing, strong vertical axis, balanced natural lighting, realistic materials, sharp details, clean composition, editorial style, 16:9 aspect ratio, no text, no logos",
+      "category": "Composition",
+      "keywordSlug": "symmetrical-framing-technique"
     }
   ]
 }

@@ -15921,5 +15921,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 3
+  },
+  {
+    "title": "Rain-Soaked Street Mood",
+    "category": "Atmosphere",
+    "published": true,
+    "seoTitle": "Rain-Soaked Street Mood: Capturing Atmospheric Urban Scenes",
+    "metaDescription": "Explore the Rain-Soaked Street Mood keyword to create atmospheric AI images of wet urban streets with reflections and moody lighting, perfect for editorial and commercial use.",
+    "heroImage": {
+      "src": "/images/keywords/rain-soaked-street-mood.png",
+      "alt": "Photorealistic wet urban street reflecting lights under overcast sky",
+      "title": "Rain-Soaked Street Mood Urban Scene",
+      "background": "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"
+    },
+    "overview": "The Rain-Soaked Street Mood keyword guides AI models to create compelling urban or small-town street scenes drenched in rain. By focusing on wet surfaces, reflections of lights and buildings, and the overall subdued or dramatic ambiance post-rain, images evoke a distinct emotional tone often associated with melancholy, nostalgia, or tranquility. This keyword enhances photorealistic textures such as glistening asphalt and adds natural depth through puddles and rainy reflections, making generated images suitable for storytelling or commercial usages such as advertising and editorial illustration.",
+    "bestUseCases": [
+      "Urban environment photography simulations for editorial or advertising",
+      "Book or magazine covers seeking evocative, moody atmospheres",
+      "Background visuals for films, games, or virtual environments requiring realistic wet street scenes"
+    ],
+    "relatedKeywords": [
+      "Night City Rain",
+      "Urban Reflection",
+      "Moody Street Scene"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "rain-soaked-street-mood",
+    "categorySlug": "atmosphere",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Leading Lines Perspective",
+    "category": "Composition",
+    "published": true,
+    "seoTitle": "Leading Lines Perspective in AI Image Prompts",
+    "metaDescription": "Learn how to use Leading Lines Perspective in AI image prompts for dynamic, focused compositions that enhance visual storytelling and depth.",
+    "heroImage": {
+      "src": "/images/keywords/leading-lines-perspective.png",
+      "alt": "Scenic pathway with trees forming strong leading lines drawing towards a sunset horizon",
+      "title": "Leading Lines Perspective on a Scenic Pathway",
+      "background": "linear-gradient(135deg, #fbfaf7 0%, #e5e0d8 48%, #89968f 100%)"
+    },
+    "overview": "Leading Lines Perspective is a fundamental compositional tool used to create engaging and dynamic images by guiding the viewer’s eye along lines that lead to a subject or point of interest. In AI image generation, prompts that include this keyword encourage the model to incorporate elements like roads, railings, shadows, or architectural features that form natural lines, enhancing depth and narrative flow. This technique helps break static compositions by adding movement and focus, often resulting in images that feel immersive and professionally composed. It is especially effective in landscape, architectural, and portraiture AI-generated visuals.",
+    "bestUseCases": [
+      "Architectural photography featuring roads or hallways with clear vanishing points",
+      "Landscape scenes utilizing rivers, fences, or pathways to draw attention",
+      "Portraits set in environments where natural or artificial lines frame the subject"
+    ],
+    "relatedKeywords": [
+      "Vanishing Point",
+      "Symmetry Composition",
+      "Depth of Field"
+    ],
+    "difficulty": "Beginner",
+    "slug": "leading-lines-perspective",
+    "categorySlug": "composition",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Symmetrical Framing Technique",
+    "category": "Composition",
+    "published": true,
+    "seoTitle": "Symmetrical Framing Technique: Master AI Image Composition",
+    "metaDescription": "Explore the Symmetrical Framing Technique in AI image prompts. Learn definition, prompt formulas, best uses, and pro tips for balanced, compelling visuals.",
+    "heroImage": {
+      "src": "/images/keywords/symmetrical-framing-technique.png",
+      "alt": "Close-up of a modern architectural building featuring symmetrical framing with a strong vertical axis and balanced lighting",
+      "title": "Modern Architecture Symmetrical Framing",
+      "background": "linear-gradient(135deg, #fbfaf7 0%, #e5e0d8 48%, #89968f 100%)"
+    },
+    "overview": "The Symmetrical Framing Technique is a fundamental compositional strategy used to produce visually balanced and engaging images in AI-generated art. By aligning key visual elements symmetrically around a central axis—either vertically or horizontally—this technique promotes harmony and draws the viewer's attention directly to the subject. It is especially popular in architecture, portraiture, product photography, and nature scenes. Incorporating this into AI prompts helps model outputs maintain structure, reducing chaotic or off-balance compositions. Symmetrical images often evoke a sense of stability, elegance, and calm, making them well-suited for editorial, commercial, and fine art uses. Understanding this technique allows users to craft prompts that yield aesthetically pleasing and professional results consistently.",
+    "bestUseCases": [
+      "Architectural photography showcasing buildings and interiors",
+      "Product images highlighting symmetrical design and detailing",
+      "Portraits and editorial shots emphasizing balanced composition"
+    ],
+    "relatedKeywords": [
+      "Balanced Composition",
+      "Central Composition",
+      "Geometric Framing"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "symmetrical-framing-technique",
+    "categorySlug": "composition",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];

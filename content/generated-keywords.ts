@@ -49644,4 +49644,380 @@ export const generatedKeywordSeeds: Keyword[] = [{
       "answer": "Excessive fog can obscure details and create muddy visuals. Balanced layering and careful lighting descriptions prevent this."
     }
   ]
+  },
+  {
+    title: "Rain-Soaked Street Mood",
+    category: "Atmosphere",
+    published: true,
+    seoTitle: "Rain-Soaked Street Mood: Capturing Atmospheric Urban Scenes",
+    metaDescription: "Explore the Rain-Soaked Street Mood keyword to create atmospheric AI images of wet urban streets with reflections and moody lighting, perfect for editorial and commercial use.",
+    heroImage: keywordHero("rain-soaked-street-mood", "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"),
+    definition: "Rain-Soaked Street Mood in AI image prompting refers to the atmospheric depiction of urban or rural streets after rainfall, emphasizing wet surfaces, reflective puddles, overcast or nuanced lighting, and a moody ambiance. Including this keyword modifies the AI's focus to generate images that showcase the interplay of rain effects on streets, enhancing realism and moodiness in the scene.",
+    visualCharacteristics: [
+    "Wet pavement with glossy reflections",
+    "Subtle, diffused lighting with overcast skies",
+    "Moody atmosphere with muted or saturated colors"
+  ],
+    overview: "The Rain-Soaked Street Mood keyword guides AI models to create compelling urban or small-town street scenes drenched in rain. By focusing on wet surfaces, reflections of lights and buildings, and the overall subdued or dramatic ambiance post-rain, images evoke a distinct emotional tone often associated with melancholy, nostalgia, or tranquility. This keyword enhances photorealistic textures such as glistening asphalt and adds natural depth through puddles and rainy reflections, making generated images suitable for storytelling or commercial usages such as advertising and editorial illustration.",
+    whatItDoes: "When incorporated in prompts, Rain-Soaked Street Mood shifts the AI's rendering priorities towards surfaces that convincingly capture water effects and lighting interaction typical after rain events. It encourages enhanced reflections, muted or diffused daylight scenarios, and an immersive atmospheric haze or mist. These changes transport the scene into a more realistic and emotionally evocative state by emphasizing environmental storytelling through weather. The effect influences composition by adding subtle texture detail, changing color balance towards blues and greys, and highlighting wet surfaces to increase visual interest.",
+    bestUseCases: [
+    "Urban environment photography simulations for editorial or advertising",
+    "Book or magazine covers seeking evocative, moody atmospheres",
+    "Background visuals for films, games, or virtual environments requiring realistic wet street scenes"
+  ],
+    relatedKeywords: [
+    "Night City Rain",
+    "Urban Reflection",
+    "Moody Street Scene"
+  ],
+    examplePrompt: "rain-soaked street at dusk, wet asphalt reflecting neon signs, moody overcast sky, realistic textures, photorealistic",
+    promptExamples: [
+    "rain-soaked street at dusk, wet asphalt reflecting neon signs, moody overcast sky, realistic textures, photorealistic",
+    "empty city street after heavy rain, glowing puddles with streetlamp reflections, soft mist, cinematic lighting",
+    "rain-soaked cobblestone street, reflections of vintage buildings, cloudy sky, atmospheric depth, artistic photograph style"
+  ],
+    commercialApplications: [
+    "Advertising campaigns for fashion or automotive featuring wet street allure",
+    "Editorial imagery for weather or travel magazines showcasing rainy urban moods",
+    "Ecommerce backgrounds for product displays with stylish rainy textures"
+  ],
+    adobeStockPotential: "Rain-Soaked Street Mood images have strong potential on Adobe Stock and similar platforms due to their high demand for emotive, cinematic urban photography. This keyword helps generate premium-quality visuals fit for editorial uses, advertising, and digital media that require authentic moods connected to rainy weather or city life. Such images complement growing trends in atmospheric storytelling, lifestyle branding, and environmental design applications. Including this keyword in submissions can position contributors well for diverse licensing requests.",
+    difficulty: "Intermediate",
+    articleSections: [
+    {
+      "type": "definition",
+      "title": "Definition",
+      "body": "Rain-Soaked Street Mood describes an atmospheric style emphasizing the look and feel of streets after rainfall. It highlights wet, reflective surfaces, diffused lighting, and an overall moody tone, helping AI models generate immersive urban scenes rich in texture and ambiance.",
+      "items": [
+        "Focus on wet pavement and puddles",
+        "Includes reflective surfaces and subtle lighting",
+        "Creates a moody, overcast or post-rain atmosphere"
+      ]
+    },
+    {
+      "type": "promptFormula",
+      "title": "Prompt Formula",
+      "body": "Use this structure to build prompts for Rain-Soaked Street Mood:\n\n[Scene description], rain-soaked street, wet pavement reflecting [elements like neon signs, street lamps, buildings], overcast sky or soft diffused lighting, mood-driven color grading, realistic textures",
+      "items": [
+        "Scene description + rain-soaked street",
+        "Specify reflections (neon, street lamps, buildings)",
+        "Mention lighting style (overcast, diffused)",
+        "Add mood adjectives (moody, cinematic)",
+        "Request photorealistic textures"
+      ]
+    },
+    {
+      "type": "bestUseCases",
+      "title": "Best Use Cases",
+      "body": "",
+      "items": [
+        "Creating atmospheric urban photography for editorials or advertising",
+        "Designing moody book or magazine covers",
+        "Producing cinematic backgrounds for games or films"
+      ]
+    },
+    {
+      "type": "industryApplications",
+      "title": "Industry Applications",
+      "body": "This keyword is highly applicable in various commercial fields. Advertisers leverage Rain-Soaked Street Mood for fashion and automotive shoots invoking sophistication and atmosphere. Editorial content uses these visuals for weather features, city life articles, or travel spreads. In eCommerce, wet urban scenes provide stylish, versatile backdrops that enhance product imagery with mood and texture, appealing to modern consumer sensibilities.",
+      "items": [
+        "Fashion and automotive advertising campaigns",
+        "Editorial spreads in magazines and digital media",
+        "Ecommerce product backgrounds and social media content"
+      ]
+    },
+    {
+      "type": "commonMistakes",
+      "title": "Common Mistakes",
+      "body": "Common errors when using Rain-Soaked Street Mood include: overly generic prompts that omit specifics about reflections or lighting, resulting in flat or unrealistic wet effects; excessive saturation, creating unnatural color tones; and ignoring scene composition, which can make reflections look artificial. To avoid these, always specify key elements like light sources reflected, weather conditions, and surface types, and balance color grading toward natural palettes.",
+      "items": [
+        "Vague descriptions omitting reflections or lighting detail",
+        "Over-saturated or unnatural colors",
+        "Ignoring scene composition and light direction",
+        "Missing texture details on wet surfaces"
+      ]
+    },
+    {
+      "type": "advancedTechniques",
+      "title": "Advanced Techniques",
+      "body": "Enhance Rain-Soaked Street Mood prompts by layering constraints such as time of day (dusk, dawn), specific light source types (neon signs, street lamps), and weather bundles (mist, light rain). Combine with lens effects like shallow depth of field for artistic focus or long exposure blur for motion. Use modifiers for materials (cobblestone, asphalt) to increase surface realism, and experiment with color grading keywords (desaturated, cool tones) to fine-tune mood.",
+      "items": [
+        "Add specific time of day (dawn, dusk)",
+        "Include multiple light sources for complex reflections",
+        "Combine with weather effects (mist, drizzle)",
+        "Use lens modifiers (shallow DOF, long exposure)",
+        "Specify surface materials (cobblestone, asphalt)"
+      ]
+    },
+    {
+      "type": "professionalWorkflow",
+      "title": "Professional Workflow",
+      "body": "A streamlined workflow begins with a clear scene brief outlining subject, lighting, and mood goals incorporating Rain-Soaked Street Mood descriptors. Generate multiple variations to capture a range of lighting and reflection effects. Evaluate results for photorealism and emotional tone, discarding flat or overly synthetic images. Refine prompts iteratively to improve surface details and atmosphere. Finally, perform minor post-processing for contrast and color calibration, ensuring images meet professional quality standards and client needs.",
+      "items": [
+        "Prepare detailed brief with lighting and mood specifics",
+        "Generate multiple image variants",
+        "Critically assess realism and atmosphere",
+        "Iteratively refine prompts",
+        "Polish images with post-processing if needed"
+      ]
+    }
+  ],
+    faqs: [
+    {
+      "question": "How do I make reflections look realistic in a rain-soaked street scene?",
+      "answer": "Specify the objects being reflected, such as neon signs or street lamps, and describe the surface materials accurately. Including lighting conditions like overcast skies or glowing light sources helps the AI render believable reflections."
+    },
+    {
+      "question": "Can I use Rain-Soaked Street Mood for fantasy or sci-fi cityscapes?",
+      "answer": "Yes, combining this keyword with genre-specific descriptors can create moody wet urban environments in fantasy or sci-fi styles, as long as you also specify relevant futuristic elements to maintain thematic consistency."
+    }
+  ]
+  },
+  {
+    title: "Leading Lines Perspective",
+    category: "Composition",
+    published: true,
+    seoTitle: "Leading Lines Perspective in AI Image Prompts",
+    metaDescription: "Learn how to use Leading Lines Perspective in AI image prompts for dynamic, focused compositions that enhance visual storytelling and depth.",
+    heroImage: keywordHero("leading-lines-perspective", "linear-gradient(135deg, #fbfaf7 0%, #e5e0d8 48%, #89968f 100%)"),
+    definition: "Leading Lines Perspective is a compositional technique that uses imaginary or real lines within an image to direct the viewer’s eye towards the main subject or focal point, creating a sense of depth and guiding visual flow. When included in AI image prompts, specifying 'leading lines perspective' instructs the model to emphasize linear elements that guide attention and enhance spatial organization.",
+    visualCharacteristics: [
+    "Lines converging towards a focal point",
+    "Sense of depth and directional flow",
+    "Enhanced focus on the main subject"
+  ],
+    overview: "Leading Lines Perspective is a fundamental compositional tool used to create engaging and dynamic images by guiding the viewer’s eye along lines that lead to a subject or point of interest. In AI image generation, prompts that include this keyword encourage the model to incorporate elements like roads, railings, shadows, or architectural features that form natural lines, enhancing depth and narrative flow. This technique helps break static compositions by adding movement and focus, often resulting in images that feel immersive and professionally composed. It is especially effective in landscape, architectural, and portraiture AI-generated visuals.",
+    whatItDoes: "In AI prompt design, adding 'leading lines perspective' steers the image generation towards compositions where lines—literal or implied—direct the viewer's gaze and create a three-dimensional feel. This enhances the sense of depth and clarifies the image's focal point, making it easier for the viewer to interpret the visual hierarchy. As a result, images feel more balanced and purposeful, helping storytelling and engagement. The technique also aids in producing visually appealing and natural images, which align well with editorial and commercial standards.",
+    bestUseCases: [
+    "Architectural photography featuring roads or hallways with clear vanishing points",
+    "Landscape scenes utilizing rivers, fences, or pathways to draw attention",
+    "Portraits set in environments where natural or artificial lines frame the subject"
+  ],
+    relatedKeywords: [
+    "Vanishing Point",
+    "Symmetry Composition",
+    "Depth of Field"
+  ],
+    examplePrompt: "A misty forest trail with strong leading lines perspective, converging tree branches and pathway",
+    promptExamples: [
+    "A misty forest trail with strong leading lines perspective, converging tree branches and pathway",
+    "Modern city street photography showcasing leading lines perspective, with roads and buildings drawing toward the sunset",
+    "Portrait of a person sitting by a pier, using leading lines perspective of the wooden planks guiding the eye"
+  ],
+    commercialApplications: [
+    "Advertising campaigns focusing on urban environments that use lines to create focus",
+    "Editorial visuals in magazines to enhance narrative flow and visual impact",
+    "Ecommerce product shoots using environmental lines to highlight items in lifestyle contexts"
+  ],
+    adobeStockPotential: "Images generated using 'leading lines perspective' are highly suitable for premium stock libraries like Adobe Stock due to their professional composition and visual clarity. These images tend to attract buyers looking for dynamic, visually compelling photographs or illustrations that convey movement, direction, and focus. The technique's universality across genres—like architecture, travel, and lifestyle—ensures a broad market appeal, increasing commercial viability and consistent download rates.",
+    difficulty: "Beginner",
+    articleSections: [
+    {
+      "type": "definition",
+      "title": "Definition",
+      "body": "Leading Lines Perspective is a visual strategy that guides the viewer’s eye through an image along converging lines toward a central point or subject. In AI image prompts, this keyword signals the creation of compositions emphasizing linear elements such as roads, fences, or architectural features that naturally draw attention and imply depth, making images more dynamic and organized."
+    },
+    {
+      "type": "promptFormula",
+      "title": "Prompt Formula",
+      "body": "Use these patterns to incorporate Leading Lines Perspective effectively:\n- \"[scene description] with strong leading lines perspective converging toward [subject]\"\n- \"[environment] featuring prominent leading lines guiding the eye to [focus]\"\n- \"[subject] framed by architectural leading lines perspective with clear vanishing points\"\nCombining descriptive elements with directional line cues enhances AI image coherence and composition.",
+      "items": [
+        "\"[scene] with strong leading lines perspective converging towards [subject]\"",
+        "\"[environment] featuring leading lines guiding the eye to [focus]\"",
+        "\"[subject] framed by architectural leading lines with clear vanishing points\""
+      ]
+    },
+    {
+      "type": "bestUseCases",
+      "title": "Best Use Cases",
+      "items": [
+        "Architectural photography emphasizing roads, corridors, or staircases leading the viewer to a focal point",
+        "Outdoor landscapes featuring natural paths, rivers, or fences to create depth and focus",
+        "Portrait compositions where environmental lines direct attention to the subject"
+      ]
+    },
+    {
+      "type": "creativeVariations",
+      "title": "Creative Variations",
+      "body": "Vary the appearance of leading lines to diversify outputs:\n- Use different line types: natural (trees, rivers) vs. man-made (rails, streets)\n- Experiment with lighting: strong shadows for contrast or soft diffused light for mood\n- Apply color themes: monochromatic lines or vibrant accents\n- Alter perspectives: low angle emphasizing lines upward or aerial views focusing on patterns\nThese adjustments enrich the creative scope while maintaining the core leading lines effect.",
+      "items": [
+        "Natural versus architectural leading lines",
+        "High contrast lighting with shadows enhancing lines",
+        "Color contrast emphasizing the directional lines",
+        "Low angle or aerial perspectives showcasing line patterns"
+      ]
+    },
+    {
+      "type": "industryApplications",
+      "title": "Industry Applications",
+      "body": "Leading Lines Perspective serves multiple commercial fields by enhancing visual storytelling and directing viewer focus. Advertisers use this to craft impactful urban or product imagery where lines create attention pathways. Editorial content leverages it to structure dynamic covers or articles with clear hierarchy, while ecommerce platforms benefit by guiding potential buyers’ eyes directly to featured products through environmental lines, elevating visual engagement and conversions.",
+      "items": [
+        "Advertising: dynamic urban and product focus visuals",
+        "Editorial: clear, engaging compositional narratives",
+        "Ecommerce: environmental lines highlighting products"
+      ]
+    },
+    {
+      "type": "commonMistakes",
+      "title": "Common Mistakes",
+      "body": "Some typical pitfalls include:\n- Overusing lines causing visual clutter rather than clarity\n- Creating lines that lead the eye out of the frame, losing viewer interest\n- Ignoring balance, resulting in a composition where lines overpower the subject\n- Using vague or unspecified line directions that confuse AI and cause generic images\nAvoid by defining the target focal point clearly and ensuring lines support rather than compete with the subject.",
+      "items": [
+        "Excessive or cluttered lines diluting focus",
+        "Lines leading outside the image boundaries",
+        "Lines overpowering or distracting from subject",
+        "Vague line direction causing generic compositions"
+      ]
+    },
+    {
+      "type": "advancedTechniques",
+      "title": "Advanced Techniques",
+      "body": "Refine your prompts by combining leading lines with: \n- Specific vanishing point placements for precise depth control\n- Directional lighting to accentuate lines naturally\n- Secondary compositional elements like framing or contrast to complement lines\n- Layering textures or reflections to add complexity\nUse constraints like “leading lines perspective with central vanishing point and soft morning light” for nuanced control over image mood and structure.",
+      "items": [
+        "Specify vanishing point placement",
+        "Combine with directional light sources",
+        "Add complementary framing elements",
+        "Incorporate textures or reflections for depth"
+      ]
+    },
+    {
+      "type": "professionalWorkflow",
+      "title": "Professional Workflow",
+      "body": "Start with a clear brief defining the focal subject and desired line types. Generate multiple AI outputs using varied prompts emphasizing leading lines perspective. Review images focusing on line clarity, subject focus, and overall balance. Select top candidates and refine prompts by adjusting lighting or line severity to enhance depth or mood. Finalize images through minor post-processing if needed, ensuring technical polish and compositional strength fit commercial demands.",
+      "items": [
+        "Define focal subject and line type",
+        "Generate varied leading line prompts",
+        "Evaluate for clarity and focus",
+        "Refine lighting and line prominence",
+        "Post-process for polish if needed"
+      ]
+    }
+  ],
+    faqs: [
+    {
+      "question": "How does including 'leading lines perspective' affect AI-generated images?",
+      "answer": "It instructs the AI to emphasize compositional lines that guide the viewer’s eye through the image, creating depth and focus on a subject or point of interest."
+    },
+    {
+      "question": "Can leading lines be natural elements as well as man-made?",
+      "answer": "Yes, leading lines can be formed by natural features like rivers or tree rows, and man-made structures such as roads, rails, or architectural elements."
+    }
+  ]
+  },
+  {
+    title: "Symmetrical Framing Technique",
+    category: "Composition",
+    published: true,
+    seoTitle: "Symmetrical Framing Technique: Master AI Image Composition",
+    metaDescription: "Explore the Symmetrical Framing Technique in AI image prompts. Learn definition, prompt formulas, best uses, and pro tips for balanced, compelling visuals.",
+    heroImage: keywordHero("symmetrical-framing-technique", "linear-gradient(135deg, #fbfaf7 0%, #e5e0d8 48%, #89968f 100%)"),
+    definition: "Symmetrical Framing Technique in AI image prompting refers to composing images so that the main subject and its surroundings are mirrored evenly across a central axis, creating a balanced and harmonious visual effect. This technique guides AI to generate images where elements on one side reflect those on the other, enhancing structure and aesthetic appeal.",
+    visualCharacteristics: [
+    "Perfect mirror-like balance between left and right sides",
+    "Central subject framed evenly with symmetrical elements",
+    "Creates harmonious, formal, and visually stable compositions"
+  ],
+    overview: "The Symmetrical Framing Technique is a fundamental compositional strategy used to produce visually balanced and engaging images in AI-generated art. By aligning key visual elements symmetrically around a central axis—either vertically or horizontally—this technique promotes harmony and draws the viewer's attention directly to the subject. It is especially popular in architecture, portraiture, product photography, and nature scenes. Incorporating this into AI prompts helps model outputs maintain structure, reducing chaotic or off-balance compositions. Symmetrical images often evoke a sense of stability, elegance, and calm, making them well-suited for editorial, commercial, and fine art uses. Understanding this technique allows users to craft prompts that yield aesthetically pleasing and professional results consistently.",
+    whatItDoes: "Using Symmetrical Framing in AI image prompts instructs the model to generate compositions where visual elements mirror each other, enhancing clarity and focus. This method reduces visual noise and creates a strong focal point by evenly distributing shapes, colors, and textures across the frame. It reinforces patterns and geometric forms, often making scenes feel formal, clean, and purposeful. For AI, specifying symmetrical framing guides the placement of subjects and backgrounds in a balanced way, avoiding awkward asymmetry. The result is images that are easier to understand at-a-glance and often perceived as more refined and classic in style, improving their appeal in professional contexts.",
+    bestUseCases: [
+    "Architectural photography showcasing buildings and interiors",
+    "Product images highlighting symmetrical design and detailing",
+    "Portraits and editorial shots emphasizing balanced composition"
+  ],
+    relatedKeywords: [
+    "Balanced Composition",
+    "Central Composition",
+    "Geometric Framing"
+  ],
+    examplePrompt: "Elegant modern cathedral with reflective symmetrical framing, crisp lighting, detailed textures",
+    promptExamples: [
+    "Elegant modern cathedral with reflective symmetrical framing, crisp lighting, detailed textures",
+    "Minimalist perfume bottle on a symmetrical mirrored surface, soft shadows, high clarity",
+    "Professional headshot with symmetrical background elements, soft focus, natural lighting"
+  ],
+    commercialApplications: [
+    "Advertising campaigns for luxury products",
+    "Editorial images in magazines and websites",
+    "Branding visuals for symmetry-focused companies"
+  ],
+    adobeStockPotential: "Symmetrical framing images have high commercial value in stock photography due to their universal appeal and versatile applications. They provide clean, eye-catching visuals suitable for advertising, editorial content, and corporate branding. Their balanced composition fits well in diverse thematic collections such as architecture, fashion, tech, and nature. Given stock platforms' prioritization of sharply composed, aesthetically pleasing images, symmetrical framing photos tend to attract buyers seeking polished and professional content. Additionally, these images integrate seamlessly into layouts that require formal yet captivating visuals, increasing their licensing potential on platforms like Adobe Stock.",
+    difficulty: "Intermediate",
+    articleSections: [
+    {
+      "type": "definition",
+      "title": "Definition",
+      "body": "Symmetrical Framing Technique is a method of composing images where elements on either side of a central axis are mirrored to create balance and harmony. In AI image prompts, it instructs the model to arrange visual components evenly, producing a polished and formal aesthetic that guides viewer focus effectively."
+    },
+    {
+      "type": "promptFormula",
+      "title": "Prompt Formula",
+      "body": "Use phrases that highlight symmetry and balanced composition, combined with subject and lighting details to refine results. Example patterns include:",
+      "items": [
+        "Symmetrical framing with [subject], centered composition",
+        "Mirror-like symmetry highlighting [object/scene] with soft lighting",
+        "Balanced, even composition showcasing [details] with crisp clarity"
+      ]
+    },
+    {
+      "type": "bestUseCases",
+      "title": "Best Use Cases",
+      "items": [
+        "Architectural photos emphasizing building facades and interiors",
+        "Product photography for symmetrical or high-design objects",
+        "Portrait and fashion photography featuring balanced backgrounds and poses"
+      ]
+    },
+    {
+      "type": "advancedTechniques",
+      "title": "Advanced Techniques",
+      "body": "To elevate symmetrical framing prompts, combine symmetry with additional constraints like depth of field, reflective surfaces, or nuanced color grading. Use directional adjectives to specify axis orientation (vertical or horizontal symmetry). Incorporate lighting contrasts to dramatize symmetrical patterns, or add foreground elements framed symmetrically to increase dimensionality.",
+      "items": [
+        "Specify vertical or horizontal symmetry explicitly",
+        "Add reflections or mirrored surfaces for complex symmetry",
+        "Combine with depth of field prompts to isolate the subject",
+        "Use contrasting light and shadow symmetrically for drama"
+      ]
+    },
+    {
+      "type": "professionalWorkflow",
+      "title": "Professional Workflow",
+      "body": "Start by briefing the concept and context of symmetrical framing tailored to the subject. Generate initial images using the prompt formula with symmetry keywords. Select images with clear balanced structure and favorable lighting. Refine chosen images by enhancing symmetry details, adjusting color harmony, or requesting variations focusing on subtler compositional corrections. Finalize by incorporating in layouts or client presentations with consistent style parameters.",
+      "items": [
+        "Brief concept emphasizing balanced composition",
+        "Generate multiple image variations with symmetry prompts",
+        "Select images exhibiting precise symmetry and clarity",
+        "Refine with focus on lighting and detail balance",
+        "Integrate final images into professional projects"
+      ]
+    },
+    {
+      "type": "relatedStyles",
+      "title": "Related Styles",
+      "items": [
+        "Balanced Composition",
+        "Central Composition",
+        "Geometric Framing"
+      ]
+    },
+    {
+      "type": "modelSpecificTips",
+      "title": "Model-Specific Tips",
+      "body": "For best results across AI image models, use clear symmetry descriptors like “symmetrical framing” or “mirror-like balance.” Avoid vague terms; specify axis orientation where supported. Pair with detailed subject descriptions and lighting conditions to reduce ambiguity. Since some models interpret symmetry loosely, verify outputs and iterate with modifiers such as “perfect symmetry” or “exactly mirrored” to tighten control.",
+      "items": [
+        "Use explicit symmetry terms in prompts",
+        "Specify axis orientation if possible",
+        "Pair with detailed subject and lighting descriptors",
+        "Iterate with modifiers like “perfect symmetry” to refine outputs"
+      ]
+    }
+  ],
+    faqs: [
+    {
+      "question": "Why use symmetrical framing in AI image prompts?",
+      "answer": "Symmetrical framing helps create balanced, visually appealing images that feel stable and focused, guiding the AI to generate more polished and professional compositions."
+    },
+    {
+      "question": "Can symmetrical framing work with any subject?",
+      "answer": "While it works best with subjects that lend themselves to balanced composition like architecture or portraits, it can be adapted creatively to many types of images."
+    }
+  ]
   }];
