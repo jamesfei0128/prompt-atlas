@@ -16011,5 +16011,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Split Complementary Palette",
+    "category": "Color",
+    "published": true,
+    "seoTitle": "Split Complementary Palette: Enhance AI Art with Balanced Colors",
+    "metaDescription": "Discover how the Split Complementary Palette enriches AI-generated images using balanced color harmony. Learn prompts, use cases, and industry applications.",
+    "heroImage": {
+      "src": "/images/keywords/split-complementary-palette.png",
+      "alt": "Abstract artistic visualization of split complementary palette using teal, coral, and mustard hues in balanced composition",
+      "title": "Split Complementary Palette Color Harmony in AI Art",
+      "background": "linear-gradient(135deg, #d8a365 0%, #9aa982 48%, #6e879f 100%)"
+    },
+    "overview": "The Split Complementary Palette is a popular color harmony technique in AI-generated images where one base color is complemented by two colors adjacent to its direct complement. This combination creates a pleasing visual balance that avoids the intensity of direct complements while maintaining contrast and vibrancy. Using this palette in AI prompts helps produce artwork with dynamic yet balanced coloration, enhancing mood and depth without overwhelming the viewer. It is favored for its versatility across different art styles and subjects, making images look sophisticated and visually engaging. This approach is especially useful in digital art, editorial imagery, and design projects seeking subtle yet effective color interplay.",
+    "bestUseCases": [
+      "Editorial and magazine hero images requiring balanced, premium color schemes",
+      "Branding visuals where subtle color harmony supports sophisticated aesthetics",
+      "Interior design renders needing natural yet vibrant color contrasts"
+    ],
+    "relatedKeywords": [
+      "analogous palette",
+      "complementary palette",
+      "triadic color harmony"
+    ],
+    "difficulty": "Beginner",
+    "slug": "split-complementary-palette",
+    "categorySlug": "color",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Iridescent Color Shifts",
+    "category": "Color",
+    "published": true,
+    "seoTitle": "Iridescent Color Shifts: Enhancing AI Images with Dynamic Hues",
+    "metaDescription": "Discover how 'Iridescent Color Shifts' enrich AI-generated images with dynamic, shimmering colors. Learn prompt techniques, best uses, and advanced tips for vibrant visuals.",
+    "heroImage": {
+      "src": "/images/keywords/iridescent-color-shifts.png",
+      "alt": "Close-up of a glossy surface displaying iridescent color shifts with smoothly transitioning teal, pink, and gold hues under soft lighting",
+      "title": "Iridescent Color Shifts on Glossy Surface",
+      "background": "linear-gradient(135deg, #d8a365 0%, #9aa982 48%, #6e879f 100%)"
+    },
+    "overview": "Iridescent Color Shifts transform AI-generated imagery by adding visually appealing, dynamic color changes that simulate the natural phenomenon of iridescence. This effect is often seen in materials like soap bubbles, oil slicks, butterfly wings, and pearls. By integrating this keyword into prompts, artists and designers can achieve vibrant, shifting hues that enhance the realism and allure of their images. The result is a sophisticated, contemporary aesthetic that is ideal for fashion, product visualization, and fantasy visuals. The shimmering interplay between light and color enriches surface texture impressions, making objects feel more tactile and premium.",
+    "bestUseCases": [
+      "Close-up product renders such as cosmetics and jewelry to showcase premium materials.",
+      "Fantasy and sci-fi character designs featuring magical or exotic armor and accessories.",
+      "Abstract backgrounds and textures with flowing, colorful gradients for editorial spreads."
+    ],
+    "relatedKeywords": [
+      "Metallic Sheen",
+      "Prismatic Reflections",
+      "Holographic Texture"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "iridescent-color-shifts",
+    "categorySlug": "color",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Tactile Fabric Texture",
+    "category": "Texture & Material",
+    "published": true,
+    "seoTitle": "Tactile Fabric Texture: Enhance AI Images with Realistic Fabric Detail",
+    "metaDescription": "Discover how to use 'Tactile Fabric Texture' in AI prompts to create realistic fabric surfaces with depth and touchable detail. Perfect for designers and artists.",
+    "heroImage": {
+      "src": "/images/keywords/tactile-fabric-texture.png",
+      "alt": "Close-up of tactile fabric texture showing detailed weave and fibers on folded textile",
+      "title": "Tactile Fabric Texture Close-Up",
+      "background": "linear-gradient(135deg, #f1eee8 0%, #b8b0a3 48%, #6f6b63 100%)"
+    },
+    "overview": "Tactile fabric texture is an essential element in AI-generated images when portraying textiles realistically. It simulates the physical and visual qualities of fabric by enhancing surface details that suggest touch. This keyword adds depth, subtle shadowing, and fiber structure that give AI images a convincing textile appearance. Whether it's a coarse burlap or soft velvet, including tactile fabric texture in a prompt helps the AI provide lifelike surfaces. This is especially useful in fashion design visuals, product renders, or interiors, where believable fabric detail elevates the composition's authenticity and appeal.",
+    "bestUseCases": [
+      "Fashion photography and garment visualization",
+      "Interior design showcases featuring upholstery and curtains",
+      "Product visualization for textiles and home goods"
+    ],
+    "relatedKeywords": [
+      "Fabric Weave Detail",
+      "Textile Close-up",
+      "Material Surface Texture"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "tactile-fabric-texture",
+    "categorySlug": "texture-and-material",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 3
   }
 ] satisfies KeywordMetadata[];

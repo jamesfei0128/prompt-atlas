@@ -4259,6 +4259,30 @@
       "generationPrompt": "A modern architectural building photographed with symmetrical framing, strong vertical axis, balanced natural lighting, realistic materials, sharp details, clean composition, editorial style, 16:9 aspect ratio, no text, no logos",
       "category": "Composition",
       "keywordSlug": "symmetrical-framing-technique"
+    },
+    {
+      "filename": "split-complementary-palette.png",
+      "altText": "Abstract artistic visualization of split complementary palette using teal, coral, and mustard hues in balanced composition",
+      "imageTitle": "Split Complementary Palette Color Harmony in AI Art",
+      "generationPrompt": "16:9 high-resolution image showing balanced split complementary color palette featuring teal, coral, and mustard tones, clean composition with premium lighting, realistic materials, subtle depth, no text, no logos",
+      "category": "Color",
+      "keywordSlug": "split-complementary-palette"
+    },
+    {
+      "filename": "iridescent-color-shifts.png",
+      "altText": "Close-up of a glossy surface displaying iridescent color shifts with smoothly transitioning teal, pink, and gold hues under soft lighting",
+      "imageTitle": "Iridescent Color Shifts on Glossy Surface",
+      "generationPrompt": "16:9 ultra-detailed close-up of a glossy soap bubble showing iridescent color shifts with smooth transitions between teal, pink, and gold hues, soft studio lighting, realistic textures, no text no logos no watermark",
+      "category": "Color",
+      "keywordSlug": "iridescent-color-shifts"
+    },
+    {
+      "filename": "tactile-fabric-texture.png",
+      "altText": "Close-up of tactile fabric texture showing detailed weave and fibers on folded textile",
+      "imageTitle": "Tactile Fabric Texture Close-Up",
+      "generationPrompt": "A macro photograph style close-up of folded fabric with tactile texture showing detailed weave, natural fiber patterns, soft diffused lighting, realistic materials, clean editorial composition, premium stock-image polish, subtle depth, no text, no logos, no watermark, aspect ratio 16:9",
+      "category": "Texture & Material",
+      "keywordSlug": "tactile-fabric-texture"
     }
   ]
 }
