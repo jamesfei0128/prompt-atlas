@@ -16101,5 +16101,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 3
+  },
+  {
+    "title": "Weathered Wood Grain",
+    "category": "Texture & Material",
+    "published": true,
+    "seoTitle": "Weathered Wood Grain Texture: Key AI Prompt Keyword",
+    "metaDescription": "Explore the weathered wood grain texture keyword for AI image prompts, including definition, visual traits, prompt formulas, use cases, and professional workflow tips.",
+    "heroImage": {
+      "src": "/images/keywords/weathered-wood-grain.png",
+      "alt": "Close-up of weathered wood grain texture showing cracks and aged wood patterns",
+      "title": "Weathered Wood Grain Texture Example",
+      "background": "linear-gradient(135deg, #f1eee8 0%, #b8b0a3 48%, #6f6b63 100%)"
+    },
+    "overview": "The 'Weathered Wood Grain' keyword is essential for artists, designers, and content creators aiming to produce realistic wood textures in AI-generated images. This keyword enhances prompts by introducing textural complexity, authenticity, and age-related details characteristic of naturally worn wood surfaces. Images generated with this keyword typically exhibit rich details such as peeling paint, fine cracks, and variations in color that evoke a sense of history and tactile depth. It is particularly valuable when you want materials to appear rustic or antique, helping to set a warm, nostalgic mood. Weathered wood grain textures can be used across digital art, interior design renderings, and product mockups, ensuring visually compelling results.",
+    "bestUseCases": [
+      "Rustic interior design backgrounds for digital visualization",
+      "Vintage product packaging mockups featuring wooden crates or boxes",
+      "Nature-themed digital art requiring aged wood surfaces"
+    ],
+    "relatedKeywords": [
+      "rustic wood texture",
+      "aged wood surface",
+      "distressed wood finish"
+    ],
+    "difficulty": "Beginner",
+    "slug": "weathered-wood-grain",
+    "categorySlug": "texture-and-material",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 3
+  },
+  {
+    "title": "Crystalline Ice Texture",
+    "category": "Texture & Material",
+    "published": true,
+    "seoTitle": "Crystalline Ice Texture: Stunning Visuals for AI Image Prompts",
+    "metaDescription": "Explore the crystalline ice texture keyword for AI image generation. Learn its traits, prompt formulas, best uses, and avoid common mistakes for striking visuals.",
+    "heroImage": {
+      "src": "/images/keywords/crystalline-ice-texture.png",
+      "alt": "Close-up of crystalline ice texture showing sharp facets and translucent surfaces with subtle reflections",
+      "title": "Crystalline Ice Texture Close-Up",
+      "background": "linear-gradient(135deg, #f1eee8 0%, #b8b0a3 48%, #6f6b63 100%)"
+    },
+    "overview": "Crystalline ice texture is a powerful keyword that enriches AI-generated images with realistic and visually striking icy surfaces. By simulating the complex patterns of natural ice crystals, images gain a premium and refined look, making objects appear cold, frosted, or frozen. This texture enhances details through reflective facets and transparency effects, producing a clean and editorial style that fits modern design needs. It is especially useful when aiming for backgrounds, materials, or abstract patterns that demand a crisp and cool atmosphere with depth and subtle lighting nuances.",
+    "bestUseCases": [
+      "Winter-themed product packaging featuring frosted glass or ice effects",
+      "Backgrounds for editorial layouts with a cool, textured aesthetic",
+      "Abstract art or digital wallpapers emphasizing crystalline and translucent patterns"
+    ],
+    "relatedKeywords": [
+      "Frosted Glass Texture",
+      "Winter Snow Texture",
+      "Translucent Crystal Surface"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "crystalline-ice-texture",
+    "categorySlug": "texture-and-material",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Product Showcase Layout",
+    "category": "Commercial Use",
+    "published": true,
+    "seoTitle": "Product Showcase Layout: Elevate Commercial Image Design",
+    "metaDescription": "Discover how 'Product Showcase Layout' keyword enhances AI image prompts to create clean, premium commercial visuals with realistic materials and refined lighting.",
+    "heroImage": {
+      "src": "/images/keywords/product-showcase-layout.png",
+      "alt": "Modern product showcase layout featuring clean, balanced arrangement with realistic materials and refined lighting",
+      "title": "Product Showcase Layout for Commercial Use",
+      "background": "linear-gradient(135deg, #edf1ee 0%, #c9d2cb 48%, #6f8375 100%)"
+    },
+    "overview": "Using 'Product Showcase Layout' in an AI image prompt directs the model to emphasize clarity and professionalism in product presentation. The focus is on clean editorial compositions with premium polish, emphasizing realistic materials and subtle depth through refined lighting. This layout excludes any on-image text, logos, or watermarks to maintain versatility across commercial applications. Ideal for hero images and thumbnails, it produces images that communicate product quality and style effectively, fitting well with modern e-commerce and advertising visual standards. The keyword is essential for designers and marketers aiming to generate polished product visuals through AI.",
+    "bestUseCases": [
+      "E-commerce product pages and hero banners",
+      "Digital catalogs and online advertisements",
+      "Social media promotional images showcasing product features"
+    ],
+    "relatedKeywords": [
+      "Minimalist Product Display",
+      "Editorial Product Photography",
+      "Commercial Product Composition"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "product-showcase-layout",
+    "categorySlug": "commercial-use",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];
