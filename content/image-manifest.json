@@ -4307,6 +4307,30 @@
       "generationPrompt": "A clean modern product showcase layout featuring a balanced arrangement of consumer products on a neutral background, refined soft lighting creating subtle depth and realistic textures, no text, no logos, no watermarks, high resolution, premium stock-image style, editorial composition, 16:9 aspect ratio",
       "category": "Commercial Use",
       "keywordSlug": "product-showcase-layout"
+    },
+    {
+      "filename": "minimalist-brand-identity.png",
+      "altText": "Minimalist brand identity logo with clean layout and muted colors",
+      "imageTitle": "Minimalist Brand Identity Visual Example",
+      "generationPrompt": "16:9 clean minimalist brand identity logo, simple geometric shapes, muted neutral color palette, soft diffused lighting, realistic materials, premium stock image quality, no text, no logos, no watermark",
+      "category": "Commercial Use",
+      "keywordSlug": "minimalist-brand-identity"
+    },
+    {
+      "filename": "packaging-design-mockup.png",
+      "altText": "Realistic packaging design mockup with matte cardboard box on clean white background",
+      "imageTitle": "Packaging Design Mockup - Matte Cardboard Box",
+      "generationPrompt": "16:9 image of a high-resolution packaging design mockup featuring a matte cardboard box with subtle shadows and refined studio lighting on a clean white background, no text, no logos",
+      "category": "Commercial Use",
+      "keywordSlug": "packaging-design-mockup"
+    },
+    {
+      "filename": "high-key-lighting-style.png",
+      "altText": "Bright portrait of a woman with high key lighting, soft shadows, and white background",
+      "imageTitle": "Woman Portrait in High Key Lighting Style",
+      "generationPrompt": "16:9 photo of a smiling young woman with flawless skin under bright high key lighting, soft shadows, white background, clean and airy atmosphere, realistic materials, premium editorial quality, no text, no logos",
+      "category": "Lighting",
+      "keywordSlug": "high-key-lighting-style"
     }
   ]
 }

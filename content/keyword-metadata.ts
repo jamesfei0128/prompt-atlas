@@ -16191,5 +16191,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Minimalist Brand Identity",
+    "category": "Commercial Use",
+    "published": true,
+    "seoTitle": "Minimalist Brand Identity: Clean & Modern AI Image Prompts",
+    "metaDescription": "Explore how to create minimalist brand identity visuals using AI. Learn key traits, prompt formulas, top use cases, creative variations, and industry applications.",
+    "heroImage": {
+      "src": "/images/keywords/minimalist-brand-identity.png",
+      "alt": "Minimalist brand identity logo with clean layout and muted colors",
+      "title": "Minimalist Brand Identity Visual Example",
+      "background": "linear-gradient(135deg, #edf1ee 0%, #c9d2cb 48%, #6f8375 100%)"
+    },
+    "overview": "Minimalist Brand Identity prompts guide AI to produce sleek and elegant visuals that embody simplicity and clarity. By focusing on restrained use of color, minimal decoration, and clear spatial hierarchies, these prompts generate images that communicate brand values efficiently and stylishly. This style suits businesses and designers seeking refined aesthetics without excess detail or ornamentation. The minimalist approach enhances versatility for various media, ensuring visuals stay timeless and professional. Using these prompts, creators can obtain polished editorial-quality brand assets matching contemporary design trends.",
+    "bestUseCases": [
+      "Corporate logos and wordmarks emphasizing simplicity",
+      "Brand style guides showcasing core visual elements",
+      "Website headers or business cards with clean layouts"
+    ],
+    "relatedKeywords": [
+      "Clean Logo Design",
+      "Modern Typography",
+      "Simple Brand Aesthetic"
+    ],
+    "difficulty": "Beginner",
+    "slug": "minimalist-brand-identity",
+    "categorySlug": "commercial-use",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Packaging Design Mockup",
+    "category": "Commercial Use",
+    "published": true,
+    "seoTitle": "Packaging Design Mockup - Create Realistic Product Visuals",
+    "metaDescription": "Learn how to craft stunning packaging design mockups with AI prompts that showcase realistic materials, refined lighting, and clean compositions for commercial use.",
+    "heroImage": {
+      "src": "/images/keywords/packaging-design-mockup.png",
+      "alt": "Realistic packaging design mockup with matte cardboard box on clean white background",
+      "title": "Packaging Design Mockup - Matte Cardboard Box",
+      "background": "linear-gradient(135deg, #edf1ee 0%, #c9d2cb 48%, #6f8375 100%)"
+    },
+    "overview": "Packaging Design Mockups are essential tools used to showcase and preview product packaging in a realistic setting. When incorporated into AI image prompts, this keyword directs the model to produce highly polished representations of packaging that focus on materials, shapes, and lighting to mimic real-world visuals. These mockups are invaluable for designers who want to visualize their branding concepts without producing physical prototypes. The style typically embodies modern, editorial aesthetics with refined lighting and subtle depth to highlight package details clearly. The outputs are ideal for commercial presentations, e-commerce promotions, and portfolio displays.",
+    "bestUseCases": [
+      "Displaying branding concepts for client approvals",
+      "E-commerce product image preparation for packaging-focused items",
+      "Marketing materials showcasing packaging aesthetics before production"
+    ],
+    "relatedKeywords": [
+      "Product Label Design",
+      "Branding Mockup",
+      "Box Packaging"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "packaging-design-mockup",
+    "categorySlug": "commercial-use",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "High Key Lighting Style",
+    "category": "Lighting",
+    "published": true,
+    "seoTitle": "High Key Lighting Style: Bright, Soft, and Airy Illumination",
+    "metaDescription": "Explore High Key Lighting Style, a bright and low-contrast lighting technique perfect for clean, airy images. Learn prompt formulas, use cases, and pro tips.",
+    "heroImage": {
+      "src": "/images/keywords/high-key-lighting-style.png",
+      "alt": "Bright portrait of a woman with high key lighting, soft shadows, and white background",
+      "title": "Woman Portrait in High Key Lighting Style",
+      "background": "linear-gradient(135deg, #1f2523 0%, #8d6a45 48%, #f3dfb8 100%)"
+    },
+    "overview": "High Key Lighting Style is widely used in photography, film, and digital art to evoke feelings of positivity, cleanliness, and openness. This lighting style removes hard shadows by employing multiple light sources or diffusers, resulting in an image that feels soft and inviting. In the context of AI-generated imagery, using 'high key lighting' in prompts guides the model to prioritize bright exposure, subdued shadows, and an overall light-toned palette. It is especially effective for portraits, product photography, and scenes meant to feel fresh and uplifting. The style enhances details subtly without harsh contrasts, making subjects appear flawless and approachable.",
+    "bestUseCases": [
+      "Portrait photography emphasizing flawless skin and bright expressions",
+      "Product shots needing a clean, minimalistic feel with true-to-color presentation",
+      "Advertising visuals requiring a cheerful, optimistic ambiance"
+    ],
+    "relatedKeywords": [
+      "Soft Lighting",
+      "Low Contrast Lighting",
+      "Studio Lighting Setup"
+    ],
+    "difficulty": "Beginner",
+    "slug": "high-key-lighting-style",
+    "categorySlug": "lighting",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];
