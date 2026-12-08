@@ -16281,5 +16281,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Soft Focus Glow",
+    "category": "Lighting",
+    "published": true,
+    "seoTitle": "Soft Focus Glow: Enhance Images with Dreamy Lighting Effects",
+    "metaDescription": "Discover how 'Soft Focus Glow' enriches AI-generated images with gentle luminous effects. Learn prompt formulas, uses, common mistakes, and pro tips.",
+    "heroImage": {
+      "src": "/images/keywords/soft-focus-glow.png",
+      "alt": "Portrait of a woman with soft focus glow lighting, warm diffused highlights, and gentle luminous haze",
+      "title": "Portrait with Soft Focus Glow Effect",
+      "background": "linear-gradient(135deg, #1f2523 0%, #8d6a45 48%, #f3dfb8 100%)"
+    },
+    "overview": "The 'Soft Focus Glow' keyword modifies AI-generated images by introducing a delicate, diffused light effect that reduces sharpness and contrast, creating a dreamy and flattering look. This lighting style is ideal for portraits, still life, and scenes needing a romantic or vintage feel. It helps emphasize mood and softness, evoking warmth and nostalgia. When applied, the glow gently wraps subjects with a luminous haze without overpowering details, enhancing overall image appeal with subtle, natural-looking lighting transitions. This effect is widely used in editorial photography, product showcases, and creative visual storytelling to bring softness and understated elegance.",
+    "bestUseCases": [
+      "Romantic or vintage portrait photography with dreamy ambiance",
+      "Product shots requiring subtle elegance and smooth lighting",
+      "Editorial or lifestyle scenes needing warm, flattering illumination"
+    ],
+    "relatedKeywords": [
+      "Diffused Lighting",
+      "Cinematic Glow",
+      "Dreamy Atmosphere"
+    ],
+    "difficulty": "Beginner",
+    "slug": "soft-focus-glow",
+    "categorySlug": "lighting",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Cold Blue Lighting Tone",
+    "category": "Lighting",
+    "published": true,
+    "seoTitle": "Cold Blue Lighting Tone: Enhance Your AI Images with Cool Mood",
+    "metaDescription": "Discover how Cold Blue Lighting Tone transforms AI images with cool, moody lighting. Learn prompt formulas, use cases, and expert techniques for stunning visuals.",
+    "heroImage": {
+      "src": "/images/keywords/cold-blue-lighting-tone.png",
+      "alt": "Portrait illuminated using cold blue lighting tone with soft shadows",
+      "title": "Cold Blue Lighting Tone Portrait",
+      "background": "linear-gradient(135deg, #1f2523 0%, #8d6a45 48%, #f3dfb8 100%)"
+    },
+    "overview": "Cold Blue Lighting Tone is a popular stylistic choice in AI-generated imagery that shifts the lighting palette toward cool blues. This tone influences the perceived time of day, mood, and setting by leveraging color psychology associated with coldness and tranquility. Artists and designers use this lighting to create scenes resembling moonlit nights, underwater environments, or futuristic atmospheres. Incorporating Cold Blue Lighting Tone in prompts helps achieve a polished, cinematic look with refined contrast and subtle depth, making images feel modern and emotionally resonant. It is commonly paired with realistic materials and clean compositions to highlight textures under cool light without introducing distracting warmth.",
+    "bestUseCases": [
+      "Concept art depicting night or winter scenes needing cool ambiance",
+      "Futuristic or sci-fi visuals emphasizing technology under cold light",
+      "Product photography where a sleek, polished blue tint enhances metallic or glass materials"
+    ],
+    "relatedKeywords": [
+      "cool lighting tone",
+      "blue hour lighting",
+      "moody lighting"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "cold-blue-lighting-tone",
+    "categorySlug": "lighting",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Fog Filled Valley Scene",
+    "category": "Atmosphere",
+    "published": true,
+    "seoTitle": "Fog Filled Valley Scene: Create Atmospheric AI Landscapes",
+    "metaDescription": "Discover how to generate stunning fog filled valley scenes with AI. Learn definitions, prompt formulas, and creative variations for atmospheric landscapes.",
+    "heroImage": {
+      "src": "/images/keywords/fog-filled-valley-scene.png",
+      "alt": "Fog filled valley landscape with soft diffused light and dense mist obscuring distant hills",
+      "title": "Misty Fog Filled Valley Scene at Dawn",
+      "background": "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"
+    },
+    "overview": "A fog filled valley scene blends natural geography with atmospheric mood, characterized by mist or low fog settling within a valley's contours. This keyword guides AI models to render images with ethereal, softened features where visibility is reduced but compositionally intriguing. The effect brings out depth through layers of haze, rendering distant objects in muted tones and closer ones with sharper nuances. Such scenes evoke tranquility, mystery, and natural beauty, making them popular for artistic landscapes, environmental storytelling, and ambient backgrounds. Integrating this prompt focuses the AI on replicating realistic weather phenomena and subtle light diffusion.",
+    "bestUseCases": [
+      "Creating moody landscape backgrounds for editorial photography",
+      "Designing serene nature wallpaper or desktop backgrounds",
+      "Developing atmospheric scenes for film storyboards or game environments"
+    ],
+    "relatedKeywords": [
+      "misty forest landscape",
+      "mountain sunrise scene",
+      "early morning fog"
+    ],
+    "difficulty": "Beginner",
+    "slug": "fog-filled-valley-scene",
+    "categorySlug": "atmosphere",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];

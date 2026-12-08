@@ -4331,6 +4331,30 @@
       "generationPrompt": "16:9 photo of a smiling young woman with flawless skin under bright high key lighting, soft shadows, white background, clean and airy atmosphere, realistic materials, premium editorial quality, no text, no logos",
       "category": "Lighting",
       "keywordSlug": "high-key-lighting-style"
+    },
+    {
+      "filename": "soft-focus-glow.png",
+      "altText": "Portrait of a woman with soft focus glow lighting, warm diffused highlights, and gentle luminous haze",
+      "imageTitle": "Portrait with Soft Focus Glow Effect",
+      "generationPrompt": "16:9 portrait of a woman with soft focus glow lighting, warm diffused light, gentle luminous haze, subtle blur around edges, realistic skin texture, clean editorial style, premium stock photo quality, no text, no logos",
+      "category": "Lighting",
+      "keywordSlug": "soft-focus-glow"
+    },
+    {
+      "filename": "cold-blue-lighting-tone.png",
+      "altText": "Portrait illuminated using cold blue lighting tone with soft shadows",
+      "imageTitle": "Cold Blue Lighting Tone Portrait",
+      "generationPrompt": "16:9 portrait of a person illuminated by cold blue lighting tone, soft shadows, realistic skin texture, cinematic atmosphere, no text, no logos",
+      "category": "Lighting",
+      "keywordSlug": "cold-blue-lighting-tone"
+    },
+    {
+      "filename": "fog-filled-valley-scene.png",
+      "altText": "Fog filled valley landscape with soft diffused light and dense mist obscuring distant hills",
+      "imageTitle": "Misty Fog Filled Valley Scene at Dawn",
+      "generationPrompt": "16:9 panoramic view of a fog filled valley at dawn with soft golden light filtering through dense mist, silhouetted pine trees on valley slopes, realistic atmospheric depth, premium stock photo quality, no text, no logos",
+      "category": "Atmosphere",
+      "keywordSlug": "fog-filled-valley-scene"
     }
   ]
 }
