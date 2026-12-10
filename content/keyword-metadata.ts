@@ -16371,5 +16371,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Stormy Weather Mood",
+    "category": "Atmosphere",
+    "published": true,
+    "seoTitle": "Stormy Weather Mood: Capturing Intense Atmospheric Drama",
+    "metaDescription": "Explore how to craft AI image prompts with the 'Stormy Weather Mood' keyword for dramatic, moody visuals rich in atmospheric tension and dynamic skies.",
+    "heroImage": {
+      "src": "/images/keywords/stormy-weather-mood.png",
+      "alt": "Dramatic stormy weather landscape with dark swirling clouds and lightning striking over rugged terrain",
+      "title": "Stormy Weather Mood Landscape",
+      "background": "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"
+    },
+    "overview": "The 'Stormy Weather Mood' keyword is a powerful tool for AI image creators aiming to evoke drama and intensity in their visuals through natural atmospheric conditions. It transforms scenes by incorporating turbulent weather elements such as menacing thunderclouds, gusty winds, and intermittent lightning flashes. This keyword enriches the emotional tone of imagery, making it suitable for narrative storytelling, cinematic landscapes, or expressive art. By simulating the natural complexity of storms, it draws viewer attention and conveys tension or impending change.",
+    "bestUseCases": [
+      "Creating dramatic cinematic landscape backgrounds",
+      "Visual storytelling for suspense or thriller themes",
+      "Designs emphasizing intense natural environments"
+    ],
+    "relatedKeywords": [
+      "Moody Atmosphere",
+      "Dramatic Sky",
+      "Rainy Day"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "stormy-weather-mood",
+    "categorySlug": "atmosphere",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Desert Heat Haze",
+    "category": "Atmosphere",
+    "published": true,
+    "seoTitle": "Desert Heat Haze: Creating Realistic Atmospheric Effects in AI Art",
+    "metaDescription": "Explore how to craft desert heat haze effects in AI image generation to add realism and depth, enhancing landscapes with shimmering heat distortion.",
+    "heroImage": {
+      "src": "/images/keywords/desert-heat-haze.png",
+      "alt": "Desert landscape with sunlit shimmering heat haze creating atmospheric distortion over sand dunes",
+      "title": "Desert Heat Haze Shimmering Effect",
+      "background": "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"
+    },
+    "overview": "Desert Heat Haze is an atmospheric effect used in AI-generated art to simulate the visual phenomenon of heat rising in desert landscapes. This effect introduces subtle distortions and shimmering reflections above surfaces like sand dunes and rocky terrain, replicating the natural appearance of heated air in extreme environments. Including 'Desert Heat Haze' in your AI prompts enhances the realism and depth of outdoor scenes by emphasizing temperature and environmental conditions. This keyword particularly benefits scenes designed to convey summer, drought, or desert themes, elevating their immersive quality with refined lighting and natural distortion.",
+    "bestUseCases": [
+      "Desert landscape photography simulations with realistic atmospheric heat distortion",
+      "Advertising visuals for summer products needing an arid, hot environment",
+      "Fantasy or sci-fi scenes set in harsh desert planets requiring immersive heat effects"
+    ],
+    "relatedKeywords": [
+      "Desert Landscape",
+      "Heat Distortion",
+      "Atmospheric Effects"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "desert-heat-haze",
+    "categorySlug": "atmosphere",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Coastal Breeze Atmosphere",
+    "category": "Atmosphere",
+    "published": true,
+    "seoTitle": "Coastal Breeze Atmosphere: Enhance AI Images with Fresh Seaside Vibes",
+    "metaDescription": "Discover how the Coastal Breeze Atmosphere keyword enhances AI image prompts by adding fresh, airy seaside vibes with subtle light and natural textures.",
+    "heroImage": {
+      "src": "/images/keywords/coastal-breeze-atmosphere.png",
+      "alt": "serene coastal scene with soft sunlight and gentle sea breeze effect showing sandy beach and fluttering grasses",
+      "title": "Coastal Breeze Atmosphere Visual Example",
+      "background": "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"
+    },
+    "overview": "The Coastal Breeze Atmosphere keyword empowers AI image prompts by embedding the sensory qualities of a fresh, gentle seaside wind. It influences generated images to embody lightness and an airy feel, often including natural elements like sandy shores, softly waving grasses, or calm ocean vistas. This atmosphere creates a serene and refreshing visual mood, ideal for scenes evoking relaxation or natural beauty. The subtle interplay of light and movement captured by this keyword helps produce images that feel both inviting and authentic, enhancing landscape, lifestyle, or product visuals set near the coast.",
+    "bestUseCases": [
+      "Lifestyle photography featuring beachwear or outdoor leisure",
+      "Travel and tourism promotions highlighting coastal destinations",
+      "Product shots with natural backgrounds for eco-friendly brands"
+    ],
+    "relatedKeywords": [
+      "Ocean Mist Ambiance",
+      "Seaside Twilight Mood",
+      "Fresh Sea Air Effect"
+    ],
+    "difficulty": "Beginner",
+    "slug": "coastal-breeze-atmosphere",
+    "categorySlug": "atmosphere",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 3
   }
 ] satisfies KeywordMetadata[];

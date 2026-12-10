@@ -4315,27 +4315,27 @@
     "keyword": "Stormy Weather Mood",
     "slug": "stormy-weather-mood",
     "category": "Atmosphere",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-10-17T13:21:40.687Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-10T00:27:32.775Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Desert Heat Haze",
     "slug": "desert-heat-haze",
     "category": "Atmosphere",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-10-17T13:21:40.687Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-10T00:33:12.768Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Coastal Breeze Atmosphere",
     "slug": "coastal-breeze-atmosphere",
     "category": "Atmosphere",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-10-17T13:21:40.687Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-10T00:33:42.726Z",
     "source": "openai-discovery"
   },
   {

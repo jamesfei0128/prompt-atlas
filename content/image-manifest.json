@@ -4355,6 +4355,30 @@
       "generationPrompt": "16:9 panoramic view of a fog filled valley at dawn with soft golden light filtering through dense mist, silhouetted pine trees on valley slopes, realistic atmospheric depth, premium stock photo quality, no text, no logos",
       "category": "Atmosphere",
       "keywordSlug": "fog-filled-valley-scene"
+    },
+    {
+      "filename": "stormy-weather-mood.png",
+      "altText": "Dramatic stormy weather landscape with dark swirling clouds and lightning striking over rugged terrain",
+      "imageTitle": "Stormy Weather Mood Landscape",
+      "generationPrompt": "16:9 ultra-realistic scene of a rugged rocky terrain under dark swirling storm clouds, vivid lightning strikes illuminating dynamic skies, rain falling with wet reflective surfaces, dramatic chiaroscuro lighting, cinematic atmosphere, no text, no logos",
+      "category": "Atmosphere",
+      "keywordSlug": "stormy-weather-mood"
+    },
+    {
+      "filename": "desert-heat-haze.png",
+      "altText": "Desert landscape with sunlit shimmering heat haze creating atmospheric distortion over sand dunes",
+      "imageTitle": "Desert Heat Haze Shimmering Effect",
+      "generationPrompt": "16:9 ultra-realistic desert landscape under bright midday sun with visible shimmering heat haze distortions above golden sand dunes, warm color tones, refined lighting, subtle atmospheric depth, no text, no logos",
+      "category": "Atmosphere",
+      "keywordSlug": "desert-heat-haze"
+    },
+    {
+      "filename": "coastal-breeze-atmosphere.png",
+      "altText": "serene coastal scene with soft sunlight and gentle sea breeze effect showing sandy beach and fluttering grasses",
+      "imageTitle": "Coastal Breeze Atmosphere Visual Example",
+      "generationPrompt": "16:9 photo-realistic image of a sandy beach with gentle coastal breeze fluttering dune grasses and calm ocean waves under soft golden hour light, clean editorial composition, premium stock-image quality, refined natural textures, no text, no logos, no watermark",
+      "category": "Atmosphere",
+      "keywordSlug": "coastal-breeze-atmosphere"
     }
   ]
 }
