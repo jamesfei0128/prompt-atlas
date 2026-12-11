@@ -4379,6 +4379,30 @@
       "generationPrompt": "16:9 photo-realistic image of a sandy beach with gentle coastal breeze fluttering dune grasses and calm ocean waves under soft golden hour light, clean editorial composition, premium stock-image quality, refined natural textures, no text, no logos, no watermark",
       "category": "Atmosphere",
       "keywordSlug": "coastal-breeze-atmosphere"
+    },
+    {
+      "filename": "quiet-snowfall-mood.png",
+      "altText": "Serene winter landscape with gentle snowfall and soft diffuse lighting creating quiet snowfall mood",
+      "imageTitle": "Quiet Snowfall Mood - Serene Winter Scene",
+      "generationPrompt": "A tranquil winter forest under gentle snowfall, soft diffused lighting casting muted cool tones over snow-covered pine trees, subtle depth and fine snowflake details, realistic materials, no text, no logos, 16:9",
+      "category": "Atmosphere",
+      "keywordSlug": "quiet-snowfall-mood"
+    },
+    {
+      "filename": "triangular-composition-layout.png",
+      "altText": "Example of a triangular composition layout with three focal points forming a balanced triangle",
+      "imageTitle": "Triangular Composition Layout Example",
+      "generationPrompt": "16:9 image of three people forming a triangular composition in a clean editorial style, premium lighting, subtle depth, realistic materials, no text, no logos, no watermark",
+      "category": "Composition",
+      "keywordSlug": "triangular-composition-layout"
+    },
+    {
+      "filename": "center-weighted-composition.png",
+      "altText": "AI generated portrait with center weighted composition showing a woman centered in the frame with balanced lighting",
+      "imageTitle": "Portrait featuring Center Weighted Composition",
+      "generationPrompt": "16:9 portrait of a woman, center weighted composition, soft natural lighting, high resolution, clean editorial style, premium stock-image polish, realistic skin texture, subtle depth, no text, no logos, no watermark",
+      "category": "Composition",
+      "keywordSlug": "center-weighted-composition"
     }
   ]
 }

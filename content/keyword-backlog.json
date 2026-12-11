@@ -4342,27 +4342,27 @@
     "keyword": "Quiet Snowfall Mood",
     "slug": "quiet-snowfall-mood",
     "category": "Atmosphere",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-10-17T13:21:40.687Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-11T02:58:54.174Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Triangular Composition Layout",
     "slug": "triangular-composition-layout",
     "category": "Composition",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-10-17T13:21:40.687Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-11T02:59:27.175Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Center Weighted Composition",
     "slug": "center-weighted-composition",
     "category": "Composition",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-10-17T13:21:40.687Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-11T02:59:57.506Z",
     "source": "openai-discovery"
   },
   {

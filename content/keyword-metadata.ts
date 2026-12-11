@@ -16461,5 +16461,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 3
+  },
+  {
+    "title": "Quiet Snowfall Mood",
+    "category": "Atmosphere",
+    "published": true,
+    "seoTitle": "Quiet Snowfall Mood: Capturing Serene Winter Atmospheres",
+    "metaDescription": "Discover how to use the 'Quiet Snowfall Mood' prompt keyword to create serene, softly lit winter images with gentle snow and tranquil vibes in AI art.",
+    "heroImage": {
+      "src": "/images/keywords/quiet-snowfall-mood.png",
+      "alt": "Serene winter landscape with gentle snowfall and soft diffuse lighting creating quiet snowfall mood",
+      "title": "Quiet Snowfall Mood - Serene Winter Scene",
+      "background": "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"
+    },
+    "overview": "The 'Quiet Snowfall Mood' keyword is designed to steer AI-generated images into capturing the peaceful essence of winter's gentle snowfall. It foregrounds qualities such as soft snowflakes falling silently, a hushed environment, and a calm, reflective atmosphere. This mood creates images with subtle depth and refined lighting that evoke feelings of stillness and introspection. It is ideal for creating winter scenes that feel intimate and soothing rather than harsh or busy, making it a versatile prompt addition for art seeking emotional resonance and understated beauty.",
+    "bestUseCases": [
+      "Seasonal greeting cards or winter holiday visuals requiring a calm, cozy feel",
+      "Backgrounds or hero images for nature blogs, meditation apps, or wellness brands",
+      "Editorial illustrations for winter-related articles focusing on tranquility and introspection"
+    ],
+    "relatedKeywords": [
+      "Soft Winter Glow",
+      "Tranquil Snowy Landscape",
+      "Gentle Snowfall Scene"
+    ],
+    "difficulty": "Beginner",
+    "slug": "quiet-snowfall-mood",
+    "categorySlug": "atmosphere",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Triangular Composition Layout",
+    "category": "Composition",
+    "published": true,
+    "seoTitle": "Triangular Composition Layout: Master AI Image Composition",
+    "metaDescription": "Learn how to use the Triangular Composition Layout to create balanced, dynamic AI images. Perfect for editorial, advertising, and creative visuals.",
+    "heroImage": {
+      "src": "/images/keywords/triangular-composition-layout.png",
+      "alt": "Example of a triangular composition layout with three focal points forming a balanced triangle",
+      "title": "Triangular Composition Layout Example",
+      "background": "linear-gradient(135deg, #fbfaf7 0%, #e5e0d8 48%, #89968f 100%)"
+    },
+    "overview": "The Triangular Composition Layout is a classic yet powerful method for arranging visual elements in AI-generated images. By positioning three key focal points to form an implied triangle, this layout enhances the sense of balance and movement, making images more aesthetically pleasing and engaging. Using this layout in AI prompts helps the model understand desired spatial relationships and focal arrangements, resulting in compositions that naturally guide the viewer’s eye around the image. This technique is especially useful in editorial photography, advertising visuals, and artistic projects where clarity and visual flow are critical. Incorporating it into your AI prompts provides structure without limiting creative expression, leading to striking and well-organized images suitable for premium usage.",
+    "bestUseCases": [
+      "Editorial photography compositions emphasizing balanced storytelling",
+      "Advertising visuals needing strong focal points and dynamic flow",
+      "Fine art and conceptual imagery requiring harmonious layouts"
+    ],
+    "relatedKeywords": [
+      "Rule of Thirds Composition",
+      "Golden Ratio Layout",
+      "Symmetrical Composition"
+    ],
+    "difficulty": "Beginner",
+    "slug": "triangular-composition-layout",
+    "categorySlug": "composition",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 3
+  },
+  {
+    "title": "Center Weighted Composition",
+    "category": "Composition",
+    "published": true,
+    "seoTitle": "Center Weighted Composition in AI Image Prompts",
+    "metaDescription": "Explore center weighted composition for AI-generated images. Learn definition, prompt formulas, best uses, advanced tips, and professional workflows.",
+    "heroImage": {
+      "src": "/images/keywords/center-weighted-composition.png",
+      "alt": "AI generated portrait with center weighted composition showing a woman centered in the frame with balanced lighting",
+      "title": "Portrait featuring Center Weighted Composition",
+      "background": "linear-gradient(135deg, #fbfaf7 0%, #e5e0d8 48%, #89968f 100%)"
+    },
+    "overview": "Center weighted composition is a classic photographic and artistic approach that places the primary subject or object at the center of the image canvas. This method naturally draws viewer attention directly to the focal point, offering harmonious balance and emphasis. When incorporated into AI image generation prompts, specifying center weighted composition helps the model prioritize central placement of key elements, reducing peripheral distractions. This approach is especially effective for portraits, product photography, and editorial visuals where clear subject emphasis is desired. Its simplicity and visual stability make it a popular choice for creating compelling and professional images with AI tools.",
+    "bestUseCases": [
+      "Professional portrait photography with strong subject focus",
+      "Product showcases requiring clear central emphasis",
+      "Editorial layouts needing balanced, formal visual impact"
+    ],
+    "relatedKeywords": [
+      "Rule of Thirds",
+      "Symmetrical Composition",
+      "Minimalist Composition"
+    ],
+    "difficulty": "Beginner",
+    "slug": "center-weighted-composition",
+    "categorySlug": "composition",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];
