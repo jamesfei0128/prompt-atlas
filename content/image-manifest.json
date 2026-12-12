@@ -4403,6 +4403,30 @@
       "generationPrompt": "16:9 portrait of a woman, center weighted composition, soft natural lighting, high resolution, clean editorial style, premium stock-image polish, realistic skin texture, subtle depth, no text, no logos, no watermark",
       "category": "Composition",
       "keywordSlug": "center-weighted-composition"
+    },
+    {
+      "filename": "muted-pastel-palette.png",
+      "altText": "Soft interior styled with muted pastel palette in natural lighting",
+      "imageTitle": "Calm interior space in muted pastel palette",
+      "generationPrompt": "16:9 calm modern interior room with large windows, soft muted pastel palette colors, natural diffused light, minimalistic furniture, realistic textures, clean editorial style, no text, no logos",
+      "category": "Color",
+      "keywordSlug": "muted-pastel-palette"
+    },
+    {
+      "filename": "bold-primary-color-blocks.png",
+      "altText": "Abstract geometric composition featuring large bold blocks of primary colors red, blue, and yellow",
+      "imageTitle": "Bold Primary Color Blocks Abstract Design",
+      "generationPrompt": "16:9 abstract geometric composition with large bold blocks of primary colors red, blue, and yellow, clean editorial style, subtle lighting, realistic materials, no text, no logos",
+      "category": "Color",
+      "keywordSlug": "bold-primary-color-blocks"
+    },
+    {
+      "filename": "golden-hour-lighting.png",
+      "altText": "Outdoor scene during golden hour lighting with warm sunlight casting soft shadows",
+      "imageTitle": "Golden Hour Lighting Outdoor Scene",
+      "generationPrompt": "16:9 photo-realistic image of a serene outdoor landscape during golden hour lighting, warm golden hues, soft long shadows, soft glowing highlights, clean editorial composition, premium stock-image polish, subtle depth, realistic materials, no text, no logos",
+      "category": "Lighting",
+      "keywordSlug": "golden-hour-lighting"
     }
   ]
 }

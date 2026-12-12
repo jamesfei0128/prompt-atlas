@@ -16551,5 +16551,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Muted Pastel Palette",
+    "category": "Color",
+    "published": true,
+    "seoTitle": "Muted Pastel Palette: Soft, Subtle Color Schemes for AI Images",
+    "metaDescription": "Explore the Muted Pastel Palette keyword for AI image prompts. Learn how to create soft, understated color schemes for elegant and refined visuals.",
+    "heroImage": {
+      "src": "/images/keywords/muted-pastel-palette.png",
+      "alt": "Soft interior styled with muted pastel palette in natural lighting",
+      "title": "Calm interior space in muted pastel palette",
+      "background": "linear-gradient(135deg, #d8a365 0%, #9aa982 48%, #6e879f 100%)"
+    },
+    "overview": "The Muted Pastel Palette is a gentle color scheme featuring subdued pastel tones that convey softness and sophistication. Unlike bright pastels, these colors have reduced saturation, giving images a restrained yet elegant aesthetic. This palette is ideal for AI-generated visuals where a peaceful, refined mood is desired. By integrating the \"muted pastel palette\" into AI prompts, creators encourage subtle interplay of colors that avoid harsh contrasts and create harmonious compositions. This approach enhances images intended for fashion editorials, lifestyle branding, interiors, or any design favoring understated beauty and poise.",
+    "bestUseCases": [
+      "Lifestyle and fashion editorial images needing soft elegance",
+      "Interior design visuals showcasing calm, inviting spaces",
+      "Branding and packaging for products targeting sophistication and subtlety"
+    ],
+    "relatedKeywords": [
+      "Soft Lighting",
+      "Desaturated Colors",
+      "Minimalist Composition"
+    ],
+    "difficulty": "Beginner",
+    "slug": "muted-pastel-palette",
+    "categorySlug": "color",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Bold Primary Color Blocks",
+    "category": "Color",
+    "published": true,
+    "seoTitle": "Bold Primary Color Blocks in AI Image Prompts",
+    "metaDescription": "Discover how to use bold primary color blocks in AI image prompts for striking visuals. Learn definitions, prompt formulas, best use cases, advanced techniques, and workflows.",
+    "heroImage": {
+      "src": "/images/keywords/bold-primary-color-blocks.png",
+      "alt": "Abstract geometric composition featuring large bold blocks of primary colors red, blue, and yellow",
+      "title": "Bold Primary Color Blocks Abstract Design",
+      "background": "linear-gradient(135deg, #d8a365 0%, #9aa982 48%, #6e879f 100%)"
+    },
+    "overview": "Using bold primary color blocks in AI-generated images creates visually striking compositions through clean, large color areas in red, blue, and yellow. This style is often associated with modernist graphic design and abstract art, emphasizing simplicity and powerful color contrasts. Including this keyword in prompts guides the AI to focus on geometric forms with strong, saturated colors arranged in balanced, minimal layouts. The result is imagery with a clean, premium look that stands out as editorial hero images or design thumbnails. Such visuals are perfect for conveying clarity, energy, and timeless modernism.",
+    "bestUseCases": [
+      "Editorial hero images for websites or articles needing strong visual anchors",
+      "Modern marketing materials emphasizing clean, impactful color design",
+      "Artistic branding assets inspired by contemporary abstract expressionism"
+    ],
+    "relatedKeywords": [
+      "Primary Color Palette",
+      "Geometric Color Blocking",
+      "Modern Abstract Composition"
+    ],
+    "difficulty": "Beginner",
+    "slug": "bold-primary-color-blocks",
+    "categorySlug": "color",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Golden Hour Lighting",
+    "category": "Lighting",
+    "published": true,
+    "seoTitle": "Golden Hour Lighting: Enhance AI Image Prompts with Warm, Soft Light",
+    "metaDescription": "Discover how to use Golden Hour Lighting in AI image prompts to create warm, soft, and realistic lighting effects for stunning images in various creative fields.",
+    "heroImage": {
+      "src": "/images/keywords/golden-hour-lighting.png",
+      "alt": "Outdoor scene during golden hour lighting with warm sunlight casting soft shadows",
+      "title": "Golden Hour Lighting Outdoor Scene",
+      "background": "linear-gradient(135deg, #1f2523 0%, #8d6a45 48%, #f3dfb8 100%)"
+    },
+    "overview": "Golden Hour Lighting is a sought-after lighting condition in photography and digital art for its ability to transform ordinary scenes into captivating visuals. Occurring during the first hour after sunrise and the last hour before sunset, this lighting produces warm, golden hues and soft shadows, adding depth and emotion to images. Using 'golden hour lighting' in AI image prompts guides the generation towards naturalistic, warm illumination that enhances skin tones, landscapes, and objects with a gentle glow. This lighting style is excellent for creating mood-driven compositions and brings an inviting ambiance that resonates across genres from portraiture to nature photography.",
+    "bestUseCases": [
+      "Outdoor portrait photography emphasizing soft skin tones and warm ambiance",
+      "Landscape art showcasing enhanced color saturation and dramatic shadows",
+      "Product shots seeking a natural, inviting look without artificial harsh lighting"
+    ],
+    "relatedKeywords": [
+      "Soft Natural Lighting",
+      "Sunset Glow",
+      "Warm Ambient Light"
+    ],
+    "difficulty": "Beginner",
+    "slug": "golden-hour-lighting",
+    "categorySlug": "lighting",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];
