@@ -4427,6 +4427,30 @@
       "generationPrompt": "16:9 photo-realistic image of a serene outdoor landscape during golden hour lighting, warm golden hues, soft long shadows, soft glowing highlights, clean editorial composition, premium stock-image polish, subtle depth, realistic materials, no text, no logos",
       "category": "Lighting",
       "keywordSlug": "golden-hour-lighting"
+    },
+    {
+      "filename": "moody-film-atmosphere.png",
+      "altText": "Cinematic portrait with moody film atmosphere showing deep shadows and soft lighting",
+      "imageTitle": "Moody Film Atmosphere Cinematic Portrait",
+      "generationPrompt": "16:9 portrait of a person in a dimly lit urban environment, moody film atmosphere, chiaroscuro lighting, muted blues and grays, soft shadows, subtle film grain, no text, no logos",
+      "category": "Atmosphere",
+      "keywordSlug": "moody-film-atmosphere"
+    },
+    {
+      "filename": "minimalist-art-style.png",
+      "altText": "Minimalist art style image with clean shapes and muted colors",
+      "imageTitle": "Minimalist Art Style Visual Example",
+      "generationPrompt": "16:9 composition of minimalist art style scene, simple geometric shapes, muted color palette, clean smooth lines, ample negative space, soft lighting, no text, no logos",
+      "category": "Style",
+      "keywordSlug": "minimalist-art-style"
+    },
+    {
+      "filename": "vibrant-color-spectrum.png",
+      "altText": "Colorful abstract composition showcasing a vibrant spectrum of bright, saturated hues with smooth gradients and subtle depth",
+      "imageTitle": "Abstract vibrant color spectrum composition",
+      "generationPrompt": "16:9 vibrant color spectrum abstract, bright saturated hues blending smoothly, high detail, realistic depth, clean presentation, premium stock image style, no text, no logos",
+      "category": "Color",
+      "keywordSlug": "vibrant-color-spectrum"
     }
   ]
 }

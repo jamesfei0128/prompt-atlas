@@ -4396,27 +4396,27 @@
     "keyword": "Moody Film Atmosphere",
     "slug": "moody-film-atmosphere",
     "category": "Atmosphere",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.423Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-13T01:40:40.117Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Minimalist Art Style",
     "slug": "minimalist-art-style",
     "category": "Style",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.423Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-13T01:41:06.476Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Vibrant Color Spectrum",
     "slug": "vibrant-color-spectrum",
     "category": "Color",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.423Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-13T01:41:36.087Z",
     "source": "openai-discovery"
   },
   {

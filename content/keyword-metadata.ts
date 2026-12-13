@@ -16641,5 +16641,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Moody Film Atmosphere",
+    "category": "Atmosphere",
+    "published": true,
+    "seoTitle": "Moody Film Atmosphere: Enhance AI Image Prompts with Cinematic Mood",
+    "metaDescription": "Discover how to create moody film atmosphere in AI-generated images. Learn key traits, prompt formulas, best uses, and creative variations to enrich your visuals.",
+    "heroImage": {
+      "src": "/images/keywords/moody-film-atmosphere.png",
+      "alt": "Cinematic portrait with moody film atmosphere showing deep shadows and soft lighting",
+      "title": "Moody Film Atmosphere Cinematic Portrait",
+      "background": "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"
+    },
+    "overview": "Generating images with a Moody Film Atmosphere style involves integrating visual elements that emphasize emotional storytelling and dramatic mood, commonly found in classic and contemporary cinema. By adopting lighting techniques such as chiaroscuro and carefully controlling color tones toward desaturation or cool warmth, AI prompts guide the model to render scenes that feel atmospheric and layered with narrative depth. This style caters well to scenes of introspection, suspense, or nostalgia, enriching the artistic expression beyond mere visual representation. When used thoughtfully, it elevates AI art to resemble premium editorial photography or movie stills, fulfilling creative projects needing a strong emotional undercurrent.",
+    "bestUseCases": [
+      "Creating editorial portraits and dramatic character studies",
+      "Designing cinematic backgrounds and storytelling scenes",
+      "Producing moody social media visuals or music cover artwork"
+    ],
+    "relatedKeywords": [
+      "cinematic lighting",
+      "film noir style",
+      "dramatic shadows"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "moody-film-atmosphere",
+    "categorySlug": "atmosphere",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Minimalist Art Style",
+    "category": "Style",
+    "published": true,
+    "seoTitle": "Minimalist Art Style: Definition and Visual Guide",
+    "metaDescription": "Explore the Minimalist Art Style for AI image prompts. Learn key traits, prompt formulas, and professional workflows in this beginner-friendly guide.",
+    "heroImage": {
+      "src": "/images/keywords/minimalist-art-style.png",
+      "alt": "Minimalist art style image with clean shapes and muted colors",
+      "title": "Minimalist Art Style Visual Example",
+      "background": "linear-gradient(135deg, #ece7df 0%, #a9b6ad 48%, #4d5652 100%)"
+    },
+    "overview": "Minimalist Art Style is a design approach that distills visual elements to their essentials, promoting clarity and simplicity. When applied to AI-generated images, it encourages the creation of compositions with minimal details, restrained colors, and smooth textures. This style avoids complexity and ornamentation, instead highlighting core shapes and forms that convey meaning with subtlety. It suits modern, elegant visuals that emphasize calmness and balance, often used in editorial, branding, and interior design imagery. By directing AI models to this style, creators can achieve refined images that communicate effectively without excess visual noise.",
+    "bestUseCases": [
+      "Creating modern editorial illustrations with clean layouts",
+      "Designing brand assets or logos emphasizing simplicity",
+      "Producing interior design visuals showcasing uncluttered spaces"
+    ],
+    "relatedKeywords": [
+      "Flat Design",
+      "Contemporary Style",
+      "Geometric Abstraction"
+    ],
+    "difficulty": "Beginner",
+    "slug": "minimalist-art-style",
+    "categorySlug": "style",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 3
+  },
+  {
+    "title": "Vibrant Color Spectrum",
+    "category": "Color",
+    "published": true,
+    "seoTitle": "Vibrant Color Spectrum: Enhance AI Image Prompts with Bold Hues",
+    "metaDescription": "Discover how 'Vibrant Color Spectrum' enriches AI image prompts by incorporating vivid, dynamic colors for striking and lively visuals across industries.",
+    "heroImage": {
+      "src": "/images/keywords/vibrant-color-spectrum.png",
+      "alt": "Colorful abstract composition showcasing a vibrant spectrum of bright, saturated hues with smooth gradients and subtle depth",
+      "title": "Abstract vibrant color spectrum composition",
+      "background": "linear-gradient(135deg, #d8a365 0%, #9aa982 48%, #6e879f 100%)"
+    },
+    "overview": "Incorporating a 'Vibrant Color Spectrum' into AI image prompts transforms simple scenes into vivid visual narratives by emphasizing bright and diverse colors. This approach energizes images, making them stand out with bold contrasts and an appealing richness. Whether used to evoke emotion, highlight design elements, or create an engaging atmosphere, a vibrant spectrum injects a sense of life and movement. This keyword is especially effective in creative fields requiring strong visual appeal, such as advertising, fashion, or social media content. By carefully balancing saturation and composition, artists and designers can leverage this keyword to produce stunning visuals that capture attention instantly.",
+    "bestUseCases": [
+      "Creating dynamic marketing materials with eye-catching color variety",
+      "Designing fashion and lifestyle imagery that highlights bold trends",
+      "Generating vibrant social media content for higher engagement rates"
+    ],
+    "relatedKeywords": [
+      "Bright Saturation",
+      "Colorful Composition",
+      "Dynamic Lighting"
+    ],
+    "difficulty": "Beginner",
+    "slug": "vibrant-color-spectrum",
+    "categorySlug": "color",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];
