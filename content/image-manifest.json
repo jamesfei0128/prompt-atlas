@@ -4451,6 +4451,30 @@
       "generationPrompt": "16:9 vibrant color spectrum abstract, bright saturated hues blending smoothly, high detail, realistic depth, clean presentation, premium stock image style, no text, no logos",
       "category": "Color",
       "keywordSlug": "vibrant-color-spectrum"
+    },
+    {
+      "filename": "social-media-banner-layout.png",
+      "altText": "Modern social media banner layout with balanced composition and refined lighting",
+      "imageTitle": "Social Media Banner Layout Example",
+      "generationPrompt": "A clean and modern social media banner layout, horizontal rectangular format, balanced composition with central focal point, refined lighting with subtle shadows, realistic materials, no text, no logos, no watermark, suitable for commercial use, 16:9 aspect ratio",
+      "category": "Commercial Use",
+      "keywordSlug": "social-media-banner-layout"
+    },
+    {
+      "filename": "soft-box-lighting-setup.png",
+      "altText": "Professional portrait illuminated with soft box lighting setup showing even, soft shadows",
+      "imageTitle": "Soft Box Lighting Setup Example",
+      "generationPrompt": "16:9 frame of a professional fashion portrait under soft box lighting setup, smooth shadows, diffused light, studio background, realistic skin texture, clean and polished appearance, no text, no logos",
+      "category": "Lighting",
+      "keywordSlug": "soft-box-lighting-setup"
+    },
+    {
+      "filename": "misty-morning-atmosphere.png",
+      "altText": "Serene nature scene with soft diffused light and gentle morning mist enveloping trees and water",
+      "imageTitle": "Misty Morning Atmosphere over Tranquil Landscape",
+      "generationPrompt": "A tranquil lakeside scene at dawn with misty morning atmosphere, soft diffuse light, delicate fog over calm water, muted pastel colors, ultra-realistic, clean editorial style, premium stock image quality, no text or logos, 16:9",
+      "category": "Atmosphere",
+      "keywordSlug": "misty-morning-atmosphere"
     }
   ]
 }

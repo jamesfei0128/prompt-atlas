@@ -16731,5 +16731,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Social Media Banner Layout",
+    "category": "Commercial Use",
+    "published": true,
+    "seoTitle": "Social Media Banner Layout: Design Your Perfect Visual",
+    "metaDescription": "Learn how 'Social Media Banner Layout' shapes AI image prompts for clean, modern banners. Ideal for commercial projects needing polished visuals.",
+    "heroImage": {
+      "src": "/images/keywords/social-media-banner-layout.png",
+      "alt": "Modern social media banner layout with balanced composition and refined lighting",
+      "title": "Social Media Banner Layout Example",
+      "background": "linear-gradient(135deg, #edf1ee 0%, #c9d2cb 48%, #6f8375 100%)"
+    },
+    "overview": "Social Media Banner Layout is essential for creating visually compelling graphics tailored for social media platforms like Facebook, Twitter, Instagram, and LinkedIn. This layout ensures the generated images have the right dimensions and compositional balance to capture attention without clutter, facilitating the delivery of a clear message. By incorporating precise spatial arrangements and emphasizing elements such as visual hierarchy and negative space, AI prompts can produce banner images with premium stock-image polish and realistic materials. As a result, these images suit article heroes, thumbnail cards, and commercial content, blending style with functionality for optimal engagement.",
+    "bestUseCases": [
+      "Designing banner images for product launches and promotions",
+      "Creating header visuals for social media profiles and pages",
+      "Developing eye-catching thumbnail cards for blogs and articles"
+    ],
+    "relatedKeywords": [
+      "Clean Editorial Composition",
+      "Premium Stock Image Style",
+      "Realistic Lighting Effects"
+    ],
+    "difficulty": "Beginner",
+    "slug": "social-media-banner-layout",
+    "categorySlug": "commercial-use",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Soft Box Lighting Setup",
+    "category": "Lighting",
+    "published": true,
+    "seoTitle": "Soft Box Lighting Setup: Essential Guide for AI Image Prompts",
+    "metaDescription": "Discover how to use soft box lighting setup in AI image prompts to create beautifully lit images with smooth shadows and professional appeal.",
+    "heroImage": {
+      "src": "/images/keywords/soft-box-lighting-setup.png",
+      "alt": "Professional portrait illuminated with soft box lighting setup showing even, soft shadows",
+      "title": "Soft Box Lighting Setup Example",
+      "background": "linear-gradient(135deg, #1f2523 0%, #8d6a45 48%, #f3dfb8 100%)"
+    },
+    "overview": "Soft box lighting is widely used in photography and visual art to create a controlled, flattering light environment. In AI image generation, including 'Soft Box Lighting Setup' in prompts guides the model to simulate this even and diffused lighting, which softens shadows and highlights to produce a realistic, polished look. This lighting style enhances subject visibility while maintaining depth and texture, making it ideal for portraits, products, and fashion visuals. Using it in AI-generated images helps evoke a professional studio atmosphere, creating images that feel crafted and balanced without appearing flat or overly dramatic.",
+    "bestUseCases": [
+      "Creating professional studio portraits with flattering lighting",
+      "Producing product shots with even, natural illumination",
+      "Designing fashion and beauty images requiring soft shadows"
+    ],
+    "relatedKeywords": [
+      "Studio Lighting",
+      "Diffused Light",
+      "Professional Photography Lighting"
+    ],
+    "difficulty": "Beginner",
+    "slug": "soft-box-lighting-setup",
+    "categorySlug": "lighting",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Misty Morning Atmosphere",
+    "category": "Atmosphere",
+    "published": true,
+    "seoTitle": "Misty Morning Atmosphere: Capturing Serene Early-Day Ambiance",
+    "metaDescription": "Explore the Misty Morning Atmosphere keyword to create serene, softly diffused early-day images with subtle fog effects ideal for editorial and commercial use.",
+    "heroImage": {
+      "src": "/images/keywords/misty-morning-atmosphere.png",
+      "alt": "Serene nature scene with soft diffused light and gentle morning mist enveloping trees and water",
+      "title": "Misty Morning Atmosphere over Tranquil Landscape",
+      "background": "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"
+    },
+    "overview": "Misty Morning Atmosphere evokes the tranquil and ethereal mood found in early hours before sunrise or shortly after. This keyword enhances AI-generated images by blending soft light diffusion with subtle fog effects that mute colors and add atmospheric depth. Scenes often appear serene and contemplative, balancing clarity and mystery. It is ideal for landscapes, nature shots, and urban environments where a calm, peaceful vibe is desirable. The effect draws on muted tones and gentle gradients rather than harsh shadows or vivid color saturation, giving images a dreamy, almost painterly quality. Incorporating this keyword effectively requires attention to lighting direction and environmental elements to avoid flatness.",
+    "bestUseCases": [
+      "Landscape and nature photography simulations featuring lakes, forests, or fields at dawn",
+      "Urban early-morning street scenes with soft light reflections and light fog",
+      "Mood-centric editorial imagery focusing on quiet, introspective beginnings or seasonal changes"
+    ],
+    "relatedKeywords": [
+      "Foggy Forest Ambience",
+      "Early Dawn Light",
+      "Soft Diffused Lighting"
+    ],
+    "difficulty": "Beginner",
+    "slug": "misty-morning-atmosphere",
+    "categorySlug": "atmosphere",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];
