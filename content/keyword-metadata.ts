@@ -16821,5 +16821,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Leading Lines Composition",
+    "category": "Composition",
+    "published": true,
+    "seoTitle": "Leading Lines Composition: Guide to Powerful Visual Flow",
+    "metaDescription": "Explore leading lines composition to enhance AI-generated images with dynamic depth and focus. Learn formulas, visual traits, and best use cases.",
+    "heroImage": {
+      "src": "/images/keywords/leading-lines-composition.png",
+      "alt": "AI-generated image showcasing leading lines composition with converging road and distant focal point",
+      "title": "Leading Lines Composition Example",
+      "background": "linear-gradient(135deg, #fbfaf7 0%, #e5e0d8 48%, #89968f 100%)"
+    },
+    "overview": "Leading Lines Composition is a foundational visual strategy used to create dynamic images that direct the viewer's attention purposefully. By incorporating lines — such as roads, fences, shadows, or architectural elements — the composition naturally guides eyes through the image, emphasizing key subjects or themes. This approach enriches perceived depth and movement, making scenes more compelling and immersive. When applied in AI-generated imagery, specifying leading lines helps produce polished, naturally engaging visuals with a clear sense of spatial hierarchy and visual flow. It is widely utilized across photography, illustration, and digital art to enhance storytelling and visual impact.",
+    "bestUseCases": [
+      "Architectural and interior photography scenes",
+      "Nature and landscape images featuring paths, rivers, or trails",
+      "Product photography emphasizing directional placement for marketing"
+    ],
+    "relatedKeywords": [
+      "Rule of Thirds Composition",
+      "Symmetry Composition",
+      "Framing Composition"
+    ],
+    "difficulty": "Beginner",
+    "slug": "leading-lines-composition",
+    "categorySlug": "composition",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Watercolor Painting Style",
+    "category": "Style",
+    "published": true,
+    "seoTitle": "Watercolor Painting Style: AI Image Prompt Guide",
+    "metaDescription": "Learn how to use the Watercolor Painting Style keyword in AI image prompts to create soft, artistic visuals with fluid textures and delicate colors.",
+    "heroImage": {
+      "src": "/images/keywords/watercolor-painting-style.png",
+      "alt": "Watercolor painting style illustration with soft pastel colors and fluid brush strokes",
+      "title": "Watercolor Painting Style Illustration",
+      "background": "linear-gradient(135deg, #ece7df 0%, #a9b6ad 48%, #4d5652 100%)"
+    },
+    "overview": "The Watercolor Painting Style keyword transforms AI-generated images by introducing the hallmark traits of watercolor art. This style evokes a handcrafted ambiance with gentle washes of color flowing into each other, often showcasing light textures and uneven pigment spread. It is ideal for creating imagery that feels artistic, tender, and impressionistic without the harshness of digital precision. Using this style in prompts allows designers and artists to produce visuals resembling traditional watercolor paintings, suitable for editorial illustrations, greeting cards, and artistic branding. Its subtle depth and blending maintain a dreamy and elegant aesthetic that stands out in contemporary visual content.",
+    "bestUseCases": [
+      "Illustrative editorial content such as magazine covers or articles",
+      "Greeting cards and invitations with a handmade artistic feel",
+      "Branding materials requiring artisanal, organic visuals"
+    ],
+    "relatedKeywords": [
+      "Ink Sketch Style",
+      "Pastel Drawing Style",
+      "Gouache Painting Style"
+    ],
+    "difficulty": "Beginner",
+    "slug": "watercolor-painting-style",
+    "categorySlug": "style",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "High Key Lighting Technique",
+    "category": "Lighting",
+    "published": true,
+    "seoTitle": "High Key Lighting Technique: Bright & Clean Visuals Explained",
+    "metaDescription": "Explore the High Key Lighting Technique for brighter, minimal-shadow AI images ideal for editorial and commercial projects with easy prompt formulas.",
+    "heroImage": {
+      "src": "/images/keywords/high-key-lighting-technique.png",
+      "alt": "Portrait of a smiling woman softly lit using the high key lighting technique with bright, clean background",
+      "title": "High Key Lighting Technique Portrait",
+      "background": "linear-gradient(135deg, #1f2523 0%, #8d6a45 48%, #f3dfb8 100%)"
+    },
+    "overview": "High Key Lighting Technique in AI-generated images leverages bright lighting setups to create visuals with low contrast and predominantly light areas. By simulating a well-lit environment, this technique eliminates harsh shadows to achieve a polished, clean, and inviting appearance. It's widely used in editorial photography, product showcases, and commercial designs where clarity and a positive mood are priorities. When incorporated into AI prompts, this keyword guides the model to deliver images emphasizing ambient light diffusion, ensuring the subject appears evenly lit and vibrant without heavy shadowing. The result is a modern, premium look suitable for a range of digital and print productions.",
+    "bestUseCases": [
+      "Editorial portraits emphasizing facial clarity and soft skin tones",
+      "E-commerce product shots showcasing details without distractions",
+      "Advertising visuals promoting cleanliness, freshness, or positivity"
+    ],
+    "relatedKeywords": [
+      "Soft Lighting",
+      "Studio Lighting",
+      "Bright Background"
+    ],
+    "difficulty": "Beginner",
+    "slug": "high-key-lighting-technique",
+    "categorySlug": "lighting",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];

@@ -4450,27 +4450,27 @@
     "keyword": "Leading Lines Composition",
     "slug": "leading-lines-composition",
     "category": "Composition",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.423Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-15T07:12:23.018Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Watercolor Painting Style",
     "slug": "watercolor-painting-style",
     "category": "Style",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.423Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-15T07:12:58.238Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "High Key Lighting Technique",
     "slug": "high-key-lighting-technique",
     "category": "Lighting",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.423Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-15T07:13:28.109Z",
     "source": "openai-discovery"
   },
   {

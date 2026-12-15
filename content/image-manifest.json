@@ -4475,6 +4475,30 @@
       "generationPrompt": "A tranquil lakeside scene at dawn with misty morning atmosphere, soft diffuse light, delicate fog over calm water, muted pastel colors, ultra-realistic, clean editorial style, premium stock image quality, no text or logos, 16:9",
       "category": "Atmosphere",
       "keywordSlug": "misty-morning-atmosphere"
+    },
+    {
+      "filename": "leading-lines-composition.png",
+      "altText": "AI-generated image showcasing leading lines composition with converging road and distant focal point",
+      "imageTitle": "Leading Lines Composition Example",
+      "generationPrompt": "16:9, ultra-realistic scene of a winding country road with strong leading lines converging toward a small red barn in the distance, golden hour lighting with warm tones, soft shadows, subtle depth of field, photorealistic materials, no text, no logos",
+      "category": "Composition",
+      "keywordSlug": "leading-lines-composition"
+    },
+    {
+      "filename": "watercolor-painting-style.png",
+      "altText": "Watercolor painting style illustration with soft pastel colors and fluid brush strokes",
+      "imageTitle": "Watercolor Painting Style Illustration",
+      "generationPrompt": "16:9 image of a delicate floral arrangement rendered in watercolor painting style, soft translucent washes, textured paper surface, gentle pastel palette, subtle depth, no text, no logos",
+      "category": "Style",
+      "keywordSlug": "watercolor-painting-style"
+    },
+    {
+      "filename": "high-key-lighting-technique.png",
+      "altText": "Portrait of a smiling woman softly lit using the high key lighting technique with bright, clean background",
+      "imageTitle": "High Key Lighting Technique Portrait",
+      "generationPrompt": "16:9 portrait of a smiling woman, high key lighting technique, soft and diffused light, minimal shadows, bright white background, realistic skin tones, clean editorial style, high resolution, no text, no logos",
+      "category": "Lighting",
+      "keywordSlug": "high-key-lighting-technique"
     }
   ]
 }
