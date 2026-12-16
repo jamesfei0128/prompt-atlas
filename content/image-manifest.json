@@ -4499,6 +4499,30 @@
       "generationPrompt": "16:9 portrait of a smiling woman, high key lighting technique, soft and diffused light, minimal shadows, bright white background, realistic skin tones, clean editorial style, high resolution, no text, no logos",
       "category": "Lighting",
       "keywordSlug": "high-key-lighting-technique"
+    },
+    {
+      "filename": "impressionist-art-style.png",
+      "altText": "AI generated impressionist art style painting of a nature scene with vibrant colors and visible brush strokes",
+      "imageTitle": "Impressionist Art Style AI Image",
+      "generationPrompt": "16:9 image of a serene nature landscape rendered in Impressionist Art Style, visible loose brush strokes, vibrant natural colors, dynamic light and shadow interplay, textured canvas appearance, no text, no logos",
+      "category": "Style",
+      "keywordSlug": "impressionist-art-style"
+    },
+    {
+      "filename": "monochrome-color-scheme.png",
+      "altText": "Abstract modern design using a monochrome blue color scheme with soft gradients and refined lighting",
+      "imageTitle": "Monochrome Blue Color Scheme Example",
+      "generationPrompt": "16:9 clean editorial composition, abstract shapes with monochrome blue color scheme, soft refined lighting, subtle depth, realistic materials, no text, no logos, no watermark",
+      "category": "Color",
+      "keywordSlug": "monochrome-color-scheme"
+    },
+    {
+      "filename": "product-packaging-design-visuals.png",
+      "altText": "Realistic product packaging design visuals with natural materials and refined lighting",
+      "imageTitle": "Product Packaging Design Visuals Sample",
+      "generationPrompt": "16:9 image of minimalist product packaging design visuals featuring natural kraft paper box with soft studio lighting, subtle shadows, clean white background, realistic textures, no text, no logos",
+      "category": "Commercial Use",
+      "keywordSlug": "product-packaging-design-visuals"
     }
   ]
 }

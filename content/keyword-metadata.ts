@@ -16911,5 +16911,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Impressionist Art Style",
+    "category": "Style",
+    "published": true,
+    "seoTitle": "Impressionist Art Style: A Guide to AI Image Prompts",
+    "metaDescription": "Explore the Impressionist Art Style in AI image generation. Learn visual traits, prompt formulas, best use cases, and professional tips for stunning artistic images.",
+    "heroImage": {
+      "src": "/images/keywords/impressionist-art-style.png",
+      "alt": "AI generated impressionist art style painting of a nature scene with vibrant colors and visible brush strokes",
+      "title": "Impressionist Art Style AI Image",
+      "background": "linear-gradient(135deg, #ece7df 0%, #a9b6ad 48%, #4d5652 100%)"
+    },
+    "overview": "The Impressionist Art Style captures the essence of the late 19th-century painting movement that emphasized capturing fleeting moments of light and atmosphere with loose brushwork and vibrant color palettes. When applied to AI image generation, this style prompts the AI to render images with painterly textures, soft edges, and a dynamic interplay of light and color. It moves away from photographic realism and towards evocative, artistic interpretations, making scenes feel more atmospheric and emotionally resonant. Incorporating this style into prompts allows creators to generate images reminiscent of works by Monet, Renoir, or Degas, suitable for artistic projects, editorial designs, or creative explorations.",
+    "bestUseCases": [
+      "Creating artistic backgrounds for editorial illustrations and book covers",
+      "Designing fine-art inspired posters or prints",
+      "Generating mood-rich scenes for creative projects needing a painterly touch"
+    ],
+    "relatedKeywords": [
+      "Painterly Style",
+      "Post-Impressionism",
+      "Classic Oil Painting"
+    ],
+    "difficulty": "Beginner",
+    "slug": "impressionist-art-style",
+    "categorySlug": "style",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 3
+  },
+  {
+    "title": "Monochrome Color Scheme",
+    "category": "Color",
+    "published": true,
+    "seoTitle": "Monochrome Color Scheme: Definition, Uses & Prompt Formula",
+    "metaDescription": "Discover the monochrome color scheme for AI image prompts. Learn definition, best uses, prompt formulas, professional workflow, and related styles for creative designs.",
+    "heroImage": {
+      "src": "/images/keywords/monochrome-color-scheme.png",
+      "alt": "Abstract modern design using a monochrome blue color scheme with soft gradients and refined lighting",
+      "title": "Monochrome Blue Color Scheme Example",
+      "background": "linear-gradient(135deg, #d8a365 0%, #9aa982 48%, #6e879f 100%)"
+    },
+    "overview": "The monochrome color scheme is a popular choice in AI-generated imagery for its ability to convey elegance and consistency through the use of one color in multiple tonal variations. This scheme simplifies the color palette, focusing on shades, tints, and tones of a singular hue to create depth and visual interest without the distraction of multiple competing colors. It is especially effective for editorial, fashion, architectural, and product images where mood and style coherence are critical. Using monochrome prompts helps streamline creative efforts by providing a refined, polished look that aligns with minimalist design sensibilities.",
+    "bestUseCases": [
+      "Editorial portraits with dramatic shadowing",
+      "Product photography emphasizing texture and form",
+      "Architectural images highlighting structural lines and light"
+    ],
+    "relatedKeywords": [
+      "Duotone Color Scheme",
+      "Limited Palette",
+      "Tonal Contrast"
+    ],
+    "difficulty": "Beginner",
+    "slug": "monochrome-color-scheme",
+    "categorySlug": "color",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Product Packaging Design Visuals",
+    "category": "Commercial Use",
+    "published": true,
+    "seoTitle": "Product Packaging Design Visuals for Commercial AI Imagery",
+    "metaDescription": "Explore creating premium product packaging design visuals with AI prompts. Learn definitions, styles, use cases, and expert prompt formulas for commercial projects.",
+    "heroImage": {
+      "src": "/images/keywords/product-packaging-design-visuals.png",
+      "alt": "Realistic product packaging design visuals with natural materials and refined lighting",
+      "title": "Product Packaging Design Visuals Sample",
+      "background": "linear-gradient(135deg, #edf1ee 0%, #c9d2cb 48%, #6f8375 100%)"
+    },
+    "overview": "Product Packaging Design Visuals are essential for creating compelling images that illustrate how a product's packaging appears and functions within its environment. These visuals focus on the container or wrapping surrounding a product, showcasing design elements such as logos, color schemes, typography (though textual detail is minimized in AI prompts), and structural form. High-quality AI images emphasize realistic materials, subtle lighting effects, and clean compositions to reflect premium branding. They assist businesses and designers by visualizing concepts before physical production, improving marketing presentations, and supporting ecommerce displays.",
+    "bestUseCases": [
+      "Ecommerce product listings requiring high-quality packaging representation",
+      "Marketing campaigns showcasing new packaging designs",
+      "Brand presentations and investor pitches featuring visual prototypes"
+    ],
+    "relatedKeywords": [
+      "Product Labeling Close-up",
+      "Sustainable Packaging Concepts",
+      "Retail Shelf Product Displays"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "product-packaging-design-visuals",
+    "categorySlug": "commercial-use",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];

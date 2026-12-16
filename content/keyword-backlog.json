@@ -4477,27 +4477,27 @@
     "keyword": "Impressionist Art Style",
     "slug": "impressionist-art-style",
     "category": "Style",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.423Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-16T04:37:18.501Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Monochrome Color Scheme",
     "slug": "monochrome-color-scheme",
     "category": "Color",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.423Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-16T04:37:40.927Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Product Packaging Design Visuals",
     "slug": "product-packaging-design-visuals",
     "category": "Commercial Use",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.423Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-16T04:38:08.994Z",
     "source": "openai-discovery"
   },
   {
@@ -5352,6 +5352,267 @@
     "category": "Texture & Material",
     "status": "pending",
     "createdAt": "2026-12-02T07:23:14.480Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "High Contrast Shadows",
+    "slug": "high-contrast-shadows",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.973Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Softbox Light Effect",
+    "slug": "softbox-light-effect",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.973Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Mist Filled Atmosphere",
+    "slug": "mist-filled-atmosphere",
+    "category": "Atmosphere",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.973Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Underwater Light Diffusion",
+    "slug": "underwater-light-diffusion",
+    "category": "Atmosphere",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.973Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Sunset Gradient Sky",
+    "slug": "sunset-gradient-sky",
+    "category": "Atmosphere",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Rainy Street Mood",
+    "slug": "rainy-street-mood",
+    "category": "Atmosphere",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Minimalist Flat Design",
+    "slug": "minimalist-flat-design",
+    "category": "Style",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Vintage Illustration Style",
+    "slug": "vintage-illustration-style",
+    "category": "Style",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Collage Mixed Media Style",
+    "slug": "collage-mixed-media-style",
+    "category": "Style",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Muted Earth Tones Palette",
+    "slug": "muted-earth-tones-palette",
+    "category": "Color",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Pastel Gradient Palette",
+    "slug": "pastel-gradient-palette",
+    "category": "Color",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "High Saturation Palette",
+    "slug": "high-saturation-palette",
+    "category": "Color",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Granular Film Grain Texture",
+    "slug": "granular-film-grain-texture",
+    "category": "Texture & Material",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Worn Leather Surface",
+    "slug": "worn-leather-surface",
+    "category": "Texture & Material",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Brushed Wood Grain Texture",
+    "slug": "brushed-wood-grain-texture",
+    "category": "Texture & Material",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Stock Photo Backgrounds",
+    "slug": "stock-photo-backgrounds",
+    "category": "Commercial Use",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "E-Commerce Product Staging",
+    "slug": "e-commerce-product-staging",
+    "category": "Commercial Use",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Website Hero Image Layout",
+    "slug": "website-hero-image-layout",
+    "category": "Commercial Use",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Rim Lighting Highlight",
+    "slug": "rim-lighting-highlight",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Polarized Color Filters",
+    "slug": "polarized-color-filters",
+    "category": "Color",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Texture Mapping Techniques",
+    "slug": "texture-mapping-techniques",
+    "category": "Texture & Material",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Environmental Mood Lighting",
+    "slug": "environmental-mood-lighting",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Atmospheric Perspective Depth",
+    "slug": "atmospheric-perspective-depth",
+    "category": "Atmosphere",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Foreground Framing Technique",
+    "slug": "foreground-framing-technique",
+    "category": "Composition",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Tactile Fabric Textures",
+    "slug": "tactile-fabric-textures",
+    "category": "Texture & Material",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Corporate Photo Styling",
+    "slug": "corporate-photo-styling",
+    "category": "Commercial Use",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Creative Layout Grids",
+    "slug": "creative-layout-grids",
+    "category": "Composition",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Layered Paper Collage Texture",
+    "slug": "layered-paper-collage-texture",
+    "category": "Texture & Material",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Reflective Surface Lighting",
+    "slug": "reflective-surface-lighting",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-16T04:36:47.974Z",
     "publishedAt": null,
     "source": "openai-discovery"
   }
