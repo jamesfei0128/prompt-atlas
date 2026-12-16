@@ -4523,6 +4523,30 @@
       "generationPrompt": "16:9 image of minimalist product packaging design visuals featuring natural kraft paper box with soft studio lighting, subtle shadows, clean white background, realistic textures, no text, no logos",
       "category": "Commercial Use",
       "keywordSlug": "product-packaging-design-visuals"
+    },
+    {
+      "filename": "rembrandt-portrait-lighting.png",
+      "altText": "Portrait of a woman lit with warm Rembrandt portrait lighting showing distinctive triangle of light on cheek",
+      "imageTitle": "Rembrandt Portrait Lighting Example",
+      "generationPrompt": "16:9 portrait of a woman with Rembrandt portrait lighting, warm tones, dramatic chiaroscuro, sharp shadows, studio background, hyper-realistic, professional photography style, no text, no logos",
+      "category": "Lighting",
+      "keywordSlug": "rembrandt-portrait-lighting"
+    },
+    {
+      "filename": "foggy-landscape-atmosphere.png",
+      "altText": "Misty foggy forest landscape with soft diffused lighting and muted colors",
+      "imageTitle": "Foggy Landscape Atmosphere in Nature",
+      "generationPrompt": "16:9 image of a misty foggy forest landscape with soft diffused lighting, muted color palette, subtle depth, realistic materials, no text, no logos, no watermark",
+      "category": "Atmosphere",
+      "keywordSlug": "foggy-landscape-atmosphere"
+    },
+    {
+      "filename": "dynamic-diagonal-composition.png",
+      "altText": "Dynamic diagonal composition in photography showing a cyclist moving along a strong diagonal line",
+      "imageTitle": "Dynamic Diagonal Composition Example",
+      "generationPrompt": "16:9 hyper-realistic image of mountain biker speeding downhill along a steep trail, dynamic diagonal composition, vibrant natural colors, soft sunlight filtering through forest, high detail, premium stock quality, no text, no logos",
+      "category": "Composition",
+      "keywordSlug": "dynamic-diagonal-composition"
     }
   ]
 }

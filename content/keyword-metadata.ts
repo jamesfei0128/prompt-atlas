@@ -17001,5 +17001,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Rembrandt Portrait Lighting",
+    "category": "Lighting",
+    "published": true,
+    "seoTitle": "Rembrandt Portrait Lighting: Classic Mood for AI Imagery",
+    "metaDescription": "Discover Rembrandt portrait lighting for AI images, featuring dramatic light and shadow play that creates timeless, realistic portraits with depth and mood.",
+    "heroImage": {
+      "src": "/images/keywords/rembrandt-portrait-lighting.png",
+      "alt": "Portrait of a woman lit with warm Rembrandt portrait lighting showing distinctive triangle of light on cheek",
+      "title": "Rembrandt Portrait Lighting Example",
+      "background": "linear-gradient(135deg, #1f2523 0%, #8d6a45 48%, #f3dfb8 100%)"
+    },
+    "overview": "Rembrandt portrait lighting is a lighting technique originating from the Baroque painter Rembrandt Harmenszoon van Rijn, renowned for its use of dramatic light and shadow to sculpt faces and create emotional depth. When used in AI image generation, this lighting style adds a timeless, artistic ambiance by mimicking natural light cast from one direction, forming a characteristic illuminated triangle on the cheek. It enhances the subject's facial structure and mood, making it preferred for creating classic, elegant portraits. Incorporating this lighting style in prompts helps achieve photorealistic or painterly images with heightened depth and atmosphere, suitable for editorial portraits, fine art, and cinematic visuals.",
+    "bestUseCases": [
+      "Classic formal portrait renders for editorial and fine art projects.",
+      "Cinematic character portraits requiring mood and intense facial modeling.",
+      "High-end beauty and fashion images emphasizing facial contours and textures."
+    ],
+    "relatedKeywords": [
+      "chiaroscuro lighting",
+      "studio portrait setup",
+      "dramatic portrait lighting"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "rembrandt-portrait-lighting",
+    "categorySlug": "lighting",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Foggy Landscape Atmosphere",
+    "category": "Atmosphere",
+    "published": true,
+    "seoTitle": "Foggy Landscape Atmosphere: Enhancing AI Image Prompts",
+    "metaDescription": "Explore how the 'Foggy Landscape Atmosphere' keyword enriches AI image prompts with misty, soft visuals. Learn usage, variations, and industry applications.",
+    "heroImage": {
+      "src": "/images/keywords/foggy-landscape-atmosphere.png",
+      "alt": "Misty foggy forest landscape with soft diffused lighting and muted colors",
+      "title": "Foggy Landscape Atmosphere in Nature",
+      "background": "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"
+    },
+    "overview": "In AI image generation, incorporating the 'Foggy Landscape Atmosphere' keyword transforms a plain landscape into a moody, immersive scene enveloped by fog or mist. This atmospheric condition adds ethereal softness to the image, often evoking feelings of tranquility, mystery, or early morning freshness. The fog blurs hard lines and reduces color vibrancy, which introduces depth via layering and subtle gradients. Artists use this effect to create more emotional or cinematic visuals that feel immersive and natural. It excels in transforming scenes like forests, mountains, or urban parks, especially when the goal is to highlight ambience and diffuse lighting over sharp detail.",
+    "bestUseCases": [
+      "Creating moody or mysterious outdoor scenes for editorial illustrations",
+      "Designing backgrounds for fantasy or nature-themed projects needing atmospheric depth",
+      "Producing serene and calming imagery for wellness, meditation, or environmental awareness content"
+    ],
+    "relatedKeywords": [
+      "Misty Morning",
+      "Ethereal Lighting",
+      "Soft Diffuse Environment"
+    ],
+    "difficulty": "Beginner",
+    "slug": "foggy-landscape-atmosphere",
+    "categorySlug": "atmosphere",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Dynamic Diagonal Composition",
+    "category": "Composition",
+    "published": true,
+    "seoTitle": "Dynamic Diagonal Composition: Energize Your AI Image Prompts",
+    "metaDescription": "Explore Dynamic Diagonal Composition to create engaging, energetic images. Learn its definition, visual traits, prompt formulas, use cases, and creative variations.",
+    "heroImage": {
+      "src": "/images/keywords/dynamic-diagonal-composition.png",
+      "alt": "Dynamic diagonal composition in photography showing a cyclist moving along a strong diagonal line",
+      "title": "Dynamic Diagonal Composition Example",
+      "background": "linear-gradient(135deg, #fbfaf7 0%, #e5e0d8 48%, #89968f 100%)"
+    },
+    "overview": "Dynamic Diagonal Composition is a powerful technique in visual art and photography that uses diagonal lines and angles to create a lively, energetic feel. Unlike static compositions relying on vertical or horizontal elements, diagonal layouts inject motion and dynamism, making scenes feel more alive and engaging. When incorporated into AI image prompts, this composition keyword guides the model to produce images with angled structures, subjects or lines, enhancing visual interest and depth. It encourages breaking from symmetry and stasis, offering images that captivate viewers through a keen sense of direction and flow.",
+    "bestUseCases": [
+      "Action photography or sports imagery to emphasize movement",
+      "Editorial or advertising images that require dynamic energy",
+      "Concept art and cinematic scenes needing visual tension and flow"
+    ],
+    "relatedKeywords": [
+      "Rule of Thirds Composition",
+      "Leading Lines",
+      "Asymmetrical Balance"
+    ],
+    "difficulty": "Beginner",
+    "slug": "dynamic-diagonal-composition",
+    "categorySlug": "composition",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];
