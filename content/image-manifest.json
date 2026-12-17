@@ -4547,6 +4547,30 @@
       "generationPrompt": "16:9 hyper-realistic image of mountain biker speeding downhill along a steep trail, dynamic diagonal composition, vibrant natural colors, soft sunlight filtering through forest, high detail, premium stock quality, no text, no logos",
       "category": "Composition",
       "keywordSlug": "dynamic-diagonal-composition"
+    },
+    {
+      "filename": "flat-design-illustration-style.png",
+      "altText": "Flat design illustration style vibrant geometric shapes minimal color",
+      "imageTitle": "Flat Design Illustration Style Example",
+      "generationPrompt": "Create a modern flat design illustration of a colorful abstract geometric composition with bold solid colors and simple shapes, no gradients or shadows, clean minimalistic style, 16:9 aspect ratio, no text, no logos",
+      "category": "Style",
+      "keywordSlug": "flat-design-illustration-style"
+    },
+    {
+      "filename": "worn-wood-texture.png",
+      "altText": "Close-up of worn wood texture showing scratches, faded paint, and rough grain in natural light",
+      "imageTitle": "Worn Wood Texture Close-Up",
+      "generationPrompt": "16:9 close-up of worn wood texture with visible scratches, faded paint, and rough uneven grain, soft natural lighting, high detail, photorealistic, no text, no logos",
+      "category": "Texture & Material",
+      "keywordSlug": "worn-wood-texture"
+    },
+    {
+      "filename": "app-landing-screen-layout.png",
+      "altText": "Modern app landing screen layout with clean UI and subtle depth lighting",
+      "imageTitle": "Modern App Landing Screen Layout Design",
+      "generationPrompt": "16:9 aspect ratio image of a modern app landing screen layout, featuring clean UI, minimalistic design, refined natural lighting, realistic materials, subtle depth, no text, no logos, no watermark, perfect for commercial use",
+      "category": "Commercial Use",
+      "keywordSlug": "app-landing-screen-layout"
     }
   ]
 }

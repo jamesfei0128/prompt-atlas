@@ -17091,5 +17091,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Flat Design Illustration Style",
+    "category": "Style",
+    "published": true,
+    "seoTitle": "Flat Design Illustration Style: Clean & Modern AI Image Prompts",
+    "metaDescription": "Explore Flat Design Illustration Style for AI image generation: definition, prompt formulas, best use cases, advanced tips, and professional workflows.",
+    "heroImage": {
+      "src": "/images/keywords/flat-design-illustration-style.png",
+      "alt": "Flat design illustration style vibrant geometric shapes minimal color",
+      "title": "Flat Design Illustration Style Example",
+      "background": "linear-gradient(135deg, #ece7df 0%, #a9b6ad 48%, #4d5652 100%)"
+    },
+    "overview": "Flat Design Illustration Style is a popular visual communication method that favors simplicity and clarity by using flat colors and basic shapes without textures or depth illusions. It is widely adopted in digital interfaces, marketing materials, and educational illustrations to convey ideas quickly and effectively. When used in AI image prompts, this style guides the model to create crisp, modern visuals ideal for icons, infographics, and web design elements. Its straightforward aesthetic ensures easy comprehension and modern appeal, enhancing user engagement across various digital platforms.",
+    "bestUseCases": [
+      "User interface icons and app graphics",
+      "Educational and explainer illustrations",
+      "Marketing and social media visuals"
+    ],
+    "relatedKeywords": [
+      "Minimalist Vector Art",
+      "Isometric Illustration",
+      "Line Art Drawing"
+    ],
+    "difficulty": "Beginner",
+    "slug": "flat-design-illustration-style",
+    "categorySlug": "style",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Worn Wood Texture",
+    "category": "Texture & Material",
+    "published": true,
+    "seoTitle": "Worn Wood Texture: Realistic AI Image Prompt Keyword",
+    "metaDescription": "Explore how to use 'Worn Wood Texture' for realistic, aged wooden surfaces in AI art. Learn prompt formulas, uses, and pro techniques.",
+    "heroImage": {
+      "src": "/images/keywords/worn-wood-texture.png",
+      "alt": "Close-up of worn wood texture showing scratches, faded paint, and rough grain in natural light",
+      "title": "Worn Wood Texture Close-Up",
+      "background": "linear-gradient(135deg, #f1eee8 0%, #b8b0a3 48%, #6f6b63 100%)"
+    },
+    "overview": "Worn wood texture is essential for creating authentic environments and objects that convey age, history, and tactile realism. When added to AI image prompts, it transforms the appearance of wood from smooth and pristine to charmingly imperfect, featuring features like weathered grain patterns, peeling paint, and surface wear. This helps artists and designers evoke rustic, vintage, or natural aesthetics, making scenes feel lived-in and believable. Understanding how to effectively add worn wood texture enhances the storytelling and visual richness in generated artwork.",
+    "bestUseCases": [
+      "Designing rustic interior scenes with aged furniture",
+      "Creating vintage or antique product mockups",
+      "Enhancing natural outdoor environments with weathered wooden elements"
+    ],
+    "relatedKeywords": [
+      "Rustic Wood Texture",
+      "Weathered Wood",
+      "Aged Wood Grain"
+    ],
+    "difficulty": "Beginner",
+    "slug": "worn-wood-texture",
+    "categorySlug": "texture-and-material",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "App Landing Screen Layout",
+    "category": "Commercial Use",
+    "published": true,
+    "seoTitle": "App Landing Screen Layout – Modern UI Design for Apps",
+    "metaDescription": "Discover how to create stunning app landing screen layouts with AI prompts. Learn definitions, visual traits, prompt formulas, use cases, styles, and expert tips.",
+    "heroImage": {
+      "src": "/images/keywords/app-landing-screen-layout.png",
+      "alt": "Modern app landing screen layout with clean UI and subtle depth lighting",
+      "title": "Modern App Landing Screen Layout Design",
+      "background": "linear-gradient(135deg, #edf1ee 0%, #c9d2cb 48%, #6f8375 100%)"
+    },
+    "overview": "App Landing Screen Layouts are essential in showcasing an application’s identity and user experience instantly. These layouts emphasize clarity, ease of navigation, and visual appeal often featuring hero images, call-to-action buttons, and concise text placeholders. When used in AI image generation, this keyword steers models toward producing UI compositions that mimic premium design standards seen in commercial app presentations. The layout helps convey professionalism, user-friendliness, and brand values, making it ideal for product demos, marketing, and investor pitches. Incorporating refined lighting and subtle depth effects ensures the generated images have a polished, realistic finish suitable for editorial and commercial use.",
+    "bestUseCases": [
+      "Designing high-quality app intro screens for UI/UX showcases",
+      "Creating marketing visuals for mobile or web app promotions",
+      "Prototyping onboarding screens with realistic interface elements"
+    ],
+    "relatedKeywords": [
+      "Mobile App UI",
+      "Onboarding Screen Design",
+      "Product Mockup Layout"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "app-landing-screen-layout",
+    "categorySlug": "commercial-use",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 3
   }
 ] satisfies KeywordMetadata[];
