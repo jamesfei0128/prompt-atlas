@@ -4571,6 +4571,30 @@
       "generationPrompt": "16:9 aspect ratio image of a modern app landing screen layout, featuring clean UI, minimalistic design, refined natural lighting, realistic materials, subtle depth, no text, no logos, no watermark, perfect for commercial use",
       "category": "Commercial Use",
       "keywordSlug": "app-landing-screen-layout"
+    },
+    {
+      "filename": "ring-light-portrait-lighting.png",
+      "altText": "Close-up portrait of a woman illuminated by soft, even ring light lighting showing circular catchlights in her eyes",
+      "imageTitle": "Ring Light Portrait Lighting Example",
+      "generationPrompt": "16:9 close-up portrait of a young woman with flawless skin, illuminated by soft ring light portrait lighting, smooth even illumination, distinct circular catchlights in eyes, studio background, realistic skin texture, no logos, no text",
+      "category": "Lighting",
+      "keywordSlug": "ring-light-portrait-lighting"
+    },
+    {
+      "filename": "sunny-outdoor-atmosphere.png",
+      "altText": "Vibrantly lit park scene with bright sunlight and clear blue sky depicting a sunny outdoor atmosphere",
+      "imageTitle": "Sunny Outdoor Park Scene with Natural Sunlight",
+      "generationPrompt": "A vibrant park scene on a sunny day with bright natural sunlight, clear blue sky, soft shadows under trees, vivid green grass, people enjoying outdoor activities, realistic natural materials, editorial photography style, no text, no logos --ar 16:9",
+      "category": "Atmosphere",
+      "keywordSlug": "sunny-outdoor-atmosphere"
+    },
+    {
+      "filename": "expressionist-painting-style.png",
+      "altText": "Colorful abstract expressionist painting with bold brushstrokes and vivid texture",
+      "imageTitle": "Expressionist Painting Style example artwork",
+      "generationPrompt": "A colorful abstract expressionist painting featuring bold distorted shapes, vivid non-naturalistic colors, dynamic textured brushstrokes, and emotional intensity, 16:9, no text, no logos",
+      "category": "Style",
+      "keywordSlug": "expressionist-painting-style"
     }
   ]
 }

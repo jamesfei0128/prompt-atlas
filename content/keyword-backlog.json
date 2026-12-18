@@ -4558,27 +4558,27 @@
     "keyword": "Ring Light Portrait Lighting",
     "slug": "ring-light-portrait-lighting",
     "category": "Lighting",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.423Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-18T16:00:40.274Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Sunny Outdoor Atmosphere",
     "slug": "sunny-outdoor-atmosphere",
     "category": "Atmosphere",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.423Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-18T16:01:17.404Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Expressionist Painting Style",
     "slug": "expressionist-painting-style",
     "category": "Style",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.423Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-18T16:02:04.967Z",
     "source": "openai-discovery"
   },
   {

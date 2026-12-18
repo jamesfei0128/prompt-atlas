@@ -17181,5 +17181,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 3
+  },
+  {
+    "title": "Ring Light Portrait Lighting",
+    "category": "Lighting",
+    "published": true,
+    "seoTitle": "Ring Light Portrait Lighting: Enhancing AI Image Prompts",
+    "metaDescription": "Discover how 'Ring Light Portrait Lighting' improves AI image prompts with smooth, balanced illumination. Learn prompt formulas and best uses for stunning portraits.",
+    "heroImage": {
+      "src": "/images/keywords/ring-light-portrait-lighting.png",
+      "alt": "Close-up portrait of a woman illuminated by soft, even ring light lighting showing circular catchlights in her eyes",
+      "title": "Ring Light Portrait Lighting Example",
+      "background": "linear-gradient(135deg, #1f2523 0%, #8d6a45 48%, #f3dfb8 100%)"
+    },
+    "overview": "Using 'Ring Light Portrait Lighting' in AI image prompts guides the model to replicate the unique visual effects created by ring lighting in photography. This style provides a flattering, evenly lit portrait with iconic circular reflections, enhancing facial details and texture without harsh shadows. Ideal for close-up shots, this lighting enriches images with a professional, polished look often seen in beauty and fashion photography. By specifying this lighting style, AI-generated images gain visual depth while maintaining an approachable and natural feel, making it a popular choice for portraits and product showcases.",
+    "bestUseCases": [
+      "Professional headshots and beauty portraits",
+      "Cosmetic and skincare product imagery",
+      "Fashion photography emphasizing facial features"
+    ],
+    "relatedKeywords": [
+      "Softbox Portrait Lighting",
+      "Natural Window Light",
+      "Butterfly Lighting Portrait"
+    ],
+    "difficulty": "Beginner",
+    "slug": "ring-light-portrait-lighting",
+    "categorySlug": "lighting",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Sunny Outdoor Atmosphere",
+    "category": "Atmosphere",
+    "published": true,
+    "seoTitle": "Sunny Outdoor Atmosphere: Bright, Warm, and Inviting AI Image Prompts",
+    "metaDescription": "Create vibrant, warm AI images with the Sunny Outdoor Atmosphere keyword. Learn definition, visuals, formula, and best use cases for stunning outdoor scenes.",
+    "heroImage": {
+      "src": "/images/keywords/sunny-outdoor-atmosphere.png",
+      "alt": "Vibrantly lit park scene with bright sunlight and clear blue sky depicting a sunny outdoor atmosphere",
+      "title": "Sunny Outdoor Park Scene with Natural Sunlight",
+      "background": "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"
+    },
+    "overview": "Sunny Outdoor Atmosphere is a popular keyword for AI image generation aiming to capture the essence of a bright, warm day outside. This atmosphere is characterized by natural sunlight that creates lively, well-lit compositions with clear skies and soft shadows, emphasizing vibrant colors and a crisp feeling of freshness. Using this keyword enhances images by infusing them with cheerful and energetic daylight qualities, perfect for settings ranging from parks and gardens to open landscapes and urban outdoor scenes. The effect adds realism and mood that convey warmth, happiness, and vitality, which helps make the visuals more relatable and attractive in many creative projects.",
+    "bestUseCases": [
+      "Outdoor lifestyle photography or social media content needing warm natural lighting",
+      "Advertising campaigns for summer products or outdoor events",
+      "Editorial illustrations depicting nature, travel, or recreation scenes"
+    ],
+    "relatedKeywords": [
+      "Golden Hour Lighting",
+      "Clear Blue Sky",
+      "Warm Natural Light"
+    ],
+    "difficulty": "Beginner",
+    "slug": "sunny-outdoor-atmosphere",
+    "categorySlug": "atmosphere",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Expressionist Painting Style",
+    "category": "Style",
+    "published": true,
+    "seoTitle": "Expressionist Painting Style: Guide for AI Image Prompts",
+    "metaDescription": "Explore how to use the Expressionist painting style keyword in AI prompts to create vivid, emotional artworks with distinct brushwork and color intensity.",
+    "heroImage": {
+      "src": "/images/keywords/expressionist-painting-style.png",
+      "alt": "Colorful abstract expressionist painting with bold brushstrokes and vivid texture",
+      "title": "Expressionist Painting Style example artwork",
+      "background": "linear-gradient(135deg, #ece7df 0%, #a9b6ad 48%, #4d5652 100%)"
+    },
+    "overview": "Expressionist Painting Style encapsulates an art movement that emphasizes emotional experience over physical reality. In AI image generation, this keyword influences the model to produce images with exaggerated forms, intense color palettes, and visible brush textures that convey strong moods and psychological depth. Adding this style to prompts results in artworks that feel raw, dramatic, and evocative, often using nontraditional color schemes and composition distortions typical of renowned Expressionist artists. This style is suited for users interested in artistic, emotional, and visually impactful images rather than photorealism or detailed accuracy.",
+    "bestUseCases": [
+      "Creating moody, emotional portraits for editorial designs",
+      "Designing artistic backgrounds or posters that demand expressive visuals",
+      "Producing abstract scenes for fine art prints or merchandise"
+    ],
+    "relatedKeywords": [
+      "Impressionist Painting Style",
+      "Abstract Expressionism",
+      "Fauvism Style"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "expressionist-painting-style",
+    "categorySlug": "style",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];
