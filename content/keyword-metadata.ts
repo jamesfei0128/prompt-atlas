@@ -17271,5 +17271,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Glossy Plastic Texture",
+    "category": "Texture & Material",
+    "published": true,
+    "seoTitle": "Glossy Plastic Texture: Realistic AI Image Prompt Guide",
+    "metaDescription": "Learn how to create realistic glossy plastic textures in AI image prompts with expert tips, use cases, and common mistakes to avoid.",
+    "heroImage": {
+      "src": "/images/keywords/glossy-plastic-texture.png",
+      "alt": "Close-up of a modern object with a glossy plastic texture showing smooth, reflective surface and highlights",
+      "title": "Glossy Plastic Texture on Modern Object",
+      "background": "linear-gradient(135deg, #f1eee8 0%, #b8b0a3 48%, #6f6b63 100%)"
+    },
+    "overview": "Glossy plastic textures are characterized by their bright, smooth, and reflective surfaces that convey a sense of sleekness and modernity. These textures mimic materials such as polished resin, injection-molded plastic, or coated polymer finishes commonly found in consumer products. When used in AI image generation, specifying \"glossy plastic texture\" helps create objects and materials that appear shiny and reflective, capturing subtle light bounce and gleam. This characteristic is essential for generating visuals for packaging, product mockups, or futuristic design elements where a clean and premium plastic look is desired.",
+    "bestUseCases": [
+      "Product packaging visuals showcasing plastic containers or lids",
+      "Modern gadget or electronics mockups with sleek plastic casings",
+      "Creative renders of toys, accessories, or household items with polished finishes"
+    ],
+    "relatedKeywords": [
+      "Matte Plastic Texture",
+      "Reflective Surface",
+      "Shiny Polymer Finish"
+    ],
+    "difficulty": "Beginner",
+    "slug": "glossy-plastic-texture",
+    "categorySlug": "texture-and-material",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Email Marketing Banner Visual",
+    "category": "Commercial Use",
+    "published": true,
+    "seoTitle": "Email Marketing Banner Visual - Premium AI Image Prompts",
+    "metaDescription": "Discover how to create compelling email marketing banner visuals with AI prompts. Learn key features, uses, and creative tips for commercial-quality images.",
+    "heroImage": {
+      "src": "/images/keywords/email-marketing-banner-visual.png",
+      "alt": "Modern email marketing banner visual with clean composition and refined lighting",
+      "title": "Email Marketing Banner Visual",
+      "background": "linear-gradient(135deg, #edf1ee 0%, #c9d2cb 48%, #6f8375 100%)"
+    },
+    "overview": "Email marketing banner visuals are essential design elements used to catch recipients' attention and convey messages quickly within email campaigns. Using this keyword in AI image prompts helps generate images that are polished, editorial, and suitable for commercial purposes such as newsletters, promotional emails, and brand announcements. The resulting visuals are free from distracting elements like text or watermarks, allowing designers to easily customize or overlay their own messaging. These images typically feature balanced lighting, subtle depth effects, and realistic textures, enhancing professionalism and trustworthiness in marketing materials.",
+    "bestUseCases": [
+      "Designing hero images for email newsletters and announcements",
+      "Creating promotional banners for product launches in email campaigns",
+      "Developing brand-consistent visuals for seasonal or event marketing emails"
+    ],
+    "relatedKeywords": [
+      "Email Campaign Graphic",
+      "Digital Marketing Banner",
+      "Newsletter Header Visual"
+    ],
+    "difficulty": "Beginner",
+    "slug": "email-marketing-banner-visual",
+    "categorySlug": "commercial-use",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Hard Side Lighting Effect",
+    "category": "Lighting",
+    "published": true,
+    "seoTitle": "Hard Side Lighting Effect: Definition, Uses & Variations",
+    "metaDescription": "Explore the Hard Side Lighting Effect in AI image prompts. Learn its definition, best uses, creative variations, and industry applications for stunning visuals.",
+    "heroImage": {
+      "src": "/images/keywords/hard-side-lighting-effect.png",
+      "alt": "Portrait of a man with dramatic hard side lighting creating sharp shadows and high contrast",
+      "title": "Hard Side Lighting Effect on Portrait",
+      "background": "linear-gradient(135deg, #1f2523 0%, #8d6a45 48%, #f3dfb8 100%)"
+    },
+    "overview": "The Hard Side Lighting Effect is a powerful visual tool often used in photography and digital imaging to emphasize depth and drama. By directing strong, focused light from one side, it produces bold shadows and highlights, creating a dynamic interplay of light and shade on the subject. This technique enhances texture definitions and contours, evoking mood and intensity. In AI image generation, including this keyword in prompts manipulates how the algorithm interprets lighting sources, resulting in images that feature pronounced shadows and highlights from a single direction. Such lighting enriches portraiture, still lifes, and architectural visuals by adding dimensionality and focus.",
+    "bestUseCases": [
+      "Dramatic portrait photography emphasizing facial contours",
+      "Product shots requiring texture and detail enhancement",
+      "Architectural renderings showcasing structural depth and shadows"
+    ],
+    "relatedKeywords": [
+      "Side Lighting",
+      "Hard Lighting Effect",
+      "Dramatic Lighting"
+    ],
+    "difficulty": "Beginner",
+    "slug": "hard-side-lighting-effect",
+    "categorySlug": "lighting",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];

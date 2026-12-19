@@ -4595,6 +4595,30 @@
       "generationPrompt": "A colorful abstract expressionist painting featuring bold distorted shapes, vivid non-naturalistic colors, dynamic textured brushstrokes, and emotional intensity, 16:9, no text, no logos",
       "category": "Style",
       "keywordSlug": "expressionist-painting-style"
+    },
+    {
+      "filename": "glossy-plastic-texture.png",
+      "altText": "Close-up of a modern object with a glossy plastic texture showing smooth, reflective surface and highlights",
+      "imageTitle": "Glossy Plastic Texture on Modern Object",
+      "generationPrompt": "A close-up of a modern product featuring a smooth glossy plastic texture, soft studio lighting, vibrant reflections, clean background, realistic and polished materials, 16:9 composition, no text, no logos",
+      "category": "Texture & Material",
+      "keywordSlug": "glossy-plastic-texture"
+    },
+    {
+      "filename": "email-marketing-banner-visual.png",
+      "altText": "Modern email marketing banner visual with clean composition and refined lighting",
+      "imageTitle": "Email Marketing Banner Visual",
+      "generationPrompt": "16:9 clean editorial style email marketing banner visual, refined soft lighting, subtle depth, realistic materials, no text, no logos, no watermark, suitable for commercial email newsletter hero image",
+      "category": "Commercial Use",
+      "keywordSlug": "email-marketing-banner-visual"
+    },
+    {
+      "filename": "hard-side-lighting-effect.png",
+      "altText": "Portrait of a man with dramatic hard side lighting creating sharp shadows and high contrast",
+      "imageTitle": "Hard Side Lighting Effect on Portrait",
+      "generationPrompt": "16:9 portrait of a man with hard side lighting effect, dramatic sharp shadows on one side, high contrast, studio background, realistic skin textures, clean editorial style, premium lighting, no text, no logos",
+      "category": "Lighting",
+      "keywordSlug": "hard-side-lighting-effect"
     }
   ]
 }
