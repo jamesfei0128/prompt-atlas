@@ -17361,5 +17361,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Rainy Urban Atmosphere",
+    "category": "Atmosphere",
+    "published": true,
+    "seoTitle": "Rainy Urban Atmosphere: Creating Moody Cityscapes",
+    "metaDescription": "Explore how to craft a rainy urban atmosphere in AI-generated images with tips, prompt formulas, and professional workflows for moody cityscapes.",
+    "heroImage": {
+      "src": "/images/keywords/rainy-urban-atmosphere.png",
+      "alt": "Rainy urban street with wet reflective pavement and atmospheric soft lighting",
+      "title": "Rainy Urban Atmosphere in a City Street",
+      "background": "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"
+    },
+    "overview": "A 'Rainy Urban Atmosphere' dramatically transforms ordinary city scenes into evocative, moody visuals that capture the essence of rainy weather. This atmosphere hinges on incorporating rain effects, slick reflective surfaces, muted and diffused lighting, and subtle environmental cues like people with umbrellas or rain streaks on windows. The result is a powerful lens into urban life during inclement weather, often conveying emotions ranging from solitude to renewal. When integrated thoughtfully, this keyword can elevate AI-generated images to showcase the poetic beauty of rain in metropolitan settings, making them suitable for editorial images, promotional materials, or artistic compositions.",
+    "bestUseCases": [
+      "Mood-setting editorial photography for magazines or blogs",
+      "Background art for movies, games, or animations requiring realistic city rain scenes",
+      "Stock imagery collection for advertising rainy season apparel or urban mobility solutions"
+    ],
+    "relatedKeywords": [
+      "Urban Nightscape",
+      "Moody Weather",
+      "Cityscape Reflections"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "rainy-urban-atmosphere",
+    "categorySlug": "atmosphere",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Grid Based Composition Layout",
+    "category": "Composition",
+    "published": true,
+    "seoTitle": "Grid Based Composition Layout in AI Image Prompts",
+    "metaDescription": "Discover how to use Grid Based Composition Layout for balanced, clean AI-generated images. Learn prompt formulas, visual traits, and best use cases.",
+    "heroImage": {
+      "src": "/images/keywords/grid-based-composition-layout.png",
+      "alt": "A modern editorial image showing a clean grid based composition layout with balanced elements",
+      "title": "Grid Based Composition Layout Example",
+      "background": "linear-gradient(135deg, #fbfaf7 0%, #e5e0d8 48%, #89968f 100%)"
+    },
+    "overview": "Grid Based Composition Layout is a foundational design principle that imposes an organized structure on visual content by dividing the image into clearly defined sections. This technique helps achieve balanced and harmonious compositions, essential in both traditional and AI-generated imagery. By leveraging grids, AI prompts can instruct image generation models to place subjects, objects, and background elements systematically, resulting in aesthetically pleasing outcomes. It is extensively used for editorial design, product photography, and digital art, where clarity and organization are crucial. Incorporating this layout style in AI prompts enhances predictability in composition and elevates the overall professionalism of visual assets.",
+    "bestUseCases": [
+      "Editorial layouts for magazines or digital publications",
+      "Product showcase images with structured backgrounds",
+      "Website hero images requiring clean, balanced designs"
+    ],
+    "relatedKeywords": [
+      "Rule of Thirds Composition",
+      "Symmetrical Balance",
+      "Modular Grid Design"
+    ],
+    "difficulty": "Beginner",
+    "slug": "grid-based-composition-layout",
+    "categorySlug": "composition",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Pop Art Graphic Style",
+    "category": "Style",
+    "published": true,
+    "seoTitle": "Pop Art Graphic Style: Bold AI Image Prompt Guide",
+    "metaDescription": "Explore Pop Art Graphic Style for AI image prompts. Learn definitions, prompt formulas, best uses, workflows, related styles, and model-specific tips.",
+    "heroImage": {
+      "src": "/images/keywords/pop-art-graphic-style.png",
+      "alt": "Vibrant Pop Art Graphic Style portrait with bold colors and strong black outlines",
+      "title": "Pop Art Graphic Style AI Illustration",
+      "background": "linear-gradient(135deg, #ece7df 0%, #a9b6ad 48%, #4d5652 100%)"
+    },
+    "overview": "Pop Art Graphic Style brings a vivid, retro-inspired aesthetic rooted in the 1950s-60s art movement. It emphasizes bold colors and high contrast with graphic, simplified shapes and often evokes cultural iconography or comic book influences. When applied in AI image prompts, this style transforms photos or illustrations into strikingly colorful, poster-like compositions, often featuring stark outlines and pop culture symbolism. This style is highly effective for eye-catching editorial designs, vibrant branding visuals, and creative advertising where impactful, easily digestible imagery is needed.",
+    "bestUseCases": [
+      "Poster and album cover designs requiring retro boldness",
+      "Advertising and branding visuals with youthful energy",
+      "Editorial illustrations for magazines or web media with pop culture themes"
+    ],
+    "relatedKeywords": [
+      "Comic Book Illustration Style",
+      "Retro Futurism Graphic Style",
+      "Halftone Dot Pattern Style"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "pop-art-graphic-style",
+    "categorySlug": "style",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];

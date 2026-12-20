@@ -4619,6 +4619,30 @@
       "generationPrompt": "16:9 portrait of a man with hard side lighting effect, dramatic sharp shadows on one side, high contrast, studio background, realistic skin textures, clean editorial style, premium lighting, no text, no logos",
       "category": "Lighting",
       "keywordSlug": "hard-side-lighting-effect"
+    },
+    {
+      "filename": "rainy-urban-atmosphere.png",
+      "altText": "Rainy urban street with wet reflective pavement and atmospheric soft lighting",
+      "imageTitle": "Rainy Urban Atmosphere in a City Street",
+      "generationPrompt": "16:9 realistic urban street scene during rain, wet reflective asphalt, subtle mist, soft diffused lighting, muted colors, no text, no logos",
+      "category": "Atmosphere",
+      "keywordSlug": "rainy-urban-atmosphere"
+    },
+    {
+      "filename": "grid-based-composition-layout.png",
+      "altText": "A modern editorial image showing a clean grid based composition layout with balanced elements",
+      "imageTitle": "Grid Based Composition Layout Example",
+      "generationPrompt": "16:9 image of a minimalist workspace arranged in a balanced 3x3 grid layout, natural soft lighting, clean white surfaces, subtle shadows, no text, no logos",
+      "category": "Composition",
+      "keywordSlug": "grid-based-composition-layout"
+    },
+    {
+      "filename": "pop-art-graphic-style.png",
+      "altText": "Vibrant Pop Art Graphic Style portrait with bold colors and strong black outlines",
+      "imageTitle": "Pop Art Graphic Style AI Illustration",
+      "generationPrompt": "16:9 portrait of a smiling person in Pop Art Graphic Style, featuring flat bold saturated colors, black strong outlines, halftone dot patterns, simplified shapes, high contrast lighting, clean editorial composition, premium stock-image polish, no text, no logos, no watermark",
+      "category": "Style",
+      "keywordSlug": "pop-art-graphic-style"
     }
   ]
 }

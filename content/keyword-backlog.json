@@ -4612,27 +4612,27 @@
     "keyword": "Rainy Urban Atmosphere",
     "slug": "rainy-urban-atmosphere",
     "category": "Atmosphere",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.424Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-20T15:30:43.736Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Grid Based Composition Layout",
     "slug": "grid-based-composition-layout",
     "category": "Composition",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.424Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-20T15:31:10.676Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Pop Art Graphic Style",
     "slug": "pop-art-graphic-style",
     "category": "Style",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.424Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-20T15:31:39.169Z",
     "source": "openai-discovery"
   },
   {
