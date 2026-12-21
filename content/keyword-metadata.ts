@@ -17451,5 +17451,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Earth Tone Palette",
+    "category": "Color",
+    "published": true,
+    "seoTitle": "Earth Tone Palette: Natural Color Schemes for AI Art",
+    "metaDescription": "Explore the earth tone palette keyword for AI image prompts. Learn how to use warm, muted natural colors for realistic, cozy visuals in design and stock photography.",
+    "heroImage": {
+      "src": "/images/keywords/earth-tone-palette.png",
+      "alt": "Modern interior design with warm earth tone palette and cozy natural textures",
+      "title": "Earth Tone Palette in Interior Design",
+      "background": "linear-gradient(135deg, #d8a365 0%, #9aa982 48%, #6e879f 100%)"
+    },
+    "overview": "The earth tone palette is a popular color scheme emphasizing warm, natural hues inspired by soil, rocks, foliage, and organic materials. When included in AI image prompts, it steers the model towards realistic yet inviting visuals rich in warmth and understated depth. This palette is highly valued in modern design and photography for creating grounded, approachable imagery that avoids overly bright or artificial colors. Using earth tones can evoke feelings of comfort, nature, and stability, making it suitable for lifestyle, fashion, interiors, and outdoor visuals. Integrating this palette in prompts helps achieve a cohesive mood and consistent aesthetic across images.",
+    "bestUseCases": [
+      "Interior design and home decor imagery featuring natural materials",
+      "Lifestyle photography highlighting comfort and organic products",
+      "Outdoor adventure and nature scenes with realistic color rendering"
+    ],
+    "relatedKeywords": [
+      "Warm Neutrals",
+      "Natural Textures",
+      "Muted Colors"
+    ],
+    "difficulty": "Beginner",
+    "slug": "earth-tone-palette",
+    "categorySlug": "color",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Product Catalog Page Design",
+    "category": "Commercial Use",
+    "published": true,
+    "seoTitle": "Product Catalog Page Design: AI Image Prompt Keyword Guide",
+    "metaDescription": "Explore how the 'Product Catalog Page Design' keyword elevates AI-generated commercial images with modern, clean layouts and premium polish.",
+    "heroImage": {
+      "src": "/images/keywords/product-catalog-page-design.png",
+      "alt": "Clean modern product catalog page design with organized product grids and realistic lighting",
+      "title": "Product Catalog Page Design Visual Example",
+      "background": "linear-gradient(135deg, #edf1ee 0%, #c9d2cb 48%, #6f8375 100%)"
+    },
+    "overview": "Using 'Product Catalog Page Design' in AI image prompts helps creators generate sophisticated visuals resembling online shopping experiences. The keyword steers the AI toward structured, easy-to-navigate layouts that highlight products clearly and attractively, supporting visual merchandising and digital marketing goals. These images typically exhibit refined lighting and a polished editorial feel to appeal to commercial clients or web design projects. It suits users looking to produce realistic, modern catalog mockups or hero images that communicate product variety and accessibility.",
+    "bestUseCases": [
+      "Creating concept images for e-commerce website layouts",
+      "Designing marketing collateral highlighting product selections",
+      "Producing editorial-style images for retail or fashion product showcases"
+    ],
+    "relatedKeywords": [
+      "Ecommerce Website Design",
+      "Product Display Layout",
+      "Online Shopping Interface"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "product-catalog-page-design",
+    "categorySlug": "commercial-use",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Studio Strobe Lighting Setup",
+    "category": "Lighting",
+    "published": true,
+    "seoTitle": "Studio Strobe Lighting Setup for Stunning AI Images",
+    "metaDescription": "Learn how to use Studio Strobe Lighting Setup in AI prompts for crisp, dramatic lighting with realistic shadows and highlights. Perfect for portrait and product visuals.",
+    "heroImage": {
+      "src": "/images/keywords/studio-strobe-lighting-setup.png",
+      "alt": "Portrait in a studio setting illuminated by sharp, high-contrast studio strobe lighting",
+      "title": "Studio Strobe Lighting Setup Photograph",
+      "background": "linear-gradient(135deg, #1f2523 0%, #8d6a45 48%, #f3dfb8 100%)"
+    },
+    "overview": "Studio Strobe Lighting Setup is essential for achieving professional-grade illumination effects in AI-generated images. By simulating the precise positioning and intensity of studio strobe flashes, prompts featuring this keyword produce visuals with crisp highlights and deep shadows, emphasizing subject contours and textures. This lighting style is especially useful for portraits, fashion photography, and product visuals, where clarity and dramatic lighting elevate the image’s impact. Integrating 'Studio Strobe Lighting Setup' into AI prompts helps recreate the refined ambiance of a controlled studio environment, bringing realism and polish to the final artwork.",
+    "bestUseCases": [
+      "Portrait photography simulations needing dramatic, sculpted light",
+      "High-end product photography emphasizing texture and detail",
+      "Fashion editorials where controlled light and shadow create a polished look"
+    ],
+    "relatedKeywords": [
+      "Softbox Lighting",
+      "Rembrandt Lighting",
+      "High-Key Lighting"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "studio-strobe-lighting-setup",
+    "categorySlug": "lighting",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];

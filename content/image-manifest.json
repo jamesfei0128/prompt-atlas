@@ -4643,6 +4643,30 @@
       "generationPrompt": "16:9 portrait of a smiling person in Pop Art Graphic Style, featuring flat bold saturated colors, black strong outlines, halftone dot patterns, simplified shapes, high contrast lighting, clean editorial composition, premium stock-image polish, no text, no logos, no watermark",
       "category": "Style",
       "keywordSlug": "pop-art-graphic-style"
+    },
+    {
+      "filename": "earth-tone-palette.png",
+      "altText": "Modern interior design with warm earth tone palette and cozy natural textures",
+      "imageTitle": "Earth Tone Palette in Interior Design",
+      "generationPrompt": "16:9 image of a modern living room featuring an earth tone palette with warm browns, soft beiges, muted greens, natural wood furniture, cozy textures, soft natural lighting, clean composition, realistic materials, no text, no logos",
+      "category": "Color",
+      "keywordSlug": "earth-tone-palette"
+    },
+    {
+      "filename": "product-catalog-page-design.png",
+      "altText": "Clean modern product catalog page design with organized product grids and realistic lighting",
+      "imageTitle": "Product Catalog Page Design Visual Example",
+      "generationPrompt": "16:9 clean product catalog page design, grid layout, realistic product materials, subtle depth, refined natural lighting, minimalistic style, no text, no logos, no watermark",
+      "category": "Commercial Use",
+      "keywordSlug": "product-catalog-page-design"
+    },
+    {
+      "filename": "studio-strobe-lighting-setup.png",
+      "altText": "Portrait in a studio setting illuminated by sharp, high-contrast studio strobe lighting",
+      "imageTitle": "Studio Strobe Lighting Setup Photograph",
+      "generationPrompt": "16:9 photo of a person in a professional photography studio under studio strobe lighting setup, sharp highlights, deep shadows, high contrast, realistic skin texture, clean background, no text, no logos",
+      "category": "Lighting",
+      "keywordSlug": "studio-strobe-lighting-setup"
     }
   ]
 }
