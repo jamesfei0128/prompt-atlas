@@ -17541,5 +17541,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Golden Sunset Atmosphere",
+    "category": "Atmosphere",
+    "published": true,
+    "seoTitle": "Golden Sunset Atmosphere: Enhance AI Images with Warm, Radiant Glow",
+    "metaDescription": "Discover how 'Golden Sunset Atmosphere' enriches AI images with warm, glowing light and rich colors. Perfect for creating radiant, serene scenes with premium stock quality.",
+    "heroImage": {
+      "src": "/images/keywords/golden-sunset-atmosphere.png",
+      "alt": "Serene landscape scene bathed in warm golden sunset atmosphere light with glowing amber sky and soft shadows",
+      "title": "Golden Sunset Atmosphere Landscape",
+      "background": "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"
+    },
+    "overview": "In AI image generation, the 'Golden Sunset Atmosphere' keyword is essential for infusing scenes with the evocative warmth of a setting sun. By mimicking the natural light conditions at dusk, it adds depth, emotion, and a premium polished look. This atmosphere enhances natural and architectural subjects alike, framing them in a glow that suggests tranquility and beauty. It's commonly used to generate editorial-quality photos and art pieces where the ambiance plays a key role in storytelling, ensuring a clean, refined composition free from distractions like text or logos.",
+    "bestUseCases": [
+      "Landscape photography and nature scenes requiring warm ambiance",
+      "Portraits bathed in soft golden light to evoke intimacy",
+      "Product showcases enhanced by rich, glowing environmental lighting"
+    ],
+    "relatedKeywords": [
+      "Warm Sunset Glow",
+      "Twilight Lighting",
+      "Golden Hour Portrait"
+    ],
+    "difficulty": "Beginner",
+    "slug": "golden-sunset-atmosphere",
+    "categorySlug": "atmosphere",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Negative Space Composition",
+    "category": "Composition",
+    "published": true,
+    "seoTitle": "Negative Space Composition: Mastering Visual Balance in AI Art",
+    "metaDescription": "Explore Negative Space Composition in AI image prompts for clean, balanced, and impactful images. Learn definition, tips, and use cases for design success.",
+    "heroImage": {
+      "src": "/images/keywords/negative-space-composition.png",
+      "alt": "Minimalist composition featuring a single object surrounded by ample negative space on a clean background",
+      "title": "Negative Space Composition Example",
+      "background": "linear-gradient(135deg, #fbfaf7 0%, #e5e0d8 48%, #89968f 100%)"
+    },
+    "overview": "Negative Space Composition is a fundamental design approach that uses the empty spaces surrounding subjects to create balance and visual interest. In AI image generation, specifying this technique prompts models to craft images where the subject is clearly defined by the absence of other elements nearby, resulting in clean, minimalist, and elegant visuals. This approach reduces visual clutter and enhances focus, making it valuable for editorial, advertising, and fine art projects. By integrating negative space thoughtfully, creators can produce sophisticated images that communicate simplicity and intentionality.",
+    "bestUseCases": [
+      "Minimalist editorial illustrations with clear focal points",
+      "Product photography backgrounds that isolate the item elegantly",
+      "Poster or banner designs requiring space for text integration"
+    ],
+    "relatedKeywords": [
+      "Minimalist Composition",
+      "Symmetrical Balance",
+      "Clean Visual Layout"
+    ],
+    "difficulty": "Beginner",
+    "slug": "negative-space-composition",
+    "categorySlug": "composition",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 3
+  },
+  {
+    "title": "Cubist Art Style",
+    "category": "Style",
+    "published": true,
+    "seoTitle": "Cubist Art Style: AI Prompt Guide for Creative Imagery",
+    "metaDescription": "Discover how to use the Cubist Art Style keyword in AI prompts to create fragmented, geometric, and abstract compositions with modern aesthetic appeal.",
+    "heroImage": {
+      "src": "/images/keywords/cubist-art-style.png",
+      "alt": "Abstract geometric cubist art style portrait with fragmented planes and muted colors",
+      "title": "Cubist Art Style Portrait",
+      "background": "linear-gradient(135deg, #ece7df 0%, #a9b6ad 48%, #4d5652 100%)"
+    },
+    "overview": "The Cubist Art Style revolutionized traditional representation by depicting subjects from various angles simultaneously, creating a fragmented, geometric aesthetic. In AI image generation, using this style prompts models to mimic these characteristics, producing images with overlapping shapes and multiple perspectives. This approach shifts focus from realistic portrayal to abstraction, encouraging creative interpretations of form and space. It’s especially effective in creating striking visuals that emphasize structure over detail, often combining muted tones and an analytic approach to composition. Incorporating Cubist Art Style in prompts helps generate modern, refined images with an editorial polish suitable for artistic projects and stylized design work.",
+    "bestUseCases": [
+      "Editorial illustrations requiring avant-garde aesthetics",
+      "Artistic portraits or still-life compositions with geometric abstraction",
+      "Contemporary advertising campaigns seeking a modern, abstract look"
+    ],
+    "relatedKeywords": [
+      "Abstract Geometric Style",
+      "Analytic Cubism",
+      "Modern Art Style"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "cubist-art-style",
+    "categorySlug": "style",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];

@@ -4667,6 +4667,30 @@
       "generationPrompt": "16:9 photo of a person in a professional photography studio under studio strobe lighting setup, sharp highlights, deep shadows, high contrast, realistic skin texture, clean background, no text, no logos",
       "category": "Lighting",
       "keywordSlug": "studio-strobe-lighting-setup"
+    },
+    {
+      "filename": "golden-sunset-atmosphere.png",
+      "altText": "Serene landscape scene bathed in warm golden sunset atmosphere light with glowing amber sky and soft shadows",
+      "imageTitle": "Golden Sunset Atmosphere Landscape",
+      "generationPrompt": "16:9 serene landscape with warm golden sunset atmosphere, glowing amber sky, soft elongated shadows, subtle atmospheric haze, ultra-realistic, clean editorial composition, premium stock-image polish, no text, no logos, no watermark",
+      "category": "Atmosphere",
+      "keywordSlug": "golden-sunset-atmosphere"
+    },
+    {
+      "filename": "negative-space-composition.png",
+      "altText": "Minimalist composition featuring a single object surrounded by ample negative space on a clean background",
+      "imageTitle": "Negative Space Composition Example",
+      "generationPrompt": "16:9 aspect ratio, a single modern chair centered with ample negative empty white space around, soft natural lighting, realistic texture, clean editorial style, no text, no logos",
+      "category": "Composition",
+      "keywordSlug": "negative-space-composition"
+    },
+    {
+      "filename": "cubist-art-style.png",
+      "altText": "Abstract geometric cubist art style portrait with fragmented planes and muted colors",
+      "imageTitle": "Cubist Art Style Portrait",
+      "generationPrompt": "16:9 portrait of a person in cubist art style, fragmented geometric planes, multiple viewpoints, muted color palette, layered composition, premium stock-image polish, refined lighting, realistic materials, no text, no logos, no watermark",
+      "category": "Style",
+      "keywordSlug": "cubist-art-style"
     }
   ]
 }

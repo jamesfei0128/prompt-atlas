@@ -4666,27 +4666,27 @@
     "keyword": "Golden Sunset Atmosphere",
     "slug": "golden-sunset-atmosphere",
     "category": "Atmosphere",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.424Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-22T17:20:36.143Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Negative Space Composition",
     "slug": "negative-space-composition",
     "category": "Composition",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.424Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-22T17:21:07.429Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Cubist Art Style",
     "slug": "cubist-art-style",
     "category": "Style",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.424Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-22T17:21:46.158Z",
     "source": "openai-discovery"
   },
   {
