@@ -17631,5 +17631,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Muted Warm Color Scheme",
+    "category": "Color",
+    "published": true,
+    "seoTitle": "Muted Warm Color Scheme: Enhance AI Images with Soft Warmth",
+    "metaDescription": "Discover how the Muted Warm Color Scheme enhances AI images by adding soft, warm tones for subtle elegance and refined lighting effects.",
+    "heroImage": {
+      "src": "/images/keywords/muted-warm-color-scheme.png",
+      "alt": "Cozy interior scene showing muted warm color scheme with soft lighting and natural textures",
+      "title": "Warm Muted Color Scheme Interior Scene",
+      "background": "linear-gradient(135deg, #d8a365 0%, #9aa982 48%, #6e879f 100%)"
+    },
+    "overview": "The Muted Warm Color Scheme brings a distinct and refined visual style to AI-generated images. By shifting from bright saturated colors to soft, desaturated warm tones, this color scheme creates a cozy yet sophisticated ambiance. It adds a subtle warmth that can evoke feelings of comfort and nostalgia without overpowering the composition. Designers and artists use this approach to produce elegant visuals that feel natural and inviting, making it ideal for editorial imagery, lifestyle photography, and intimate product shots. Incorporating this scheme can greatly influence the emotional impact and perceived quality of AI images.",
+    "bestUseCases": [
+      "Editorial photography capturing intimate, cozy moments with natural light.",
+      "Lifestyle product images where warmth and softness highlight textures.",
+      "Interior design visuals emphasizing inviting ambient lighting and comforting palettes."
+    ],
+    "relatedKeywords": [
+      "Soft Warm Lighting",
+      "Earth Tone Palette",
+      "Desaturated Colors"
+    ],
+    "difficulty": "Beginner",
+    "slug": "muted-warm-color-scheme",
+    "categorySlug": "color",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Silk Fabric Texture",
+    "category": "Texture & Material",
+    "published": true,
+    "seoTitle": "Silk Fabric Texture: Captivating AI Image Prompt Insights",
+    "metaDescription": "Explore silk fabric texture in AI prompts. Learn definition, prompt formulas, common errors, advanced tips, and professional workflows for stunning results.",
+    "heroImage": {
+      "src": "/images/keywords/silk-fabric-texture.png",
+      "alt": "Macro close-up of smooth, lustrous silk fabric texture with soft light reflections and delicate folds",
+      "title": "Silk Fabric Texture Close-Up",
+      "background": "linear-gradient(135deg, #f1eee8 0%, #b8b0a3 48%, #6f6b63 100%)"
+    },
+    "overview": "Silk fabric texture is a popular element in AI-generated images that aim to portray elegance, luxury, and softness. Its unique smoothness and subtle reflective properties make it ideal for enhancing materials in fashion, interior design, and product visualization imagery. Incorporating this texture helps prompt models produce images with refined depth and realism, capturing how light interacts with silk's delicate fibers. AI prompts emphasizing silk texture often focus on gentle folds, natural luster, and a premium finish, making visual compositions more sophisticated and tactile. This texture can elevate simple clothing or drapery renders into standout visuals suitable for editorial and commercial applications.",
+    "bestUseCases": [
+      "Fashion photography and editorial shoots showcasing silk garments",
+      "Interior design visuals featuring silk curtains or upholstery",
+      "Luxury product renderings such as silk scarves or fabric accessories"
+    ],
+    "relatedKeywords": [
+      "Satin Fabric Texture",
+      "Velvet Fabric Texture",
+      "Chiffon Fabric Texture"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "silk-fabric-texture",
+    "categorySlug": "texture-and-material",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Event Promotion Visual Layout",
+    "category": "Commercial Use",
+    "published": true,
+    "seoTitle": "Event Promotion Visual Layout: AI Image Prompt Guide",
+    "metaDescription": "Discover how to create stunning event promotion visual layouts with AI. Learn key traits, prompt formulas, use cases, and creative variations for commercial design.",
+    "heroImage": {
+      "src": "/images/keywords/event-promotion-visual-layout.png",
+      "alt": "Modern event promotion visual layout featuring balanced composition and premium lighting",
+      "title": "Event Promotion Visual Layout Hero Image",
+      "background": "linear-gradient(135deg, #edf1ee 0%, #c9d2cb 48%, #6f8375 100%)"
+    },
+    "overview": "Creating an effective event promotion visual layout in AI-generated images involves arranging design elements to catch attention and communicate event details visually without text. This keyword guides the AI to produce images with clear focus on event-relevant objects, harmonious spacing, and high-quality visuals that fit modern promotional standards. Such visuals often feature refined lighting, realistic textures, and minimalistic backgrounds to keep clarity. Incorporating this keyword in prompts helps designers and marketers generate hero images and thumbnails that can instantly attract viewers for commercial use, enhancing campaigns across digital and print media.",
+    "bestUseCases": [
+      "Creating hero images for online event pages",
+      "Designing promotional thumbnails for social media ads",
+      "Generating concept visuals for printed event posters"
+    ],
+    "relatedKeywords": [
+      "Event Banner Design",
+      "Marketing Visual Composition",
+      "Promotional Poster Layout"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "event-promotion-visual-layout",
+    "categorySlug": "commercial-use",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];

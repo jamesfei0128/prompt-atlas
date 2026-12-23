@@ -4691,6 +4691,30 @@
       "generationPrompt": "16:9 portrait of a person in cubist art style, fragmented geometric planes, multiple viewpoints, muted color palette, layered composition, premium stock-image polish, refined lighting, realistic materials, no text, no logos, no watermark",
       "category": "Style",
       "keywordSlug": "cubist-art-style"
+    },
+    {
+      "filename": "muted-warm-color-scheme.png",
+      "altText": "Cozy interior scene showing muted warm color scheme with soft lighting and natural textures",
+      "imageTitle": "Warm Muted Color Scheme Interior Scene",
+      "generationPrompt": "16:9 cozy living room with muted warm color scheme, soft diffused warm lighting, natural textures, gentle shadows, realistic materials, clean editorial style, no text, no logos",
+      "category": "Color",
+      "keywordSlug": "muted-warm-color-scheme"
+    },
+    {
+      "filename": "silk-fabric-texture.png",
+      "altText": "Macro close-up of smooth, lustrous silk fabric texture with soft light reflections and delicate folds",
+      "imageTitle": "Silk Fabric Texture Close-Up",
+      "generationPrompt": "16:9 image of a smooth silk fabric texture close-up, showing soft glossy surface, natural folds, delicate weave, subtle light reflections, premium textile, studio lighting, no text, no logos",
+      "category": "Texture & Material",
+      "keywordSlug": "silk-fabric-texture"
+    },
+    {
+      "filename": "event-promotion-visual-layout.png",
+      "altText": "Modern event promotion visual layout featuring balanced composition and premium lighting",
+      "imageTitle": "Event Promotion Visual Layout Hero Image",
+      "generationPrompt": "16:9 aspect ratio, event promotion visual layout, balanced composition, clean background, refined natural lighting, subtle depth, realistic textures, premium stock image quality, no text, no logos, no watermark",
+      "category": "Commercial Use",
+      "keywordSlug": "event-promotion-visual-layout"
     }
   ]
 }
