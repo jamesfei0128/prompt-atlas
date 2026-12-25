@@ -4715,6 +4715,30 @@
       "generationPrompt": "16:9 aspect ratio, event promotion visual layout, balanced composition, clean background, refined natural lighting, subtle depth, realistic textures, premium stock image quality, no text, no logos, no watermark",
       "category": "Commercial Use",
       "keywordSlug": "event-promotion-visual-layout"
+    },
+    {
+      "filename": "soft-ambient-lighting.png",
+      "altText": "Modern portrait bathed in soft ambient lighting showcasing gentle shadows and warm tones",
+      "imageTitle": "Portrait with Soft Ambient Lighting",
+      "generationPrompt": "16:9 portrait of a young woman illuminated by soft ambient lighting, diffused warm light, gentle shadows, realistic skin texture, clean background, editorial style, premium stock-quality, no text, no logos",
+      "category": "Lighting",
+      "keywordSlug": "soft-ambient-lighting"
+    },
+    {
+      "filename": "winter-snow-atmosphere.png",
+      "altText": "Serene winter snow atmosphere on a quiet snow-covered pine forest with soft diffused light",
+      "imageTitle": "Winter Snow Atmosphere in a Snow-Covered Pine Forest",
+      "generationPrompt": "A high-resolution 16:9 image of a snow-covered pine forest bathed in soft diffused morning light with gentle falling snowflakes, cold blue-white color palette, realistic snow textures, subtle depth of field, clean editorial composition, no text or logos",
+      "category": "Atmosphere",
+      "keywordSlug": "winter-snow-atmosphere"
+    },
+    {
+      "filename": "cinematic-low-key-lighting.png",
+      "altText": "Portrait of a person illuminated with cinematic low-key lighting creating dramatic shadows and highlights",
+      "imageTitle": "Portrait with Cinematic Low-Key Lighting",
+      "generationPrompt": "16:9 portrait of a person with dramatic cinematic low-key lighting, high contrast shadows, dark background, moody atmosphere, sharp highlights, refined textures, photo-realistic, editorial style, no text, no logos",
+      "category": "Lighting",
+      "keywordSlug": "cinematic-low-key-lighting"
     }
   ]
 }

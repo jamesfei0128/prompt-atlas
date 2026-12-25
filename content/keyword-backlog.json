@@ -4720,27 +4720,27 @@
     "keyword": "Soft Ambient Lighting",
     "slug": "soft-ambient-lighting",
     "category": "Lighting",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.424Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-25T16:58:00.917Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Winter Snow Atmosphere",
     "slug": "winter-snow-atmosphere",
     "category": "Atmosphere",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-08T16:26:35.424Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-25T16:58:27.292Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Cinematic Low-Key Lighting",
     "slug": "cinematic-low-key-lighting",
     "category": "Lighting",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-21T17:00:52.683Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-25T16:58:55.522Z",
     "source": "openai-discovery"
   },
   {

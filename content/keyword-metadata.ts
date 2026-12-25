@@ -17721,5 +17721,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Soft Ambient Lighting",
+    "category": "Lighting",
+    "published": true,
+    "seoTitle": "Soft Ambient Lighting: Enhance AI Images with Gentle Illumination",
+    "metaDescription": "Discover how soft ambient lighting transforms AI-generated images with gentle illumination and subtle shadows. Learn prompt formulas, best use cases, and pro techniques.",
+    "heroImage": {
+      "src": "/images/keywords/soft-ambient-lighting.png",
+      "alt": "Modern portrait bathed in soft ambient lighting showcasing gentle shadows and warm tones",
+      "title": "Portrait with Soft Ambient Lighting",
+      "background": "linear-gradient(135deg, #1f2523 0%, #8d6a45 48%, #f3dfb8 100%)"
+    },
+    "overview": "Soft ambient lighting is a lighting style that creates a calm, natural appearance by distributing light evenly across a scene. It avoids strong contrasts and sharp shadows, producing an inviting and realistic atmosphere. This lighting style is essential for setting moods that are warm, intimate, or serene. In AI image generation, including this keyword helps prompt models to simulate realistic light diffusion and delicate highlights, enhancing details and textures with subtlety rather than intensity. It is widely used in portraits, interiors, and product photography to achieve gentle illumination that flatters subjects and environments.",
+    "bestUseCases": [
+      "Portrait photography emphasizing natural skin tones and gentle highlights",
+      "Interior designs showcasing cozy and inviting living spaces",
+      "Product shots requiring clear details without glare or sharp shadows"
+    ],
+    "relatedKeywords": [
+      "natural lighting",
+      "diffused light",
+      "warm lighting"
+    ],
+    "difficulty": "Beginner",
+    "slug": "soft-ambient-lighting",
+    "categorySlug": "lighting",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Winter Snow Atmosphere",
+    "category": "Atmosphere",
+    "published": true,
+    "seoTitle": "Winter Snow Atmosphere: Capturing Crisp Cold Scenes",
+    "metaDescription": "Discover how to use 'Winter Snow Atmosphere' in AI image prompts to evoke cold, serene, and snowy environments with refined lighting and depth.",
+    "heroImage": {
+      "src": "/images/keywords/winter-snow-atmosphere.png",
+      "alt": "Serene winter snow atmosphere on a quiet snow-covered pine forest with soft diffused light",
+      "title": "Winter Snow Atmosphere in a Snow-Covered Pine Forest",
+      "background": "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"
+    },
+    "overview": "Adding 'Winter Snow Atmosphere' to your AI image prompt transforms the visual output by invoking the sensory and visual cues associated with snowy, cold winter scenes. The keyword encourages the model to generate imagery with falling snow, frosted surroundings, cold color palettes like blues and whites, and ambient lighting that suggests overcast skies or soft diffused sunlight. This atmosphere can add emotional depth, such as calmness or crisp freshness, improving realism and mood in your compositions.",
+    "bestUseCases": [
+      "Seasonal marketing materials requiring snowy, festive backgrounds",
+      "Environmental illustrations for winter outdoor activities and tourism",
+      "Concept art or book covers themed around winter or cold climates"
+    ],
+    "relatedKeywords": [
+      "Frosty Morning Light",
+      "Snowy Landscape",
+      "Cold Winter Glow"
+    ],
+    "difficulty": "Beginner",
+    "slug": "winter-snow-atmosphere",
+    "categorySlug": "atmosphere",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Cinematic Low-Key Lighting",
+    "category": "Lighting",
+    "published": true,
+    "seoTitle": "Cinematic Low-Key Lighting: Ultimate Guide for AI Prompts",
+    "metaDescription": "Explore cinematic low-key lighting to create dramatic, moody AI images. Learn prompt formulas, use cases, and expert tips for stunning visuals.",
+    "heroImage": {
+      "src": "/images/keywords/cinematic-low-key-lighting.png",
+      "alt": "Portrait of a person illuminated with cinematic low-key lighting creating dramatic shadows and highlights",
+      "title": "Portrait with Cinematic Low-Key Lighting",
+      "background": "linear-gradient(135deg, #1f2523 0%, #8d6a45 48%, #f3dfb8 100%)"
+    },
+    "overview": "Cinematic low-key lighting is a staple in film noir, thriller, and portrait photography to convey tension, intensity, or mystery. By controlling illumination to highlight subject details while plunging other areas into shadow, it builds visual depth and intrigue. When incorporated into AI image prompts, it guides the generation process to replicate these dramatic light effects, resulting in powerful, often emotive visuals. This lighting style helps AI create images with strong focal points and sophisticated shading, enhancing realism and cinematic feel, ideal for character portraits, storytelling scenes, and artistic compositions.",
+    "bestUseCases": [
+      "Portraits showcasing intense emotional expression or mystery",
+      "Dramatic film-styled scenes for storytelling or advertisements",
+      "Editorial and fashion photography with moody, artistic lighting"
+    ],
+    "relatedKeywords": [
+      "film noir lighting",
+      "chiaroscuro lighting",
+      "dramatic portrait lighting"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "cinematic-low-key-lighting",
+    "categorySlug": "lighting",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];
