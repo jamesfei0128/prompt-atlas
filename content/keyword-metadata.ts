@@ -17811,5 +17811,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Rainy Window Mood",
+    "category": "Atmosphere",
+    "published": true,
+    "seoTitle": "Rainy Window Mood: Capturing Atmospheric Emotions in AI Images",
+    "metaDescription": "Explore 'Rainy Window Mood' for AI prompts to evoke introspective, cozy, and moody atmospheres. Learn formulas, use cases, and expert techniques.",
+    "heroImage": {
+      "src": "/images/keywords/rainy-window-mood.png",
+      "alt": "View through a rain-speckled window showcasing soft diffused light and blurred cityscape",
+      "title": "Rainy Window Mood Photograph with Cinematic Soft Lighting",
+      "background": "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"
+    },
+    "overview": "The 'Rainy Window Mood' keyword in AI prompts enables an evocative representation of scenes viewed through rain-covered glass surfaces. This mood channels feelings of introspection, cozy solitude, or gentle melancholy by blending weather effects with ambient lighting. Artists and designers use it to evoke emotional depth in visuals, producing images where raindrops distort and refract light, while backgrounds remain softened or bokeh-like. This keyword transforms standard scenic or portrait compositions into atmospheric narratives by driving AI to emphasize wet glass textures, muted colors, and a sense of separation or shelter from the outside world.",
+    "bestUseCases": [
+      "Creating emotive portrait shots with reflective glass",
+      "Backgrounds emphasizing weather-driven ambiance in editorial imagery",
+      "Artistic scenes for book covers or album art with moody storytelling visuals"
+    ],
+    "relatedKeywords": [
+      "Cozy Interior Lighting",
+      "Moody Urban Atmosphere",
+      "Rainy Day Vibes"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "rainy-window-mood",
+    "categorySlug": "atmosphere",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Vintage Film Grain Atmosphere",
+    "category": "Atmosphere",
+    "published": true,
+    "seoTitle": "Vintage Film Grain Atmosphere: Enhance AI Images with Nostalgic Texture",
+    "metaDescription": "Explore how the Vintage Film Grain Atmosphere keyword adds authentic nostalgic texture to AI-generated images, perfect for timeless and moody visual storytelling.",
+    "heroImage": {
+      "src": "/images/keywords/vintage-film-grain-atmosphere.png",
+      "alt": "Portrait of a woman with vintage film grain atmosphere creating nostalgic soft texture and warm muted tones",
+      "title": "Vintage Film Grain Atmosphere Portrait",
+      "background": "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"
+    },
+    "overview": "Using the Vintage Film Grain Atmosphere keyword in AI prompts creates images that mimic the look and mood of classic analog photography. This effect overlays delicate grain, softens sharp details, and often pairs with warm or muted color schemes to produce an evocative, timeless aesthetic. It's especially useful for projects seeking emotional depth and a sense of heritage, blending modern AI artistry with retro visual storytelling. By replicating imperfections found in old film stocks, it gives digital images a handcrafted, authentic flair that stands out from pristine, high-definition renders.",
+    "bestUseCases": [
+      "Creating editorial portraits or fashion images with a retro feel",
+      "Designing marketing visuals for vintage-inspired brands or products",
+      "Producing cinematic scenes emulating classic film techniques"
+    ],
+    "relatedKeywords": [
+      "Analog Film Texture",
+      "Retro Color Grading",
+      "Moody Cinematic Lighting"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "vintage-film-grain-atmosphere",
+    "categorySlug": "atmosphere",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Surreal Dreamlike Setting",
+    "category": "Atmosphere",
+    "published": true,
+    "seoTitle": "Surreal Dreamlike Setting - AI Image Prompt Keyword Guide",
+    "metaDescription": "Explore how to create surreal dreamlike settings in AI images with key traits, prompt formulas, best use cases, and tips for striking, imaginative visuals.",
+    "heroImage": {
+      "src": "/images/keywords/surreal-dreamlike-setting.png",
+      "alt": "Surreal dreamlike setting with floating islands and ethereal glowing light",
+      "title": "Surreal Dreamlike Setting Illustration",
+      "background": "linear-gradient(135deg, #dfe7e5 0%, #9ca8a3 48%, #5f6967 100%)"
+    },
+    "overview": "The surreal dreamlike setting keyword transports AI-generated images into realms of fantasy and imagination by combining unrealistic elements with atmospheric effects. This style often features floating objects, reversed gravity, and unexpected juxtapositions that create an uncanny yet beautiful environment. The visuals tend toward soft focus, glowing light sources, and color schemes that enhance the otherworldly feel. Artists and designers use this style to evoke emotions like wonder, nostalgia, or mystery, making it ideal for projects requiring imaginative storytelling or evocative atmosphere. Including this keyword guides AI models to generate compelling scenes that feel like glimpses into a vivid dream or alternate reality, distinct from naturalistic or straightforward representations.",
+    "bestUseCases": [
+      "Concept art for fantasy or sci-fi projects featuring otherworldly landscapes",
+      "Editorial illustrations accompanying surreal or introspective themes",
+      "Backgrounds for book covers, posters, or music albums needing an imaginative atmosphere"
+    ],
+    "relatedKeywords": [
+      "fantastical environment",
+      "ethereal atmosphere",
+      "mystical landscape"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "surreal-dreamlike-setting",
+    "categorySlug": "atmosphere",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];

@@ -4747,27 +4747,27 @@
     "keyword": "Rainy Window Mood",
     "slug": "rainy-window-mood",
     "category": "Atmosphere",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-21T17:00:52.683Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-26T15:59:30.667Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Vintage Film Grain Atmosphere",
     "slug": "vintage-film-grain-atmosphere",
     "category": "Atmosphere",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-21T17:00:52.683Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-26T15:59:58.241Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Surreal Dreamlike Setting",
     "slug": "surreal-dreamlike-setting",
     "category": "Atmosphere",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-21T17:00:52.683Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-26T16:00:29.403Z",
     "source": "openai-discovery"
   },
   {
@@ -5613,6 +5613,249 @@
     "category": "Lighting",
     "status": "pending",
     "createdAt": "2026-12-16T04:36:47.974Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "High Contrast Lighting",
+    "slug": "high-contrast-lighting",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.542Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Moody Low-Key Lighting",
+    "slug": "moody-low-key-lighting",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.542Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Cinematic Shadow Play",
+    "slug": "cinematic-shadow-play",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.542Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Backlit Rim Glow",
+    "slug": "backlit-rim-glow",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.542Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Underexposed Light Effects",
+    "slug": "underexposed-light-effects",
+    "category": "Lighting",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.542Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Serene Mountain Haze",
+    "slug": "serene-mountain-haze",
+    "category": "Atmosphere",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.542Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Rainy Day Environmental Mood",
+    "slug": "rainy-day-environmental-mood",
+    "category": "Atmosphere",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.542Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Dramatic Stormy Skies",
+    "slug": "dramatic-stormy-skies",
+    "category": "Atmosphere",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.542Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Suspenseful Tension Mood",
+    "slug": "suspenseful-tension-mood",
+    "category": "Atmosphere",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.542Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Vibrant Festival Atmosphere",
+    "slug": "vibrant-festival-atmosphere",
+    "category": "Atmosphere",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.542Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Intimate Cozy Interior Ambiance",
+    "slug": "intimate-cozy-interior-ambiance",
+    "category": "Atmosphere",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.542Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Framing Within Frame",
+    "slug": "framing-within-frame",
+    "category": "Composition",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.542Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Diagonal Dynamic Composition",
+    "slug": "diagonal-dynamic-composition",
+    "category": "Composition",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.542Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Golden Spiral Layout",
+    "slug": "golden-spiral-layout",
+    "category": "Composition",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.542Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Visual Weight Distribution",
+    "slug": "visual-weight-distribution",
+    "category": "Composition",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.542Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Asymmetric Visual Flow",
+    "slug": "asymmetric-visual-flow",
+    "category": "Composition",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.542Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Minimalist Modern Style",
+    "slug": "minimalist-modern-style",
+    "category": "Style",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.542Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Surreal Fantasy Illustration",
+    "slug": "surreal-fantasy-illustration",
+    "category": "Style",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.543Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Flat Design Graphics",
+    "slug": "flat-design-graphics",
+    "category": "Style",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.543Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Low Poly Art Style",
+    "slug": "low-poly-art-style",
+    "category": "Style",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.543Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Isometric Design Technique",
+    "slug": "isometric-design-technique",
+    "category": "Style",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.543Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Pixel Art Aesthetic",
+    "slug": "pixel-art-aesthetic",
+    "category": "Style",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.543Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Jewel Tone Color Scheme",
+    "slug": "jewel-tone-color-scheme",
+    "category": "Color",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.543Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Muted Earthy Palette",
+    "slug": "muted-earthy-palette",
+    "category": "Color",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.543Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Gradient Color Transitions",
+    "slug": "gradient-color-transitions",
+    "category": "Color",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.543Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Rough Stone Surface",
+    "slug": "rough-stone-surface",
+    "category": "Texture & Material",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.543Z",
+    "publishedAt": null,
+    "source": "openai-discovery"
+  },
+  {
+    "keyword": "Woven Linen Texture",
+    "slug": "woven-linen-texture",
+    "category": "Texture & Material",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:59:02.543Z",
     "publishedAt": null,
     "source": "openai-discovery"
   }
