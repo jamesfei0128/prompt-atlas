@@ -17901,5 +17901,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Negative Space Utilization",
+    "category": "Composition",
+    "published": true,
+    "seoTitle": "Negative Space Utilization in AI Art Composition",
+    "metaDescription": "Explore how negative space utilization enhances AI-generated images with clean composition, improved focus, and balanced design for stunning visual results.",
+    "heroImage": {
+      "src": "/images/keywords/negative-space-utilization.png",
+      "alt": "Minimalist portrait photograph with prominent negative space and soft lighting",
+      "title": "Minimalist portrait with negative space",
+      "background": "linear-gradient(135deg, #fbfaf7 0%, #e5e0d8 48%, #89968f 100%)"
+    },
+    "overview": "Negative space utilization is a vital compositional technique in AI art generation that emphasizes the deliberate inclusion of empty or 'negative' areas to improve visual clarity and aesthetic appeal. This approach helps in directing the viewer's attention toward the main subjects by framing them within uncluttered spaces. When used in AI image prompts, it instructs the model to balance busy details with simplicity, resulting in cleaner, more elegant images. This technique is especially valuable in editorial design, advertising, and minimalism-inspired artwork, where clarity and focus are paramount.",
+    "bestUseCases": [
+      "Minimalist product photography with dominant background space",
+      "Editorial and magazine covers requiring clear titles or text space",
+      "Advertising visuals needing clean layouts emphasizing key messages"
+    ],
+    "relatedKeywords": [
+      "Minimalist Composition",
+      "Clean Background",
+      "Balanced Layout"
+    ],
+    "difficulty": "Beginner",
+    "slug": "negative-space-utilization",
+    "categorySlug": "composition",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 3
+  },
+  {
+    "title": "Foreground Subject Framing",
+    "category": "Composition",
+    "published": true,
+    "seoTitle": "Foreground Subject Framing: Enhance Visual Depth in AI Images",
+    "metaDescription": "Discover how foreground subject framing improves image composition, offering depth and focus. Learn best practices, use cases, and advanced AI prompt techniques.",
+    "heroImage": {
+      "src": "/images/keywords/foreground-subject-framing.png",
+      "alt": "Portrait of woman framed by blurred autumn leaves in soft natural light illustrating foreground subject framing",
+      "title": "Foreground Subject Framing Example with Natural Leaves",
+      "background": "linear-gradient(135deg, #fbfaf7 0%, #e5e0d8 48%, #89968f 100%)"
+    },
+    "overview": "Foreground subject framing is a powerful compositional approach used to enrich images by introducing elements in the foreground that frame or complement the main subject. This technique adds a sense of dimension and leads the viewer’s gaze toward the focal point, enhancing storytelling and engagement. In AI image generation, specifying foreground elements helps produce images with more realistic spatial layering and visual interest. It’s especially effective in landscapes, portraits, and product photography where adding nearby objects like branches, hands, or architectural details can dramatically improve the scene’s depth and overall impact. Incorporating this technique in prompts supports generating premium, editorial-quality visuals with a natural yet sophisticated feel.",
+    "bestUseCases": [
+      "Portrait photography where hands, hair, or props frame the face naturally",
+      "Landscape scenes with foliage, rocks, or architectural elements in front layers",
+      "Product shots highlighting items with contextual framing to add luxury and depth"
+    ],
+    "relatedKeywords": [
+      "Depth of Field",
+      "Natural Framing",
+      "Layered Composition"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "foreground-subject-framing",
+    "categorySlug": "composition",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Symmetrical Layout Balance",
+    "category": "Composition",
+    "published": true,
+    "seoTitle": "Symmetrical Layout Balance in AI Image Composition",
+    "metaDescription": "Discover how symmetrical layout balance enhances AI-generated images with clear definitions, prompt formulas, and professional workflow tips.",
+    "heroImage": {
+      "src": "/images/keywords/symmetrical-layout-balance.png",
+      "alt": "Example of a modern interior photograph with symmetrical layout balance featuring mirrored furniture and lighting",
+      "title": "Symmetrical Layout Balance in a Modern Interior",
+      "background": "linear-gradient(135deg, #fbfaf7 0%, #e5e0d8 48%, #89968f 100%)"
+    },
+    "overview": "Symmetrical layout balance is a foundational design principle used to create images that feel organized, stable, and harmonious. In AI-generated imagery, incorporating this concept ensures compositions are evenly weighted and visually pleasing, with elements mirrored around a central axis. This approach is popular in editorial designs, product photography, and architectural visuals. By including 'symmetrical layout balance' in your prompt, the AI is encouraged to compose scenes with precise alignment and equal distribution of elements, which results in refined, polished outputs suitable for professional use.",
+    "bestUseCases": [
+      "Architectural photography emphasizing structured, formal spaces",
+      "Editorial and fashion layouts that require clean, mirrored compositions",
+      "Product showcases where balanced symmetry highlights features effectively"
+    ],
+    "relatedKeywords": [
+      "Golden Ratio Composition",
+      "Rule of Thirds Layout",
+      "Radial Symmetry"
+    ],
+    "difficulty": "Beginner",
+    "slug": "symmetrical-layout-balance",
+    "categorySlug": "composition",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];

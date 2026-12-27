@@ -4763,6 +4763,30 @@
       "generationPrompt": "16:9 ratio image of a surreal dreamlike setting showing floating islands above a misty forest, glowing pastel skies, soft ethereal light, painterly textures, no text, no logos",
       "category": "Atmosphere",
       "keywordSlug": "surreal-dreamlike-setting"
+    },
+    {
+      "filename": "negative-space-utilization.png",
+      "altText": "Minimalist portrait photograph with prominent negative space and soft lighting",
+      "imageTitle": "Minimalist portrait with negative space",
+      "generationPrompt": "A minimalist portrait of a person centered with ample negative space around, clean soft background, soft natural lighting, realistic skin texture, studio setting, 16:9 ratio, no text, no logos",
+      "category": "Composition",
+      "keywordSlug": "negative-space-utilization"
+    },
+    {
+      "filename": "foreground-subject-framing.png",
+      "altText": "Portrait of woman framed by blurred autumn leaves in soft natural light illustrating foreground subject framing",
+      "imageTitle": "Foreground Subject Framing Example with Natural Leaves",
+      "generationPrompt": "A close-up portrait of a woman softly framed by blurred orange and yellow autumn leaves in the foreground with soft natural lighting, editorial style, realistic textures, subtle depth, 16:9",
+      "category": "Composition",
+      "keywordSlug": "foreground-subject-framing"
+    },
+    {
+      "filename": "symmetrical-layout-balance.png",
+      "altText": "Example of a modern interior photograph with symmetrical layout balance featuring mirrored furniture and lighting",
+      "imageTitle": "Symmetrical Layout Balance in a Modern Interior",
+      "generationPrompt": "16:9 modern interior living room with symmetrical layout balance, mirrored furniture and decor, natural lighting, clean lines, realistic materials, premium stock style, no text, no logos",
+      "category": "Composition",
+      "keywordSlug": "symmetrical-layout-balance"
     }
   ]
 }
