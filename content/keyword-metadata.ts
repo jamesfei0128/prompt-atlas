@@ -17991,5 +17991,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Minimalist Graphic Style",
+    "category": "Style",
+    "published": true,
+    "seoTitle": "Minimalist Graphic Style: Clean and Modern AI Image Prompts",
+    "metaDescription": "Explore the Minimalist Graphic Style for AI images, with clear definitions, prompt formulas, best uses, and pro workflow tips to create sleek designs.",
+    "heroImage": {
+      "src": "/images/keywords/minimalist-graphic-style.png",
+      "alt": "Minimalist graphic style clean geometric shapes simple color palette",
+      "title": "Minimalist Graphic Style Example Image",
+      "background": "linear-gradient(135deg, #ece7df 0%, #a9b6ad 48%, #4d5652 100%)"
+    },
+    "overview": "Minimalist Graphic Style is a highly popular visual approach favored for its clarity and elegance. It strips down imagery to basic geometric forms and flat colors, creating sophisticated compositions without extraneous decoration. This style works well in branding, editorial design, and digital interfaces where message clarity is paramount. In AI image generation, using the 'Minimalist Graphic Style' keyword tailors the output toward neat, balanced visuals with subtle depth, free of unrealistic textures or clutter, matching contemporary design trends.",
+    "bestUseCases": [
+      "Branding and logo concepts with a clean look",
+      "Editorial illustrations requiring clarity and sophistication",
+      "User interface elements emphasizing usability and simplicity"
+    ],
+    "relatedKeywords": [
+      "Flat Design",
+      "Monochrome Art",
+      "Geometric Abstraction"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "minimalist-graphic-style",
+    "categorySlug": "style",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Vector Line Art Style",
+    "category": "Style",
+    "published": true,
+    "seoTitle": "Vector Line Art Style: Clean, Modern AI Image Prompts",
+    "metaDescription": "Discover the Vector Line Art Style for AI image prompts. Learn definitions, visual traits, prompt formulas, and best uses for crisp, elegant vector illustrations.",
+    "heroImage": {
+      "src": "/images/keywords/vector-line-art-style.png",
+      "alt": "Example of Vector Line Art Style depicting a minimalist city skyline with crisp black lines on white background",
+      "title": "Vector Line Art Style Illustration of City Skyline",
+      "background": "linear-gradient(135deg, #ece7df 0%, #a9b6ad 48%, #4d5652 100%)"
+    },
+    "overview": "Vector Line Art Style is an increasingly popular aesthetic in digital and editorial design, especially for AI-generated content. It emphasizes clarity, precision, and scalability, using well-defined lines without complex textures or gradients. This style works exceptionally well for modern illustrations, technical drawings, and iconography. AI models conditioned on this style produce images with simplified but elegant visuals that can be used across branding, educational materials, and digital interfaces. Its clean, versatile nature supports easy customization and integration into various design projects, making it essential knowledge for prompt creators targeting crisp, stylized results.",
+    "bestUseCases": [
+      "Creating logos, icons, and brand assets requiring clean, scalable images",
+      "Illustrations for editorial content, infographics, and user interfaces",
+      "Technical drawings and schematic visuals where clarity is essential"
+    ],
+    "relatedKeywords": [
+      "minimalist graphic design",
+      "flat illustration style",
+      "monochrome line drawing"
+    ],
+    "difficulty": "Beginner",
+    "slug": "vector-line-art-style",
+    "categorySlug": "style",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Flat Illustrative Style",
+    "category": "Style",
+    "published": true,
+    "seoTitle": "Flat Illustrative Style: Definition, Uses, and Prompt Formulas",
+    "metaDescription": "Discover the flat illustrative style for AI image generation. Learn its traits, best use cases, prompt formulas, and advanced techniques for creative visuals.",
+    "heroImage": {
+      "src": "/images/keywords/flat-illustrative-style.png",
+      "alt": "Flat illustrative style colorful digital vector graphic of a cheerful character with clean shapes",
+      "title": "Flat Illustrative Style Digital Illustration",
+      "background": "linear-gradient(135deg, #ece7df 0%, #a9b6ad 48%, #4d5652 100%)"
+    },
+    "overview": "Flat Illustrative Style is widely embraced for generating images with a contemporary and approachable feel. It suits designs that require clarity and simplicity, making visuals instantly understandable and visually appealing. This style eschews photorealism in favor of crisp, graphic elements, often used in branding, editorial graphics, and user interfaces. By controlling the flatness and color palettes, creators can evoke a friendly or professional tone, which is highly adaptable across various media.",
+    "bestUseCases": [
+      "Editorial illustrations for magazines and blogs",
+      "Branding and marketing materials such as logos and icons",
+      "User interface and app design elements"
+    ],
+    "relatedKeywords": [
+      "Minimalist Style",
+      "Vector Art Style",
+      "Geometric Illustration"
+    ],
+    "difficulty": "Beginner",
+    "slug": "flat-illustrative-style",
+    "categorySlug": "style",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];

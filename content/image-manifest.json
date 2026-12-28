@@ -4787,6 +4787,30 @@
       "generationPrompt": "16:9 modern interior living room with symmetrical layout balance, mirrored furniture and decor, natural lighting, clean lines, realistic materials, premium stock style, no text, no logos",
       "category": "Composition",
       "keywordSlug": "symmetrical-layout-balance"
+    },
+    {
+      "filename": "minimalist-graphic-style.png",
+      "altText": "Minimalist graphic style clean geometric shapes simple color palette",
+      "imageTitle": "Minimalist Graphic Style Example Image",
+      "generationPrompt": "16:9 aspect ratio, minimalist graphic style, clean geometric shapes, limited monochrome color palette, balanced negative space, subtle soft lighting, no text, no logos, no watermark",
+      "category": "Style",
+      "keywordSlug": "minimalist-graphic-style"
+    },
+    {
+      "filename": "vector-line-art-style.png",
+      "altText": "Example of Vector Line Art Style depicting a minimalist city skyline with crisp black lines on white background",
+      "imageTitle": "Vector Line Art Style Illustration of City Skyline",
+      "generationPrompt": "16:9 complex city skyline in vector line art style with clean black outlines, minimalist composition, white background, subtle shadows, no text, no logos",
+      "category": "Style",
+      "keywordSlug": "vector-line-art-style"
+    },
+    {
+      "filename": "flat-illustrative-style.png",
+      "altText": "Flat illustrative style colorful digital vector graphic of a cheerful character with clean shapes",
+      "imageTitle": "Flat Illustrative Style Digital Illustration",
+      "generationPrompt": "16:9 clean flat illustrative style digital vector illustration, minimal shading, bold colors, smooth lines, simple shapes, no text, no logos, no watermark",
+      "category": "Style",
+      "keywordSlug": "flat-illustrative-style"
     }
   ]
 }
