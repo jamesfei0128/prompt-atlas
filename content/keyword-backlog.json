@@ -4828,27 +4828,27 @@
     "keyword": "Monochrome Blue Palette",
     "slug": "monochrome-blue-palette",
     "category": "Color",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-21T17:00:52.684Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-29T17:39:21.966Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "High Contrast Black White",
     "slug": "high-contrast-black-white",
     "category": "Color",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-21T17:00:52.684Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-29T17:39:51.896Z",
     "source": "openai-discovery"
   },
   {
     "keyword": "Pastel Sunset Gradient",
     "slug": "pastel-sunset-gradient",
     "category": "Color",
-    "status": "pending",
+    "status": "published",
     "createdAt": "2026-11-21T17:00:52.684Z",
-    "publishedAt": null,
+    "publishedAt": "2026-12-29T17:40:22.261Z",
     "source": "openai-discovery"
   },
   {

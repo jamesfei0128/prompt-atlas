@@ -4811,6 +4811,30 @@
       "generationPrompt": "16:9 clean flat illustrative style digital vector illustration, minimal shading, bold colors, smooth lines, simple shapes, no text, no logos, no watermark",
       "category": "Style",
       "keywordSlug": "flat-illustrative-style"
+    },
+    {
+      "filename": "monochrome-blue-palette.png",
+      "altText": "Elegant portrait featuring monochrome blue palette with soft lighting and refined depth",
+      "imageTitle": "Monochrome Blue Palette AI Generated Portrait",
+      "generationPrompt": "An elegant portrait of a woman using a monochrome blue palette, soft refined lighting, realistic skin texture, subtle depth, clean background, no text, no logos, 16:9",
+      "category": "Color",
+      "keywordSlug": "monochrome-blue-palette"
+    },
+    {
+      "filename": "high-contrast-black-white.png",
+      "altText": "High contrast black and white portrait with dramatic lighting and sharp shadows",
+      "imageTitle": "High Contrast Black White Dramatic Portrait",
+      "generationPrompt": "16:9 portrait of a person in high contrast black white, sharp shadows, clean background, studio lighting, realistic materials, premium stock image quality, no text, no logos",
+      "category": "Color",
+      "keywordSlug": "high-contrast-black-white"
+    },
+    {
+      "filename": "pastel-sunset-gradient.png",
+      "altText": "Soft pastel sunset gradient background blending pink, lavender, and blue hues in a smooth transition",
+      "imageTitle": "Pastel Sunset Gradient Soft Background",
+      "generationPrompt": "16:9 serene landscape featuring soft pastel sunset gradient lighting blending pale pink, lavender, peach, and light blue tones, smooth color transitions, refined realistic materials, clean composition, editorial style, no text, no logos",
+      "category": "Color",
+      "keywordSlug": "pastel-sunset-gradient"
     }
   ]
 }

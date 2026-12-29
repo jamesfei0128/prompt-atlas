@@ -18081,5 +18081,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Monochrome Blue Palette",
+    "category": "Color",
+    "published": true,
+    "seoTitle": "Monochrome Blue Palette: Create Stunning Blue-Tone AI Art",
+    "metaDescription": "Explore how the Monochrome Blue Palette keyword transforms AI-generated images with unified blue hues. Ideal for editorial, ecommerce, and creative designs.",
+    "heroImage": {
+      "src": "/images/keywords/monochrome-blue-palette.png",
+      "alt": "Elegant portrait featuring monochrome blue palette with soft lighting and refined depth",
+      "title": "Monochrome Blue Palette AI Generated Portrait",
+      "background": "linear-gradient(135deg, #d8a365 0%, #9aa982 48%, #6e879f 100%)"
+    },
+    "overview": "Using the Monochrome Blue Palette keyword in AI image generation focuses the artwork on variations within the blue color spectrum. This monochromatic approach lends a serene and cohesive aesthetic, making it highly effective for compositions seeking emotional depth or minimalist style. Artists and designers leverage this palette to unify image elements and evoke feelings like tranquility or introspection. The keyword helps produce images that are visually consistent, suitable for editorial spreads, product photography backdrops, and digital art pieces where blue is the thematic anchor.",
+    "bestUseCases": [
+      "Editorial imagery needing a cool, refined tone to support text or storytelling.",
+      "Product photography backgrounds where a clean, monochromatic blue enhances item focus.",
+      "Digital art and social media content aiming for a calm, cohesive aesthetic."
+    ],
+    "relatedKeywords": [
+      "Monochrome Palette",
+      "Blue Color Grading",
+      "Cool Tone Lighting"
+    ],
+    "difficulty": "Beginner",
+    "slug": "monochrome-blue-palette",
+    "categorySlug": "color",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "High Contrast Black White",
+    "category": "Color",
+    "published": true,
+    "seoTitle": "High Contrast Black White: Striking AI Image Styling",
+    "metaDescription": "Explore High Contrast Black White in AI imagery. Learn its definition, visual traits, prompts, and best creative uses for dramatic, timeless visuals.",
+    "heroImage": {
+      "src": "/images/keywords/high-contrast-black-white.png",
+      "alt": "High contrast black and white portrait with dramatic lighting and sharp shadows",
+      "title": "High Contrast Black White Dramatic Portrait",
+      "background": "linear-gradient(135deg, #d8a365 0%, #9aa982 48%, #6e879f 100%)"
+    },
+    "overview": "High Contrast Black White is a powerful styling choice in AI-generated imagery that leverages pure black and white tones to create bold, minimalistic visuals. This technique discards subtle grays and muted midtones, favoring stark contrasts that highlight form and texture dramatically. Such images often resemble classic black-and-white photography or graphic illustrations, making them ideal for editorial portraits, fine art abstractions, and impactful design compositions. Utilizing this keyword lends your prompts an unmistakable clarity, giving subjects a compelling, timeless aesthetic while focusing on shape and shadow interplay. The polished, premium look that results is perfect for premium stock imagery, hero visuals, and sophisticated marketing materials.",
+    "bestUseCases": [
+      "Editorial portraits requiring dramatic, timeless appeal",
+      "Graphic design elements needing bold black and white visuals",
+      "Fine art photography recreations emphasizing form and texture"
+    ],
+    "relatedKeywords": [
+      "Monochrome",
+      "Chiaroscuro",
+      "Silhouette"
+    ],
+    "difficulty": "Beginner",
+    "slug": "high-contrast-black-white",
+    "categorySlug": "color",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Pastel Sunset Gradient",
+    "category": "Color",
+    "published": true,
+    "seoTitle": "Pastel Sunset Gradient: Soft Color Transitions for Stunning AI Images",
+    "metaDescription": "Discover how to use 'Pastel Sunset Gradient' in AI image prompts to create beautiful, soft color shifts inspired by twilight skies. Perfect for dreamy visuals.",
+    "heroImage": {
+      "src": "/images/keywords/pastel-sunset-gradient.png",
+      "alt": "Soft pastel sunset gradient background blending pink, lavender, and blue hues in a smooth transition",
+      "title": "Pastel Sunset Gradient Soft Background",
+      "background": "linear-gradient(135deg, #d8a365 0%, #9aa982 48%, #6e879f 100%)"
+    },
+    "overview": "The 'Pastel Sunset Gradient' keyword is essential for generating AI images that feature gentle, sophisticated color shifts reminiscent of sunsets bathed in pastel hues. These gradients are characterized by smooth transitions among soft pinks, purples, peaches, and light blues, creating a tranquil and dreamy mood. Incorporating this keyword elevates the visual warmth and depth, enhancing designs with a natural yet artistic touch. It's widely used in backgrounds, fashion visuals, and digital art to convey calmness and beauty, making images more emotionally engaging and aesthetically refined.",
+    "bestUseCases": [
+      "Backgrounds for fashion or beauty product photography emphasizing calm and warmth",
+      "Digital wallpapers and social media visuals needing soft, inviting color overlays",
+      "Illustrations or digital paintings showcasing serene landscapes or abstract compositions"
+    ],
+    "relatedKeywords": [
+      "soft gradient lighting",
+      "twilight color palette",
+      "muted color scheme"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "pastel-sunset-gradient",
+    "categorySlug": "color",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];
