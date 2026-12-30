@@ -18171,5 +18171,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Vibrant Neon Color Scheme",
+    "category": "Color",
+    "published": true,
+    "seoTitle": "Vibrant Neon Color Scheme: Bright, Electric AI Image Colors",
+    "metaDescription": "Explore the vibrant neon color scheme keyword for AI image prompts. Learn its definition, visual traits, prompt formulas, best uses, creative tips, and industry relevance.",
+    "heroImage": {
+      "src": "/images/keywords/vibrant-neon-color-scheme.png",
+      "alt": "Vibrant neon color scheme glowing cityscape at night with electric pink and blue lights",
+      "title": "City Nightscape with Vibrant Neon Colors",
+      "background": "linear-gradient(135deg, #d8a365 0%, #9aa982 48%, #6e879f 100%)"
+    },
+    "overview": "The vibrant neon color scheme is a powerful way to infuse AI-generated images with electrifying energy and modernity. By invoking luminous and saturated neon hues, these images often appear radiant and futuristic, reminiscent of neon signs or cyberpunk aesthetics. This color approach enhances visual impact by leveraging strong brightness and contrast, making subjects pop against darker or urban-inspired backgrounds. The scheme is well-suited for dynamic compositions needing youthful, energetic vibes, such as nightlife scenes, digital art, or product visuals targeting tech-savvy audiences. Leveraging this color palette effectively lifts the overall mood and draws the viewer's eye immediately to the vivid color play.",
+    "bestUseCases": [
+      "Nightlife and urban scenes with neon signage",
+      "Futuristic or cyberpunk-themed digital art",
+      "Eye-catching product visuals for tech or fashion brands"
+    ],
+    "relatedKeywords": [
+      "Cyberpunk Lighting",
+      "Glowing Color Palette",
+      "Electric Blue Scheme"
+    ],
+    "difficulty": "Beginner",
+    "slug": "vibrant-neon-color-scheme",
+    "categorySlug": "color",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Woven Burlap Texture",
+    "category": "Texture & Material",
+    "published": true,
+    "seoTitle": "Woven Burlap Texture: Natural Rustic AI Texture Prompts",
+    "metaDescription": "Discover how to use woven burlap texture in AI image prompts for realistic, rustic designs. Learn characteristics, prompt formulas, and creative variations.",
+    "heroImage": {
+      "src": "/images/keywords/woven-burlap-texture.png",
+      "alt": "Close-up image showcasing woven burlap texture with detailed coarse fiber weave in natural beige color",
+      "title": "Woven Burlap Texture Close-up",
+      "background": "linear-gradient(135deg, #f1eee8 0%, #b8b0a3 48%, #6f6b63 100%)"
+    },
+    "overview": "The woven burlap texture is popular for adding an authentic, rustic dimension to images, replicating the characteristics of burlap fabric—a sturdy, natural textile commonly used in sacks and decor. When incorporated in AI image prompts, this texture enriches designs with tactile depth and a handmade feel, ideal for backgrounds, product textures, and artisanal compositions. Its coarse threads create a distinct mesh pattern that pairs well with natural lighting and organic subjects, enabling versatile artistic and commercial uses.",
+    "bestUseCases": [
+      "Rustic product mockups, like sack packaging or eco-friendly goods",
+      "Background textures for artisanal food photography and farm-to-table themes",
+      "Interior design scenes featuring organic and natural materials"
+    ],
+    "relatedKeywords": [
+      "coarse fabric texture",
+      "natural jute weave",
+      "rustic textile patterns"
+    ],
+    "difficulty": "Beginner",
+    "slug": "woven-burlap-texture",
+    "categorySlug": "texture-and-material",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Fine Wood Grain Detail",
+    "category": "Texture & Material",
+    "published": true,
+    "seoTitle": "Fine Wood Grain Detail: Mastering Texture in AI Image Prompts",
+    "metaDescription": "Learn how to use 'Fine Wood Grain Detail' in AI image prompts to create realistic wood textures with depth and clarity for premium digital art and design.",
+    "heroImage": {
+      "src": "/images/keywords/fine-wood-grain-detail.png",
+      "alt": "Close-up image showcasing fine wood grain detail on polished wooden surface with soft natural lighting",
+      "title": "Fine Wood Grain Detail on Polished Wood Surface",
+      "background": "linear-gradient(135deg, #f1eee8 0%, #b8b0a3 48%, #6f6b63 100%)"
+    },
+    "overview": "Including 'Fine Wood Grain Detail' in AI image prompts significantly elevates the realism and texture quality of wood surfaces in generated visuals. This keyword ensures that the AI captures the delicate lines, knots, and natural irregularities that define real wood, distinguishing simple flat surfaces from rich, tactile materials. The result is images where wooden elements appear three-dimensional, natural, and premium, suitable for high-end product visuals, architectural renders, and nature-inspired art. Artists can expect better-defined textures that communicate the warmth and complexity of wood through AI-generated imagery.",
+    "bestUseCases": [
+      "Creating photorealistic wooden furniture and decor renders",
+      "Designing natural landscapes or architectural elements with wood accents",
+      "Producing high-quality digital backgrounds emphasizing natural materials"
+    ],
+    "relatedKeywords": [
+      "Detailed Wood Grain",
+      "Natural Wood Texture",
+      "Premium Wood Surface"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "fine-wood-grain-detail",
+    "categorySlug": "texture-and-material",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 3
   }
 ] satisfies KeywordMetadata[];

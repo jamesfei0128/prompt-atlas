@@ -4835,6 +4835,30 @@
       "generationPrompt": "16:9 serene landscape featuring soft pastel sunset gradient lighting blending pale pink, lavender, peach, and light blue tones, smooth color transitions, refined realistic materials, clean composition, editorial style, no text, no logos",
       "category": "Color",
       "keywordSlug": "pastel-sunset-gradient"
+    },
+    {
+      "filename": "vibrant-neon-color-scheme.png",
+      "altText": "Vibrant neon color scheme glowing cityscape at night with electric pink and blue lights",
+      "imageTitle": "City Nightscape with Vibrant Neon Colors",
+      "generationPrompt": "A vibrant neon color scheme cityscape at night, glowing electric pink and blue neon lights reflecting on wet streets, cyberpunk style, high contrast, realistic materials, subtle depth, clean composition, 16:9 ratio, no text, no logos",
+      "category": "Color",
+      "keywordSlug": "vibrant-neon-color-scheme"
+    },
+    {
+      "filename": "woven-burlap-texture.png",
+      "altText": "Close-up image showcasing woven burlap texture with detailed coarse fiber weave in natural beige color",
+      "imageTitle": "Woven Burlap Texture Close-up",
+      "generationPrompt": "A highly detailed 16:9 close-up shot of woven burlap fabric texture in natural beige tones with visible coarse fibers and interlaced threads, soft natural lighting, no text, no logos",
+      "category": "Texture & Material",
+      "keywordSlug": "woven-burlap-texture"
+    },
+    {
+      "filename": "fine-wood-grain-detail.png",
+      "altText": "Close-up image showcasing fine wood grain detail on polished wooden surface with soft natural lighting",
+      "imageTitle": "Fine Wood Grain Detail on Polished Wood Surface",
+      "generationPrompt": "16:9 portrait of polished wooden table showcasing fine wood grain detail, soft natural lighting highlighting intricate texture, ultra-realistic materials, clean studio background, no text, no logos",
+      "category": "Texture & Material",
+      "keywordSlug": "fine-wood-grain-detail"
     }
   ]
 }
