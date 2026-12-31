@@ -18261,5 +18261,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 3
+  },
+  {
+    "title": "Website Hero Banner Image",
+    "category": "Commercial Use",
+    "published": true,
+    "seoTitle": "Website Hero Banner Image: Premium AI Prompt Guide",
+    "metaDescription": "Discover how to create stunning website hero banner images using AI prompts. Learn definition, visual traits, prompt formulas, use cases, and creative variations.",
+    "heroImage": {
+      "src": "/images/keywords/website-hero-banner-image.png",
+      "alt": "Modern clean website hero banner image with subtle depth and realistic lighting",
+      "title": "Website Hero Banner Image",
+      "background": "linear-gradient(135deg, #edf1ee 0%, #c9d2cb 48%, #6f8375 100%)"
+    },
+    "overview": "The Website Hero Banner Image keyword guides AI to generate sophisticated visuals tailored for website headers. These images are crafted to immediately engage viewers, aiding web designers and marketers in establishing a polished digital presence. The generated images typically exhibit editorial quality, featuring balanced compositions, realistic lighting, and a deliberate lack of distractions such as text or branding. This makes them perfect for modern websites needing high-impact visuals that support messaging without overt clutter. By controlling lighting, materials, and layout, AI can produce diverse banner images fitting various industries and themes.",
+    "bestUseCases": [
+      "Website homepage hero sections needing clean, engaging visuals",
+      "Marketing landing pages requiring premium editorial-style banners",
+      "Digital product presentations emphasizing modern, refined aesthetics"
+    ],
+    "relatedKeywords": [
+      "Editorial Style",
+      "Premium Stock Image",
+      "Clean Composition"
+    ],
+    "difficulty": "Beginner",
+    "slug": "website-hero-banner-image",
+    "categorySlug": "commercial-use",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Social Media Post Visual",
+    "category": "Commercial Use",
+    "published": true,
+    "seoTitle": "Social Media Post Visual: Crafting Impactful AI-Generated Images",
+    "metaDescription": "Explore how to create stunning social media post visuals with AI prompts. Learn definitions, prompt formulas, best use cases, and pro techniques for commercial success.",
+    "heroImage": {
+      "src": "/images/keywords/social-media-post-visual.png",
+      "alt": "Modern clean social media post visual with refined lighting and realistic textures",
+      "title": "Social Media Post Visual with Premium Editorial Style",
+      "background": "linear-gradient(135deg, #edf1ee 0%, #c9d2cb 48%, #6f8375 100%)"
+    },
+    "overview": "Social media post visuals are essential assets designed to capture attention quickly on platforms like Instagram, Facebook, or LinkedIn. Using this keyword in AI prompts helps tailor images that fit the visual demands of these channels—optimized for small to medium display size, strong focal points, and balanced negative space. The generated visuals avoid clutter and maintain a polished, professional look that brands and content creators can adapt for diverse campaigns, ranging from products to inspirational messaging. The focus lies on clarity and modern style, leveraging realistic textures and nuanced lighting to stand out in crowded feeds without relying on overt graphical elements or textual overlays.",
+    "bestUseCases": [
+      "Creating hero images for social media campaigns and brand announcements",
+      "Designing engaging thumbnail cards for video content and blog posts",
+      "Producing clean product or lifestyle visuals optimized for social media sharing"
+    ],
+    "relatedKeywords": [
+      "Editorial Image Composition",
+      "Clean Product Photography",
+      "Modern Lifestyle Visuals"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "social-media-post-visual",
+    "categorySlug": "commercial-use",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Stock Photography Concepts",
+    "category": "Commercial Use",
+    "published": true,
+    "seoTitle": "Stock Photography Concepts: Essential Guide for AI Image Prompts",
+    "metaDescription": "Explore how 'Stock Photography Concepts' shapes AI image prompts for polished commercial visuals. Learn formulas, use cases, and creative variations.",
+    "heroImage": {
+      "src": "/images/keywords/stock-photography-concepts.png",
+      "alt": "Professional clean stock photography concept showing a modern businesswoman with natural lighting and a neutral background",
+      "title": "Stock Photography Concepts Visual Example",
+      "background": "linear-gradient(135deg, #edf1ee 0%, #c9d2cb 48%, #6f8375 100%)"
+    },
+    "overview": "In the realm of AI-generated images, 'Stock Photography Concepts' act as a blueprint for crafting visuals that align with industry standards for commercial use. These concepts emphasize clarity, simplicity, and universal appeal, ensuring that generated images work well across multiple media and platforms. By adopting this approach in prompts, creators can achieve images that feature professional composition styles, realistic textures, and lighting optimized for readability and engagement. This keyword leads to versatile outcomes suitable for marketing materials, digital ads, corporate websites, and editorial illustrations. Overall, it bridges AI creativity with the practical demands of commercial visual communication.",
+    "bestUseCases": [
+      "Creating hero images for websites and landing pages",
+      "Generating thumbnail cards for articles and blog posts",
+      "Producing versatile marketing visuals for social media campaigns"
+    ],
+    "relatedKeywords": [
+      "Commercial Product Photography",
+      "Editorial Photo Style",
+      "Minimalist Stock Photos"
+    ],
+    "difficulty": "Beginner",
+    "slug": "stock-photography-concepts",
+    "categorySlug": "commercial-use",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];

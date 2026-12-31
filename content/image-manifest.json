@@ -4859,6 +4859,30 @@
       "generationPrompt": "16:9 portrait of polished wooden table showcasing fine wood grain detail, soft natural lighting highlighting intricate texture, ultra-realistic materials, clean studio background, no text, no logos",
       "category": "Texture & Material",
       "keywordSlug": "fine-wood-grain-detail"
+    },
+    {
+      "filename": "website-hero-banner-image.png",
+      "altText": "Modern clean website hero banner image with subtle depth and realistic lighting",
+      "imageTitle": "Website Hero Banner Image",
+      "generationPrompt": "A wide horizontal banner image showcasing a clean modern editorial composition with subtle depth and refined natural lighting, realistic materials, premium stock-photo quality, no text, no logos, 16:9 aspect ratio",
+      "category": "Commercial Use",
+      "keywordSlug": "website-hero-banner-image"
+    },
+    {
+      "filename": "social-media-post-visual.png",
+      "altText": "Modern clean social media post visual with refined lighting and realistic textures",
+      "imageTitle": "Social Media Post Visual with Premium Editorial Style",
+      "generationPrompt": "16:9 composition, clean editorial layout for social media post visual, young professional at desk with laptop, premium natural lighting, subtle depth, realistic materials, no text, no logos, no watermark, modern aesthetic",
+      "category": "Commercial Use",
+      "keywordSlug": "social-media-post-visual"
+    },
+    {
+      "filename": "stock-photography-concepts.png",
+      "altText": "Professional clean stock photography concept showing a modern businesswoman with natural lighting and a neutral background",
+      "imageTitle": "Stock Photography Concepts Visual Example",
+      "generationPrompt": "16:9 image of a professional businesswoman in a modern office environment, clean editorial composition, refined natural lighting, neutral background, no text, no logos, stock photography concepts, realistic materials, subtle depth",
+      "category": "Commercial Use",
+      "keywordSlug": "stock-photography-concepts"
     }
   ]
 }
