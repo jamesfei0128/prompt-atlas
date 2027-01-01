@@ -18351,5 +18351,95 @@ export const keywordMetadata = [
     "hasDefinition": true,
     "promptExampleCount": 3,
     "faqCount": 2
+  },
+  {
+    "title": "Ecommerce Product Display",
+    "category": "Commercial Use",
+    "published": true,
+    "seoTitle": "Ecommerce Product Display: AI Image Prompt Guide",
+    "metaDescription": "Discover how to create stunning ecommerce product display images using AI prompts for clean, premium, and realistic visuals perfect for commercial use.",
+    "heroImage": {
+      "src": "/images/keywords/ecommerce-product-display.png",
+      "alt": "High-quality ecommerce product display of a premium headphones on a clean white background with soft refined lighting",
+      "title": "Ecommerce Product Display Example",
+      "background": "linear-gradient(135deg, #edf1ee 0%, #c9d2cb 48%, #6f8375 100%)"
+    },
+    "overview": "The 'Ecommerce Product Display' keyword in AI image generation helps create premium-quality visuals tailored for online retail. It emphasizes clear, editorial-style compositions with polished lighting and realistic material textures to present products attractively and professionally. By focusing on subtle depth and minimal distractions such as text or logos, these images serve perfectly as hero visuals or thumbnails for ecommerce websites, advertising banners, and social media posts. This approach ensures products stand out to consumers, boosting engagement and conversions effectively.",
+    "bestUseCases": [
+      "Online store hero images to showcase new product launches",
+      "Product thumbnails for ecommerce catalogs and listings",
+      "Marketing banners for advertising campaigns highlighting featured products"
+    ],
+    "relatedKeywords": [
+      "Product Photography",
+      "Commercial Product Render",
+      "Clean Studio Lighting"
+    ],
+    "difficulty": "Beginner",
+    "slug": "ecommerce-product-display",
+    "categorySlug": "commercial-use",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Color Graded Mood Lighting",
+    "category": "Lighting",
+    "published": true,
+    "seoTitle": "Color Graded Mood Lighting: Enhance AI-Generated Images",
+    "metaDescription": "Explore 'Color Graded Mood Lighting' to create atmospheric AI images with refined tonal shifts and emotional impact using expert prompt techniques.",
+    "heroImage": {
+      "src": "/images/keywords/color-graded-mood-lighting.png",
+      "alt": "AI-generated image featuring warm and cool color graded mood lighting with cinematic depth",
+      "title": "Cinematic Color Graded Mood Lighting in AI Imagery",
+      "background": "linear-gradient(135deg, #1f2523 0%, #8d6a45 48%, #f3dfb8 100%)"
+    },
+    "overview": "Color Graded Mood Lighting is an essential technique in AI image generation that manipulates light and color to create a desired emotional atmosphere. By incorporating this keyword into prompts, artists and creators can transform simple scenes into evocative compositions that visually communicate feelings such as warmth, mystery, or melancholy. This approach relies on varying color temperatures and saturation levels in the lighting across the image, enhancing depth and immersion. The lighting often features smooth gradients and carefully balanced shadows, making the overall image feel cinematic and polished. It is widely used for editorial, commercial, and artistic imagery.",
+    "bestUseCases": [
+      "Editorial photography emphasizing emotional storytelling",
+      "Cinematic scenes requiring dramatic color temperature control",
+      "Product imagery aiming for distinct atmosphere and brand mood"
+    ],
+    "relatedKeywords": [
+      "Cinematic Lighting",
+      "Ambient Light Effects",
+      "Color Temperature Control"
+    ],
+    "difficulty": "Intermediate",
+    "slug": "color-graded-mood-lighting",
+    "categorySlug": "lighting",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
+  },
+  {
+    "title": "Soft Backdrop Glow",
+    "category": "Lighting",
+    "published": true,
+    "seoTitle": "Soft Backdrop Glow: Enhance Your AI Image Lighting Effects",
+    "metaDescription": "Discover how the Soft Backdrop Glow keyword transforms AI image prompts with subtle, warm lighting effects. Learn usage tips, creative variations, and industry applications.",
+    "heroImage": {
+      "src": "/images/keywords/soft-backdrop-glow.png",
+      "alt": "Portrait of woman with soft warm glowing light behind her, creating subtle depth and atmosphere",
+      "title": "Soft Backdrop Glow Lighting Effect on Portrait",
+      "background": "linear-gradient(135deg, #1f2523 0%, #8d6a45 48%, #f3dfb8 100%)"
+    },
+    "overview": "Soft Backdrop Glow is a popular lighting effect in AI-generated images that softly illuminates the area behind the subject with a warm, glowing halo. This enhances the separation between foreground and background, adding a premium and polished look to visuals. The glow is usually subtle and diffused, avoiding harsh contrasts or shadows, which helps the composition feel balanced and inviting. This effect works well across genres, from portraits and product photography to editorial images, adding dimensionality and refined lighting sophistication without overwhelming the scene. By incorporating such nuanced lighting, artists can elevate realism and mood in their AI creations.",
+    "bestUseCases": [
+      "Portrait photography to add warmth and subject separation",
+      "Product shots requiring elegant, non-distracting background glow",
+      "Editorial images aiming for a refined, atmospheric lighting effect"
+    ],
+    "relatedKeywords": [
+      "Backlit Glow",
+      "Diffused Lighting",
+      "Warm Ambient Light"
+    ],
+    "difficulty": "Beginner",
+    "slug": "soft-backdrop-glow",
+    "categorySlug": "lighting",
+    "hasDefinition": true,
+    "promptExampleCount": 3,
+    "faqCount": 2
   }
 ] satisfies KeywordMetadata[];

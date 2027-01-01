@@ -4883,6 +4883,30 @@
       "generationPrompt": "16:9 image of a professional businesswoman in a modern office environment, clean editorial composition, refined natural lighting, neutral background, no text, no logos, stock photography concepts, realistic materials, subtle depth",
       "category": "Commercial Use",
       "keywordSlug": "stock-photography-concepts"
+    },
+    {
+      "filename": "ecommerce-product-display.png",
+      "altText": "High-quality ecommerce product display of a premium headphones on a clean white background with soft refined lighting",
+      "imageTitle": "Ecommerce Product Display Example",
+      "generationPrompt": "16:9 aspect ratio, premium wireless headphones on clean white background, refined soft studio lighting, realistic material textures, subtle shadows and depth, no text or logos, clean editorial composition",
+      "category": "Commercial Use",
+      "keywordSlug": "ecommerce-product-display"
+    },
+    {
+      "filename": "color-graded-mood-lighting.png",
+      "altText": "AI-generated image featuring warm and cool color graded mood lighting with cinematic depth",
+      "imageTitle": "Cinematic Color Graded Mood Lighting in AI Imagery",
+      "generationPrompt": "16:9 photo-realistic image of a cozy modern room with warm amber and cool teal color graded mood lighting, subtle shadows, cinematic atmosphere, clean editorial style, realistic materials, no text, no logos",
+      "category": "Lighting",
+      "keywordSlug": "color-graded-mood-lighting"
+    },
+    {
+      "filename": "soft-backdrop-glow.png",
+      "altText": "Portrait of woman with soft warm glowing light behind her, creating subtle depth and atmosphere",
+      "imageTitle": "Soft Backdrop Glow Lighting Effect on Portrait",
+      "generationPrompt": "16:9 portrait of a woman with soft backdrop glow, warm diffused lighting, subtle halo illuminating background, clean editorial composition, premium stock-image quality, refined lighting, realistic skin tones, no logos or text",
+      "category": "Lighting",
+      "keywordSlug": "soft-backdrop-glow"
     }
   ]
 }
